@@ -60,6 +60,7 @@
         >
           <button
             class="search-button"
+            aria-label="Search"
             onclick={onSearchOpen}
             in:fade={{ duration: 150, delay: 200 }}
             ><MdiMagnify class="icon" /></button
