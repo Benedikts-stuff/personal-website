@@ -1,22 +1,14 @@
 <script lang="ts">
   import { page } from "$app/state";
   import MdiMagnify from "~icons/mdi/magnify";
-  import MdiClose from "~icons/mdi/close";
-  import { slide, fade } from "svelte/transition";
+  import { fade } from "svelte/transition";
 
   let isMenuOpen: boolean = $state(false);
-  let isSearchOpen: boolean = $state(false);
   let shown: string = $state("");
 
+  let { onSearchOpen }: { onSearchOpen: () => void } = $props();
+
   const name: string = "Benedikt Engel";
-
-  function toggleSearch() {
-    isSearchOpen = !isSearchOpen;
-  }
-
-  function focusNow(node: HTMLElement) {
-    node.focus();
-  }
 
   function toggleMenu() {
     isMenuOpen = !isMenuOpen;
@@ -63,31 +55,16 @@
         </li>
       {/each}
       <li>
-        {#if !isSearchOpen}
-          <div
-            style="display: flex; justify-content: center; align-items: center; padding-left: 50px"
+        <div
+          style="display: flex; justify-content: center; align-items: center; padding-left: 50px"
+        >
+          <button
+            class="search-button"
+            onclick={onSearchOpen}
+            in:fade={{ duration: 150, delay: 200 }}
+            ><MdiMagnify class="icon" /></button
           >
-            <button
-              class="search-button"
-              onclick={toggleSearch}
-              in:fade={{ duration: 150, delay: 200 }}
-              ><MdiMagnify class="icon" /></button
-            >
-          </div>
-        {:else}
-          <div style="display: flex; align-items: center;">
-            <input
-              style="height: 30px; min-width: 200px; width: 200px; padding-left: 20px; border-color: blue; border-radius: 15px;"
-              type="text"
-              placeholder="Search..."
-              transition:slide={{ duration: 200 }}
-              use:focusNow
-            />
-            <button class="search-button" onclick={toggleSearch}
-              ><MdiClose class="icon" />
-            </button>
-          </div>
-        {/if}
+        </div>
       </li>
     </ul>
   </nav>
