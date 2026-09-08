@@ -5,6 +5,25 @@
   import MdiFileDownload from "~icons/mdi/file-download";
   import MdiLinkedin from "~icons/mdi/linkedin";
   import MdiGithubBox from "~icons/mdi/github-box";
+  import MdiLanguagePython from "~icons/mdi/language-python";
+  import MdiLanguageJava from "~icons/mdi/language-java";
+  import MdiLanguageTypescript from "~icons/mdi/language-typescript";
+  import MdiLanguageHaskell from "~icons/mdi/language-haskell";
+  import MdiCplusplus from "~icons/simple-icons/cplusplus";
+  import MdiVuejs from "~icons/mdi/vuejs";
+  import VscodeIconsFileTypeSvelte from "~icons/vscode-icons/file-type-svelte";
+  import DeviconPostgresql from "~icons/devicon/postgresql";
+  import DeviconMongodb from "~icons/devicon/mongodb";
+  import LogosChroma from "~icons/logos/chroma";
+  import VscodeIconsFileTypeLightDrizzleOrm from "~icons/vscode-icons/file-type-light-drizzle-orm";
+  import MaterialIconThemePytorch from "~icons/material-icon-theme/pytorch";
+  import LineiconsPaddle from "~icons/lineicons/paddle";
+  import IconParkOutlineSafeRetrieval from "~icons/icon-park-outline/safe-retrieval";
+  import DeviconTensorflow from "~icons/devicon/tensorflow";
+  import GriddyIconsLinux from "~icons/griddy-icons/linux";
+  import GravityUiLogoMacos from "~icons/gravity-ui/logo-macos";
+  import SelfhstWindowsRetro from "~icons/selfhst/windows-retro";
+  import LogosDockerIcon from "~icons/logos/docker-icon";
 
   const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm currently pursuing my Master's degree in Computer Science at the <span class="tooltip">Karlsruhe Institute of Technology <span class="tooltiptext">Top-tier technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a strong focus on Machine Learning, Data Science, and Robotics. 
 
@@ -155,32 +174,100 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     </div>
   </div>
 
-  <div
-    class="container"
-    style="
-  display: grid; 
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr; 
-  background-color: black;
-  grid-column-gap: 2px;     
-  border: 2px solid black;  
-  max-width: var(--container-width); 
-  margin: 20px auto 0 auto;
-"
-  >
-    <div style="background-color: white; padding: 10px;">
-      Hier kommen Skills rein mit pills und icons also zB programmiersprachen
+  <div class="container skills-container">
+    <div class="skill-column">
+      <h4 class="skill-header">Languages</h4>
+      <ul class="skill-list">
+        <li class="list-item">
+          <span class="skill-icon" style="color: #306998;"
+            ><MdiLanguagePython /></span
+          >Python
+        </li>
+        <li class="list-item">
+          <span class="skill-icon" style="color: #3178C6;"
+            ><MdiLanguageTypescript /></span
+          > Typescript
+        </li>
+        <li class="list-item">
+          <span class="skill-icon" style="color: #004482;"
+            ><MdiCplusplus /></span
+          >C++
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><MdiLanguageJava /></span>Java
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><MdiLanguageHaskell /></span>Haskell
+        </li>
+      </ul>
     </div>
-    <div style="background-color: white; padding: 10px;">
-      Hier kommen Skills rein
+
+    <div class="skill-column">
+      <h4 class="skill-header">Frontend</h4>
+      <ul class="skill-list">
+        <li class="list-item">
+          <span class="skill-icon"><VscodeIconsFileTypeSvelte /></span>
+        </li>
+        <li class="list-item">
+          <span class="skill-icon" style="color: #41B883;"><MdiVuejs /></span
+          >Vue.js
+        </li>
+      </ul>
     </div>
-    <div style="background-color: white; padding: 10px;">
-      Hier kommen skills rein
+
+    <div class="skill-column">
+      <h4 class="skill-header">Backend & DB</h4>
+      <ul class="skill-list">
+        <li class="list-item">
+          <span class="skill-icon"><DeviconPostgresql /></span>PostgreSQL
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><DeviconMongodb /></span>MongoDB
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><VscodeIconsFileTypeLightDrizzleOrm /></span
+          >Drizzle ORM
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><LogosChroma /></span>Chroma DB
+        </li>
+      </ul>
     </div>
-    <div style="background-color: white; padding: 10px;">
-      Hier kommen Skills rein
+
+    <div class="skill-column">
+      <h4 class="skill-header">ML & Data</h4>
+      <ul class="skill-list">
+        <li class="list-item">
+          <span class="skill-icon"><MaterialIconThemePytorch /></span>PyTorch
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><DeviconTensorflow /></span>TensorFlow
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><LineiconsPaddle /></span>PaddleOCR
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><IconParkOutlineSafeRetrieval /></span>RAG
+        </li>
+      </ul>
     </div>
-    <div style="background-color: white; padding: 10px;">
-      Hier kommen Skills rein
+
+    <div class="skill-column">
+      <h4 class="skill-header">Systems</h4>
+      <ul class="skill-list">
+        <li class="list-item">
+          <span class="skill-icon"><GriddyIconsLinux /></span>Linux
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><GravityUiLogoMacos /></span>MacoS
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><SelfhstWindowsRetro /></span>Windows
+        </li>
+        <li class="list-item">
+          <span class="skill-icon"><LogosDockerIcon /></span>Docker
+        </li>
+      </ul>
     </div>
   </div>
 
@@ -201,6 +288,88 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
 </footer>
 
 <style>
+  .skills-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    max-width: var(--container-width);
+    margin: 20px auto 0 auto;
+    border-top: 1px solid var(--color-accent);
+    border-bottom: 1px solid var(--color-accent);
+    margin-top: 3rem;
+  }
+
+  .skill-column {
+    padding: 16px;
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+  }
+  .skill-column:last-child {
+    border-right: none;
+  }
+
+  .skill-header {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+
+  .skill-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .list-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #111;
+    background-color: transparent;
+    border-radius: 0px;
+    cursor: default;
+    transition:
+      background-color 0.2s ease,
+      border-radius 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .list-item:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+    border-radius: 24px;
+  }
+
+  .skill-icon {
+    display: flex;
+    font-size: 1.1rem;
+    opacity: 0.8;
+  }
+
+  @media (max-width: 800px) {
+    .skills-container {
+      grid-template-columns: repeat(2, 1fr);
+      border-left: 1px solid var(--color-accent);
+      border-right: 1px solid var(--color-accent);
+    }
+    .skill-column {
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+  }
+  @media (max-width: 500px) {
+    .skills-container {
+      grid-template-columns: 1fr;
+    }
+    .skill-column {
+      border-right: none;
+    }
+  }
+
   .footer-container {
     display: flex;
     padding-top: 5px;
@@ -212,6 +381,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     flex: 1;
     display: flex;
     align-items: center;
+    color: #666;
   }
 
   .profilePic {
