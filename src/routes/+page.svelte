@@ -1,8 +1,14 @@
 <script lang="ts">
   import profilePic from "$lib/assets/penguin_02.png";
+  import MdiEmailArrowRight from "~icons/mdi/email-arrow-right";
+  import MdiFileDownload from "~icons/mdi/file-download";
+  import MdiLinkedin from "~icons/mdi/linkedin";
 
   const aboutMeText: string =
     "My name is Benedikt Engel and I am currently persuing my Computer Science Major at Karlsruhe Institute of Technology. My focus point is Machine Learning. Besides my stuides i worked in several fields as working student such as HiWi at our Robotics Institute, Analyst at Horvarth and Fullstack Developer at Lexaru. Lets make it happen! I use this website to tell you mora bout myself and to try out different things.";
+
+  const email = "benedikt.engel31415@gmail.com";
+  let linkText = $state("Click to Contact");
 
   function bionic(text: string): string {
     return text
@@ -21,6 +27,16 @@
   }
 
   const aboutHtml = bionic(aboutMeText);
+
+  function copyButton() {
+    navigator.clipboard.writeText(email);
+
+    linkText = "E-Mail Copied!";
+
+    setTimeout(() => {
+      linkText = `Click to Contact`;
+    }, 2000);
+  }
 </script>
 
 <main style="margin-top: 20px;">
@@ -37,11 +53,46 @@
         style="width: 180px; height: 180px; border-radius: 50%;"
       />
     </div>
-    <div style="padding: 15px; background-color: var(--color-accent);">
+    <div
+      style="border-left: 2px solid var(--color-accent); padding-left: 1.5rem;"
+    >
       <h3>About me</h3>
       <p>
         {@html aboutHtml}
       </p>
+    </div>
+  </div>
+  <div class="container footer-container">
+    <!-- svelte-ignore a11y_click_events_have_key_events -->
+    <!-- svelte-ignore a11y_no_static_element_interactions -->
+    <div
+      onclick={copyButton}
+      class=" footer-item email-btn"
+      title="Click to copy"
+    >
+      <MdiEmailArrowRight style="margin-right: 8px;" /><span>{linkText}</span>
+    </div>
+
+    <div class="footer-item resume-btn">
+      <a
+        href="/Benedikt_Engel_Resume.pdf"
+        download
+        style="display: inline-flex; align-items: center; text-align: center; color: black; text-decoration: none;"
+      >
+        <MdiFileDownload style="margin-right: 8px;" /> Resume
+      </a>
+    </div>
+
+    <div class="footer-item linkedin-btn">
+      <a
+        href="https://www.linkedin.com/in/benedikt-engel-kit/"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-sveltekit-reload
+        style="display: inline-flex; align-items: center; text-align: center; color: black; text-decoration: none;"
+      >
+        <MdiLinkedin style="margin-right: 8px; color: #0077B5" />LinkedIn
+      </a>
     </div>
   </div>
 
@@ -89,3 +140,44 @@
 >
   Test footer
 </footer>
+
+<style>
+  .footer-container {
+    display: flex;
+    padding-top: 20px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .footer-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  .resume-btn {
+    justify-content: center;
+  }
+
+  .linkedin-btn {
+    justify-content: flex-end;
+  }
+
+  .email-btn {
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 500px) {
+    .footer-container {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-item {
+      justify-content: center;
+      width: 100%;
+    }
+  }
+</style>
