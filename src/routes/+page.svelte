@@ -1,33 +1,54 @@
 <script lang="ts">
   import profilePic from "$lib/assets/penguin_02.png";
+  import pixelArt from "$lib/assets/pixel_art_large.png";
   import MdiEmailArrowRight from "~icons/mdi/email-arrow-right";
   import MdiFileDownload from "~icons/mdi/file-download";
   import MdiLinkedin from "~icons/mdi/linkedin";
   import MdiGithubBox from "~icons/mdi/github-box";
 
-  const aboutMeText: string =
-    "My name is Benedikt Engel and I am currently persuing my Computer Science Major at Karlsruhe Institute of Technology. My focus point is Machine Learning. Besides my stuides i worked in several fields as working student such as HiWi at our Robotics Institute, Analyst at Horvarth and Fullstack Developer at Lexaru. Lets make it happen! I use this website to tell you mora bout myself and to try out different things.";
+  const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm currently pursuing my Master's degree in Computer Science at the <span class="tooltip">Karlsruhe Institute of Technology <span class="tooltiptext">Top-tier technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a strong focus on Machine Learning, Data Science, and Robotics. 
+
+I thrive at the intersection of applied AI and software engineering. Working alongside my studies as a <span class="tooltip">working student<span class="tooltiptext">A working student is a student who, in addition to their full-time studies at a university, is employed by a company on a more-than-marginal basis.</span></span>, my journey has taken me from developing robotics software at our <span class="tooltip">Robotics Institute <span class="tooltiptext"><a href="https://h2t.iar.kit.edu/" style="text-decoration: underline; color: inherit;">High Performance Humanoid Technologies Lab (H²T)</a></span></span>, to building automated data pipelines as a Research Analyst at <span class="tooltip">Horváth & Partners<span class="tooltiptext">Top-tier German Management Consulting: <a href="https://www.horvath-partners.com/de/" style="text-decoration: underline; color: inherit;">Horváth</a></span></span>, to my current role engineering scalable, AI-driven applications as a Full-Stack Developer at <span class="tooltip">Lexaru<span class="tooltiptext">Successful Legal-Tech Start-Up: <a href="https://www.lexaru.de/" style="text-decoration: underline; color: inherit;">Lexaru</a></span></span>. 
+
+Whether I'm researching contextual multi-armed bandits, launching entrepreneurial side-projects like TableXAI, or designing fluid web architectures, I love building things.  Let's make it happen! <br><br> 
+I am always open to exchanging ideas. If you would like to discuss something, please don't hesitate to reach out!`;
 
   const email = "benedikt.engel31415@gmail.com";
   let linkText = $state("benedikt.engel31415@gmail.com");
 
+  let currentPic = $state(profilePic);
+
+  function alterPic() {
+    if (currentPic === profilePic) {
+      currentPic = pixelArt;
+      return;
+    }
+    currentPic = profilePic;
+  }
+
   function bionic(text: string): string {
-    return text
-      .split(/(\s+)/)
-      .map((word) => {
-        if (!word.trim()) return word;
+    return text.replace(/(<[^>]+>)|(\p{L}+)/gu, (match, tag, word) => {
+      if (tag) return tag;
+
+      if (word) {
         const n =
           word.length <= 2
             ? 0
             : word.length <= 3
               ? 1
               : Math.round(word.length / 2);
+
+        if (n === 0) return word;
+
         return `<strong>${word.slice(0, n)}</strong>${word.slice(n)}`;
-      })
-      .join("");
+      }
+
+      return match;
+    });
   }
 
-  const aboutHtml = bionic(aboutMeText);
+  let bionify: boolean = $state(false);
+  const aboutHtml = $derived(bionify ? bionic(aboutMeText) : aboutMeText);
 
   function copyButton() {
     navigator.clipboard.writeText(email);
@@ -48,16 +69,42 @@
     <div
       style="display: flex; justify-content: center; align-items: center; padding-right: 15px; background-color: var(--color-bg);"
     >
+      <!-- svelte-ignore a11y_click_events_have_key_events -->
+      <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
       <img
-        src={profilePic}
+        src={currentPic}
+        onclick={alterPic}
         alt="Benedikt Engel"
         style="width: 180px; height: 180px; border-radius: 50%;"
+        class="profilePic"
       />
     </div>
     <div
       style="border-left: 2px solid var(--color-accent); padding-left: 1.5rem;"
     >
-      <h3>About me</h3>
+      <div
+        style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.3rem; margin-bottom: 1rem;"
+      >
+        <div
+          style="margin-bottom: 0; margin-top: 0; font-weight: bold; font-size: 1.17em;"
+        >
+          About me
+        </div>
+        <label class="bionic-toggle" title="Toggle Bionic Reading">
+          <span
+            class="toggle-label"
+            style="display: inline-flex; align-items: center;"
+          >
+            {#if bionify}
+              {@html bionic("Bionic")}
+            {:else}
+              Bionic
+            {/if}
+          </span>
+          <input type="checkbox" bind:checked={bionify} />
+          <span class="slider"></span>
+        </label>
+      </div>
       <p>
         {@html aboutHtml}
       </p>
@@ -167,6 +214,18 @@
     align-items: center;
   }
 
+  .profilePic {
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .profilePic:hover {
+    transform: scale(1.02);
+  }
+
+  .profilePic:active {
+    transform: scale(0.95);
+  }
+
   .resume-btn {
     justify-content: center;
   }
@@ -205,7 +264,60 @@
     transform: scale(0.97);
   }
 
-  @media (max-width: 500px) {
+  .bionic-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+
+  .toggle-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .bionic-toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+  }
+
+  .slider {
+    position: relative;
+    display: inline-block;
+    width: 36px;
+    height: 20px;
+    background-color: #e5e7eb;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+  }
+
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+
+  input:checked + .slider {
+    background-color: black;
+  }
+
+  input:checked + .slider:before {
+    transform: translateX(16px);
+  }
+
+  @media (max-width: 963px) {
     .footer-container {
       flex-direction: column;
       align-items: center;
