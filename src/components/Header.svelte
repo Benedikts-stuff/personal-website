@@ -55,9 +55,7 @@
         </li>
       {/each}
       <li>
-        <div
-          style="display: flex; justify-content: center; align-items: center; padding-left: 50px"
-        >
+        <div class="search-container">
           <button
             class="search-button"
             aria-label="Search"
@@ -109,6 +107,14 @@
     background: none;
     border: none;
     cursor: pointer;
+  }
+
+  .search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 50px;
+    width: 100%;
   }
 
   a {
@@ -241,6 +247,17 @@
 
     .nav-menu:global(.active) {
       display: block;
+    }
+
+    .search-container {
+      padding-left: 0;
+    }
+
+    :global(icon) {
+      height: 20px;
+      width: 20px;
+      align-items: center;
+      justify-content: center;
     }
   }
 </style>
