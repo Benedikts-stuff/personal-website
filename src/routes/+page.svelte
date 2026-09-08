@@ -3,12 +3,13 @@
   import MdiEmailArrowRight from "~icons/mdi/email-arrow-right";
   import MdiFileDownload from "~icons/mdi/file-download";
   import MdiLinkedin from "~icons/mdi/linkedin";
+  import MdiGithubBox from "~icons/mdi/github-box";
 
   const aboutMeText: string =
     "My name is Benedikt Engel and I am currently persuing my Computer Science Major at Karlsruhe Institute of Technology. My focus point is Machine Learning. Besides my stuides i worked in several fields as working student such as HiWi at our Robotics Institute, Analyst at Horvarth and Fullstack Developer at Lexaru. Lets make it happen! I use this website to tell you mora bout myself and to try out different things.";
 
   const email = "benedikt.engel31415@gmail.com";
-  let linkText = $state("Click to Contact");
+  let linkText = $state("benedikt.engel31415@gmail.com");
 
   function bionic(text: string): string {
     return text
@@ -34,7 +35,7 @@
     linkText = "E-Mail Copied!";
 
     setTimeout(() => {
-      linkText = `Click to Contact`;
+      linkText = `benedikt.engel31415@gmail.com`;
     }, 2000);
   }
 </script>
@@ -62,24 +63,35 @@
       </p>
     </div>
   </div>
-  <div class="container footer-container">
+  <div
+    class="container footer-container"
+    style=" margin-top: 10px; padding-bottom: 5px; border-top: 1px solid var(--color-accent); border-bottom: 1px solid var(--color-accent);"
+  >
     <!-- svelte-ignore a11y_click_events_have_key_events -->
     <!-- svelte-ignore a11y_no_static_element_interactions -->
     <div
       onclick={copyButton}
-      class=" footer-item email-btn"
+      class=" footer-item email-btn action-btn"
       title="Click to copy"
     >
       <MdiEmailArrowRight style="margin-right: 8px;" /><span>{linkText}</span>
     </div>
 
     <div class="footer-item resume-btn">
-      <a
-        href="/Benedikt_Engel_Resume.pdf"
-        download
-        style="display: inline-flex; align-items: center; text-align: center; color: black; text-decoration: none;"
-      >
+      <a href="/Benedikt_Engel_Resume.pdf" download class="action-btn">
         <MdiFileDownload style="margin-right: 8px;" /> Resume
+      </a>
+    </div>
+
+    <div class="footer-item github-btn">
+      <a
+        href="https://github.com/Benedikts-stuff"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-sveltekit-reload
+        class="action-btn"
+      >
+        <MdiGithubBox style="margin-right: 8px; color: black;" />GitHub
       </a>
     </div>
 
@@ -89,7 +101,7 @@
         target="_blank"
         rel="noopener noreferrer"
         data-sveltekit-reload
-        style="display: inline-flex; align-items: center; text-align: center; color: black; text-decoration: none;"
+        class="action-btn"
       >
         <MdiLinkedin style="margin-right: 8px; color: #0077B5" />LinkedIn
       </a>
@@ -144,7 +156,7 @@
 <style>
   .footer-container {
     display: flex;
-    padding-top: 20px;
+    padding-top: 5px;
     align-items: center;
     width: 100%;
   }
@@ -159,6 +171,10 @@
     justify-content: center;
   }
 
+  .github-btn {
+    justify-content: center;
+  }
+
   .linkedin-btn {
     justify-content: flex-end;
   }
@@ -166,6 +182,27 @@
   .email-btn {
     cursor: pointer;
     white-space: nowrap;
+  }
+
+  .action-btn {
+    display: inline-flex;
+    align-items: center;
+    text-align: center;
+    color: black;
+    text-decoration: none;
+    padding: 4px 8px;
+    border-radius: 24px;
+    transition:
+      background-color 0.2s ease,
+      transform 0.1s ease;
+  }
+
+  .action-btn:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+  }
+
+  .action-btn:active {
+    transform: scale(0.97);
   }
 
   @media (max-width: 500px) {
