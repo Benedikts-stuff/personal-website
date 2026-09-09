@@ -1,6 +1,7 @@
 <script lang="ts">
   import profilePic from "$lib/assets/penguin_02.png";
   import pixelArt from "$lib/assets/pixel_art_large.png";
+  import Timeline from "../components/Timeline.svelte";
   import MdiEmailArrowRight from "~icons/mdi/email-arrow-right";
   import MdiFileDownload from "~icons/mdi/file-download";
   import MdiLinkedin from "~icons/mdi/linkedin";
@@ -24,6 +25,7 @@
   import GravityUiLogoMacos from "~icons/gravity-ui/logo-macos";
   import SelfhstWindowsRetro from "~icons/selfhst/windows-retro";
   import LogosDockerIcon from "~icons/logos/docker-icon";
+  import TimelineItem from "../components/TimelineItem.svelte";
 
   const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm currently pursuing my Master's degree in Computer Science at the <span class="tooltip">Karlsruhe Institute of Technology <span class="tooltiptext">Top-tier technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a strong focus on Machine Learning, Data Science, and Robotics. 
 
@@ -206,7 +208,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
       <h4 class="skill-header">Frontend</h4>
       <ul class="skill-list">
         <li class="list-item">
-          <span class="skill-icon"><VscodeIconsFileTypeSvelte /></span>
+          <span class="skill-icon"><VscodeIconsFileTypeSvelte /></span>Svelte
         </li>
         <li class="list-item">
           <span class="skill-icon" style="color: #41B883;"><MdiVuejs /></span
@@ -271,13 +273,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     </div>
   </div>
 
-  <div
-    style="display: block; padding: 500px; max-width: var(--container-width); margin: 20px auto 0 auto; background-color: white; border: 2px solid black;"
-  >
-    Hier kommt eine timeline rein mit events wie abschlussarbeit, prektikum,
-    werkstudentjob usw. Das wird scrollable also nach unten offen, nicht nur die
-    div selbst also das wir eigentlich eine list
-  </div>
+  <Timeline />
 </main>
 
 <footer
