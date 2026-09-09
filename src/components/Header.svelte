@@ -102,7 +102,7 @@
     display: inline-flex;
     align-items: center;
     white-space: nowrap;
-    min-width: 160px;
+    min-width: 200px;
   }
 
   .cursor {
@@ -267,7 +267,7 @@
       border-top: 1px solid #000;
     }
 
-    .nav-menu:global(.active) {
+    .nav-menu.active {
       display: block;
     }
 
@@ -275,7 +275,7 @@
       padding-left: 0;
     }
 
-    :global(icon) {
+    :global(.icon) {
       height: 20px;
       width: 20px;
       align-items: center;

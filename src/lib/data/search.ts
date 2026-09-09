@@ -20,13 +20,21 @@ export const searchIndex: SearchEntry[] = [
   {
     title: "Robotics HiWi",
     context: "Working student job at the KIT Robotics Institute building automation pipelines.",
-    route: "/resume",
+    route: "/Benedikt_Engel_Resume.pdf",
     section: "Resume",
   },
   {
     title: "Fullstack Developer",
     context: "Working student job as Fullstack Developer at Lexaru GmbH.",
-    route: "/resume",
+    route: "/Benedikt_Engel_Resume.pdf",
+    section: "Resume",
+  },
+
+  {
+    title: "Research Analyst",
+    context:
+      "Data-driven Analysis with focus on the automotive Sector. Developed webscraping tools.",
+    route: "/Benedikt_Engel_Resume.pdf",
     section: "Resume",
   },
 
