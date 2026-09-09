@@ -19,9 +19,9 @@
   }
 
   .default {
-    background: #f0f4f8;
-    border: 1px solid #d9e2ec;
-    color: #334e68;
+    background: var(--color-pill-bg);
+    border: 1px solid var(--color-border);
+    color: var(--color-pill-text);
   }
   .alert {
     background: #ffe3e3;

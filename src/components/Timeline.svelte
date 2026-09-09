@@ -241,7 +241,7 @@
     max-width: var(--container-width);
     margin: 20px auto;
     padding-left: 80px;
-    background-color: #fafafa;
+    background-color: var(--color-surface);
   }
 
   .timeline-container::before {
@@ -251,7 +251,7 @@
     top: 16px;
     bottom: 16px;
     width: 2px;
-    background-color: #e5e7eb;
+    background-color: var(--color-border);
   }
 
   .timeline-entry {
@@ -268,7 +268,7 @@
   }
 
   .timeline-entry:hover {
-    background-color: rgba(0, 0, 0, 0.03);
+    background-color: var(--color-hover);
     border-radius: 16px;
   }
 
@@ -280,8 +280,8 @@
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background-color: white;
-    border: 2px solid #111;
+    background-color: var(--color-bg);
+    border: 2px solid var(--color-text);
     transition:
       transform 0.2s ease,
       background-color 0.2s ease,
@@ -289,8 +289,8 @@
   }
 
   .timeline-entry:hover::before {
-    background-color: rgb(252 190 3 / 70%);
-    border-color: rgb(252 190 3 / 70%);
+    background-color: var(--color-accent-soft);
+    border-color: var(--color-accent-soft);
     transform: scale(1.3);
   }
 
@@ -303,19 +303,19 @@
   .timeline-date {
     font-size: 0.85rem;
     font-family: monospace;
-    color: #666;
+    color: var(--color-muted);
     margin: 0 0 4px 0;
   }
 
   .timeline-role {
     font-weight: 600;
     font-size: 1.1rem;
-    color: #111;
+    color: var(--color-text);
   }
 
   .timeline-body p {
     font-size: 0.95rem;
-    color: #444;
+    color: var(--color-muted);
     margin: 0 0 8px 0;
     line-height: 1.5;
   }
@@ -324,7 +324,7 @@
     margin: 0;
     padding-left: 20px;
     font-size: 0.9rem;
-    color: #444;
+    color: var(--color-muted);
   }
 
   .timeline-list li {
