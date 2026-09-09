@@ -77,7 +77,7 @@
 
   <a href="/projects" class="timeline-entry">
     <div class="timeline-header">
-      <h3 class="timeline-date">Oct 2025 - October 2025</h3>
+      <h3 class="timeline-date">Oct 2025 - Jan 2026</h3>
       <span class="timeline-role"
         >Founded TableXAI - Table extraction Web application</span
       >
