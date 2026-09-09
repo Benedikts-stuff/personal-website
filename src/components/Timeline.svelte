@@ -1,4 +1,11 @@
-<div class="timeline-container">
+<div
+  class="container"
+  style="max-width: var(--container-width); margin: 60px auto 0 auto;"
+>
+  <h3 style="margin: 0; font-size: 20px;">Experience & Projects</h3>
+</div>
+
+<div class="timeline-container" style="margin-top: 20px;">
   <a href="/resume" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">April 2026 - Present</h3>
@@ -222,7 +229,7 @@
     </div>
     <div class="timeline-body">
       <p>
-        Bachelors degree in Computer Science with focus on theory, ML and math.
+        Bachelor's degree in Computer Science with focus on theory, ML and math.
       </p>
     </div>
   </a>
@@ -232,8 +239,9 @@
   .timeline-container {
     position: relative;
     max-width: var(--container-width);
-    margin: 50px auto;
+    margin: 20px auto;
     padding-left: 80px;
+    background-color: #fafafa;
   }
 
   .timeline-container::before {
