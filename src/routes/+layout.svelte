@@ -25,7 +25,7 @@
 
 <hr
   class="separator"
-  style="border: none; border-top: 1px solid #ccc; margin: 30px auto; width: 100%; max-width: var(--container-width, 1200px);"
+  style="border: none; border-top: 1px solid var(--color-border); margin: 30px auto; width: 100%; max-width: var(--container-width);"
 />
 
 {@render children()}

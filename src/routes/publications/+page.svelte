@@ -74,11 +74,11 @@
   .accordion-container {
     display: flex;
     flex-direction: column;
-    border-top: 1px solid var(--color-accent, #e5e7eb);
+    border-top: 1px solid var(--color-border);
   }
 
   .accordion-item {
-    border-bottom: 1px solid var(--color-accent, #e5e7eb);
+    border-bottom: 1px solid var(--color-border);
   }
 
   .accordion-header {
@@ -94,12 +94,12 @@
       border-radius 0.3s ease;
   }
   .accordion-header:hover {
-    background-color: rgba(0, 0, 0, 0.03);
+    background-color: var(--color-hover);
     border-radius: 24px;
   }
 
   .accordion-header.is-open {
-    background-color: rgba(0, 0, 0, 0.02);
+    background-color: var(--color-hover);
   }
 
   .header-left {
@@ -111,18 +111,18 @@
   .project-year {
     font-family: monospace;
     font-size: 0.9rem;
-    color: #666;
+    color: var(--color-muted);
   }
 
   .project-title {
     font-size: 1.1rem;
     font-weight: 600;
-    color: #111;
+    color: var(--color-text);
   }
 
   .indicator {
     font-size: 1.2rem;
-    color: #666;
+    color: var(--color-muted);
     font-weight: 300;
   }
 
@@ -143,7 +143,7 @@
   .content-inner p {
     margin-top: 8px;
     margin-bottom: 16px;
-    color: #444;
+    color: var(--color-muted);
     line-height: 1.6;
     font-size: 0.95rem;
   }
@@ -158,11 +158,11 @@
   .pill {
     font-size: 0.75rem;
     font-family: monospace;
-    background-color: #f3f4f6;
-    color: #374151;
+    background-color: var(--color-pill-bg);
+    color: var(--color-pill-text);
     padding: 4px 10px;
     border-radius: 15px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid var(--color-border);
     margin-top: 10px;
   }
 
@@ -171,7 +171,7 @@
     margin-bottom: 20px;
     font-size: 0.9rem;
     font-weight: 600;
-    color: #111;
+    color: var(--color-text);
     text-decoration: none;
     padding-bottom: 2px;
     transition: opacity 0.2s ease;
@@ -186,7 +186,7 @@
     margin: 0;
     padding-left: 20px;
     font-size: 0.9rem;
-    color: #444;
+    color: var(--color-muted);
   }
 
   .bullet-list li {

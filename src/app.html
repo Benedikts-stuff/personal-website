@@ -1,4 +1,13 @@
 <!doctype html>
+
+<script>
+  (() => {
+    const stored = localStorage.getItem("theme");
+    document.documentElement.dataset.theme =
+      stored ?? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  })();
+</script>
+
 <html lang="en">
   <head>
     <meta charset="utf-8" />

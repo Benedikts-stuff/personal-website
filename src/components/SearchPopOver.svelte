@@ -182,7 +182,12 @@
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 <div class="overlay" onclick={(e) => e.target === e.currentTarget && onClose()}>
   <div class="panel">
-    <input bind:value={query} placeholder="Search…" use:focusNow />
+    <input
+      bind:value={query}
+      placeholder="Search…"
+      use:focusNow
+      style="color: var(--magnify-color);"
+    />
     <ul>
       {#each results as result (result.route + result.title)}
         {@const Icon =
@@ -223,11 +228,11 @@
   }
   .panel {
     width: min(580px, 90vw);
-    background: rgb(255 255 255 / 0.3);
+    background: var(--glass-bg);
     backdrop-filter: blur(6px);
-    border: 1px solid rgb(255 255 255 / 0.5);
+    border: 1px solid var(--glass-border);
     border-radius: 24px;
-    box-shadow: 0 20px 60px rgb(0 0 0 / 0.25);
+    box-shadow: var(--shadow-panel);
     overflow: hidden;
     max-height: 1000px;
     overflow-y: auto;
@@ -255,7 +260,7 @@
   }
 
   .panel ul:not(:empty) {
-    border-top: 1px solid rgb(0 0 0 / 0.2);
+    border-top: 1px solid var(--color-border);
     padding: 0.5rem 0;
   }
 
@@ -269,11 +274,11 @@
   }
 
   .panel a:hover {
-    background: rgb(0 0 0 / 0.06);
+    background: var(--color-hover);
   }
 
   .icon {
-    color: #666;
+    color: var(--color-muted);
     font-size: 20px;
     display: flex;
   }

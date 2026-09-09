@@ -26,6 +26,8 @@
   import SelfhstWindowsRetro from "~icons/selfhst/windows-retro";
   import LogosDockerIcon from "~icons/logos/docker-icon";
   import MaterialSymbolsKeyboardDoubleArrowUp from "~icons/material-symbols/keyboard-double-arrow-up";
+  import MdiLightbulbOff from "~icons/mdi/lightbulb-off";
+  import MdiLightbulbOn from "~icons/mdi/lightbulb-on";
 
   const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm currently pursuing my Master's degree in Computer Science at the <span class="tooltip">Karlsruhe Institute of Technology <span class="tooltiptext">Top-tier technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a strong focus on Machine Learning, Data Science, and Robotics. 
 
@@ -38,6 +40,17 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   let linkText = $state("benedikt.engel31415@gmail.com");
 
   let currentPic = $state(profilePic);
+
+  let isDark = $state(
+    typeof document !== "undefined" &&
+      document.documentElement.dataset.theme === "dark",
+  );
+
+  function toggleTheme() {
+    isDark = !isDark;
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    localStorage.setItem("theme", isDark ? "dark" : "light");
+  }
 
   function alterPic() {
     if (currentPic === profilePic) {
@@ -88,17 +101,34 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     style="display: grid; grid-template-columns: 1fr 5fr; gap: 20px; max-width: var(--container-width); margin: 0 auto"
   >
     <div
-      style="display: flex; justify-content: center; align-items: center; padding-right: 15px; background-color: var(--color-bg);"
+      style="display: inline-flex; flex-direction: column; padding-right: 15px; background-color: var(background-color: var(--color-bg));"
     >
       <!-- svelte-ignore a11y_click_events_have_key_events -->
-      <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
-      <img
-        src={currentPic}
-        onclick={alterPic}
-        alt="Benedikt Engel"
-        style="width: 180px; height: 180px; border-radius: 50%;"
-        class="profilePic"
-      />
+      <!-- svelte-ignore a11y_no_static_element_interactions -->
+      <div
+        class="darkmode-btn"
+        onclick={toggleTheme}
+        style="margin-bottom: 50px;"
+      >
+        {#if isDark}
+          <MdiLightbulbOn style="color: var(--color-accent);" />
+        {:else}
+          <MdiLightbulbOff />
+        {/if}
+      </div>
+      <div
+        style="display: flex; justify-content: center; align-items: center; padding-right: 15px; background-color: var(--color-bg);"
+      >
+        <!-- svelte-ignore a11y_click_events_have_key_events -->
+        <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
+        <img
+          src={currentPic}
+          onclick={alterPic}
+          alt="Benedikt Engel"
+          style="width: 180px; height: 180px; border-radius: 50%;"
+          class="profilePic"
+        />
+      </div>
     </div>
     <div style="padding-left: 1.5rem;">
       <div
@@ -131,13 +161,13 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   </div>
   <div
     class="container footer-container"
-    style=" margin-top: 10px; padding-bottom: 5px; border-top: 1px solid var(--color-accent); border-bottom: 1px solid var(--color-accent);"
+    style=" margin-top: 10px; padding-bottom: 5px; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);"
   >
     <!-- svelte-ignore a11y_click_events_have_key_events -->
     <!-- svelte-ignore a11y_no_static_element_interactions -->
     <div
       onclick={copyButton}
-      class=" footer-item email-btn action-btn"
+      class="footer-item email-btn action-btn"
       title="Click to copy"
     >
       <MdiEmailArrowRight style="margin-right: 8px;" /><span>{linkText}</span>
@@ -157,7 +187,9 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
         data-sveltekit-reload
         class="action-btn"
       >
-        <MdiGithubBox style="margin-right: 8px; color: black;" />GitHub
+        <MdiGithubBox
+          style="margin-right: 8px; color: var(--color-text);"
+        />GitHub
       </a>
     </div>
 
@@ -297,7 +329,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     margin-right: 45px;
     background: transparent;
     border: none;
-    color: #111;
+    color: var(--color-text);
     font-size: 0.85rem;
     cursor: pointer;
     border-radius: 0px;
@@ -306,7 +338,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   }
 
   .back-to-top:hover {
-    background-color: rgba(0, 0, 0, 0.05);
+    background-color: var(--color-hover);
     border-radius: 24px;
   }
 
@@ -324,7 +356,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
 
   .skill-column {
     padding: 16px;
-    border-right: 1px solid rgba(0, 0, 0, 0.1);
+    border-right: 1px solid var(--color-border);
   }
   .skill-column:last-child {
     border-right: none;
@@ -334,7 +366,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: #666;
+    color: var(--color-muted);
     margin-top: 0;
     margin-bottom: 12px;
   }
@@ -355,7 +387,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     padding: 6px 8px;
     font-size: 0.9rem;
     font-weight: 500;
-    color: #111;
+    color: var(--color-text);
     background-color: transparent;
     border-radius: 0px;
     cursor: default;
@@ -365,7 +397,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   }
 
   .list-item:hover {
-    background-color: rgba(0, 0, 0, 0.06);
+    background-color: var(--color-hover);
     border-radius: 24px;
   }
 
@@ -382,7 +414,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
       border-right: 1px solid var(--color-accent);
     }
     .skill-column {
-      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+      border-bottom: 1px solid var(--color-border);
     }
   }
   @media (max-width: 500px) {
@@ -405,7 +437,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     flex: 1;
     display: flex;
     align-items: center;
-    color: #666;
+    color: var(--color-muted);
   }
 
   .profilePic {
@@ -441,7 +473,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     display: inline-flex;
     align-items: center;
     text-align: center;
-    color: black;
+    color: var(--color-text);
     text-decoration: none;
     padding: 4px 8px;
     border-radius: 24px;
@@ -450,8 +482,29 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
       transform 0.1s ease;
   }
 
+  .darkmode-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    flex-direction: column;
+    color: var(--color-text);
+    text-decoration: none;
+    padding: 4px 8px;
+    transition:
+      background-color 0.2s ease,
+      transform 0.1s ease;
+  }
+
   .action-btn:hover {
-    background-color: rgba(0, 0, 0, 0.06);
+    background-color: var(--color-hover);
+  }
+
+  .darkmode-btn:hover {
+    background-color: var(--color-hover);
   }
 
   .action-btn:active {
@@ -468,7 +521,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   .toggle-label {
     font-size: 0.75rem;
     font-weight: 600;
-    color: #666;
+    color: var(--color-muted);
     text-transform: uppercase;
     letter-spacing: 0.05em;
   }
@@ -485,7 +538,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     display: inline-block;
     width: 36px;
     height: 20px;
-    background-color: #e5e7eb;
+    background-color: var(--color-border);
     border-radius: 20px;
     transition: background-color 0.3s ease;
   }
@@ -504,7 +557,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   }
 
   input:checked + .slider {
-    background-color: black;
+    background-color: var(--color-accent);
   }
 
   input:checked + .slider:before {
