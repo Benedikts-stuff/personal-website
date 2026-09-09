@@ -20,6 +20,34 @@
     </div>
   </a>
 
+  <a href="/projetcs" class="timeline-entry">
+    <div class="timeline-header">
+      <h3 class="timeline-date">June 2026 - June 2026</h3>
+      <span class="timeline-role"
+        >ML Hackathon: Sensor Data Classification @ AIMAT (KIT)</span
+      >
+    </div>
+    <div class="timeline-body">
+      <p>
+        Participated in a competitive university hackathon focused on
+        classifying complex, heavily distorted sensor data using ResNet18
+        (preTrained then finetuned). Engineered features and trained a robust
+        model under strict time constraints without using guided templates.
+      </p>
+
+      <ul class="timeline-list">
+        <li>
+          Achieved &gt;88% overall accuracy on the hidden test set, clearly
+          outperforming the baseline.
+        </li>
+        <li>
+          Techniques: Ensemlbe, TTA, Image Preprocessing, Data Augmentation
+        </li>
+        <li>Secured bonus placement based on model performance metrics.</li>
+      </ul>
+    </div>
+  </a>
+
   <a href="/publications" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">April 2026 - August 2026</h3>

@@ -6,8 +6,32 @@ export interface Project {
   externaLink?: string;
   bullets?: string[];
 }
-
 export const projects: Project[] = [
+  {
+    title: "Personal Portfolio: Minimalist Data-Sheet Design",
+    year: "2026",
+    description:
+      "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet.",
+    techStack: ["Svelte 5", "TypeScript", "CSS"],
+    bullets: [
+      "100/100 Lighthouse score (Performance & Accessibility).",
+      "Custom CSS-Grid animations for butter-smooth accordion rendering without heavy JS libraries.",
+      "Custom Search function using 3-gram Jaccard coefficient.",
+      "CSS variables for darkmode and bionic reading",
+    ],
+  },
+  {
+    title: "ML Hackathon: Sensor Data Classification",
+    year: "2026",
+    description:
+      "Participated in a competitive university hackathon focused on classifying complex, heavily distorted sensor data using ResNet18 (preTrained then finetuned). Engineered features and trained a robust model under strict time constraints without using guided templates.",
+    techStack: ["Python", "PyTorch", "Pandas", "Sensor Data", "ResNet18"],
+    bullets: [
+      "Achieved >88% overall accuracy on the hidden test set, clearly outperforming the baseline.",
+      "Techniques: Ensemlbe, TTA, Image Preprocessing, Data Augmentation",
+      "Secured bonus placement based on model performance metrics.",
+    ],
+  },
   {
     title: "Offline Video Person Detection",
     year: "2026",
