@@ -33,6 +33,7 @@
 
 I thrive at the intersection of applied AI and software engineering. Working alongside my studies as a <span class="tooltip">working student<span class="tooltiptext">A working student is a student who, in addition to their full-time studies at a university, is employed by a company on a more-than-marginal basis.</span></span>, my journey has taken me from developing robotics software at our <span class="tooltip">Robotics Institute <span class="tooltiptext"><a href="https://h2t.iar.kit.edu/" style="text-decoration: underline; color: inherit;">High Performance Humanoid Technologies Lab (H²T)</a></span></span>, to building automated data pipelines as a Research Analyst at <span class="tooltip">Horváth & Partners<span class="tooltiptext">Top-tier German Management Consulting: <a href="https://www.horvath-partners.com/de/" style="text-decoration: underline; color: inherit;">Horváth</a></span></span>, to my current role engineering scalable, AI-driven applications as a Full-Stack Developer at <span class="tooltip">Lexaru<span class="tooltiptext">Successful Legal-Tech Start-Up: <a href="https://www.lexaru.de/" style="text-decoration: underline; color: inherit;">Lexaru</a></span></span>. 
 
+
 Whether I'm researching contextual multi-armed bandits, launching entrepreneurial side-projects like TableXAI, or designing fluid web architectures, I love building things.  Let's make it happen! <br><br> 
 I am always open to exchanging ideas. If you would like to discuss something, please don't hesitate to reach out!`;
 
@@ -190,26 +191,38 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Languages</h4>
       <ul class="skill-list">
-        <li class="list-item">
+        <li
+          class="list-item tooltip"
+          style="cursor: help; border-bottom: none;"
+        >
           <span class="skill-icon" style="color: #306998;"
             ><MdiLanguagePython /></span
           >Python
+          <span class="tooltiptext"
+            >Used in: TableXAI, Sourcerer, RAG Chat, Sentiment Analysis, Fluxio,
+            Tiny YoloV2</span
+          >
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon" style="color: #3178C6;"
             ><MdiLanguageTypescript /></span
-          > Typescript
+          >Typescript
+          <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span
+          >
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon" style="color: #004482;"
             ><MdiCplusplus /></span
           >C++
+          <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><MdiLanguageJava /></span>Java
+          <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><MdiLanguageHaskell /></span>Haskell
+          <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
         </li>
       </ul>
     </div>
@@ -217,12 +230,15 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Frontend</h4>
       <ul class="skill-list">
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><VscodeIconsFileTypeSvelte /></span>Svelte
+          <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span
+          >
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon" style="color: #41B883;"><MdiVuejs /></span
           >Vue.js
+          <span class="tooltiptext">Used in: TableXAI MVP Web Service</span>
         </li>
       </ul>
     </div>
@@ -230,18 +246,25 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Backend & DB</h4>
       <ul class="skill-list">
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><DeviconPostgresql /></span>PostgreSQL
+          <span class="tooltiptext">Used in: TableXAI Account Management</span>
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><DeviconMongodb /></span>MongoDB
+          <span class="tooltiptext">Used in: Various Web Projects</span>
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><VscodeIconsFileTypeLightDrizzleOrm /></span
           >Drizzle ORM
+          <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span
+          >
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><LogosChroma /></span>Chroma DB
+          <span class="tooltiptext"
+            >Used in: Ollama Mini RAG Chat Vector Storage</span
+          >
         </li>
       </ul>
     </div>
@@ -249,17 +272,25 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">ML & Data</h4>
       <ul class="skill-list">
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><MaterialIconThemePytorch /></span>PyTorch
+          <span class="tooltiptext"
+            >Used in: Tiny YoloV2 on Jetson Nano, Budgeted Contextual MAB</span
+          >
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><DeviconTensorflow /></span>TensorFlow
+          <span class="tooltiptext">Used in: Deep Learning Coursework</span>
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><LineiconsPaddle /></span>PaddleOCR
+          <span class="tooltiptext"
+            >Used in: TableXAI Local Extraction Pipeline</span
+          >
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><IconParkOutlineSafeRetrieval /></span>RAG
+          <span class="tooltiptext">Used in: Ollama Mini Chat System</span>
         </li>
       </ul>
     </div>
@@ -267,17 +298,27 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Systems</h4>
       <ul class="skill-list">
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><GriddyIconsLinux /></span>Linux
+          <span class="tooltiptext"
+            >Used in: H²T Lab Robotics, Jetson Nano Deployment</span
+          >
         </li>
-        <li class="list-item">
-          <span class="skill-icon"><GravityUiLogoMacos /></span>MacoS
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
+          <span class="skill-icon"><GravityUiLogoMacos /></span>MacOS
+          <span class="tooltiptext"
+            >Used as: Primary Development Environment</span
+          >
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><SelfhstWindowsRetro /></span>Windows
+          <span class="tooltiptext">Used for: Everyday Tasks</span>
         </li>
-        <li class="list-item">
+        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
           <span class="skill-icon"><LogosDockerIcon /></span>Docker
+          <span class="tooltiptext"
+            >Used in: Containerized Deployments & Local Dev</span
+          >
         </li>
       </ul>
     </div>

@@ -6,7 +6,7 @@
 </div>
 
 <div class="timeline-container" style="margin-top: 20px;">
-  <a href="/resume" class="timeline-entry">
+  <a href="/resume" class="timeline-entry first">
     <div class="timeline-header">
       <h3 class="timeline-date">April 2026 - Present</h3>
       <span class="timeline-role">Full Stack Developer @ Lexaru</span>
@@ -292,6 +292,19 @@
     background-color: var(--color-accent-soft);
     border-color: var(--color-accent-soft);
     transform: scale(1.3);
+  }
+
+  .first::before {
+    width: 16px;
+    height: 16px;
+    left: -31px;
+    background-color: #4a7c59;
+    border-color: #4a7c59;
+  }
+
+  .first:hover::before {
+    background-color: #4a7c59;
+    border-color: #4a7c59;
   }
 
   .timeline-header {
