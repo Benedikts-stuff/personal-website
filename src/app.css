@@ -125,6 +125,23 @@ mark {
   z-index: 1;
 }
 
+@media (max-width: 500px) {
+  .tooltiptext {
+    max-width: 90vw;
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    white-space: normal;
+    z-index: 9999;
+  }
+  .tooltip:hover .tooltiptext,
+  .tooltip.active .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
 .tooltip:hover .tooltiptext {
   visibility: visible;
   opacity: 1;

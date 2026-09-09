@@ -96,29 +96,18 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
 </script>
 
 <main style="margin-top: 20px;">
-  <div
-    class="container"
-    style="display: grid; grid-template-columns: 1fr 5fr; gap: 20px; max-width: var(--container-width); margin: 0 auto"
-  >
-    <div
-      style="display: inline-flex; flex-direction: column; padding-right: 15px; background-color: var(background-color: var(--color-bg));"
-    >
+  <div class="container hero-grid">
+    <div class="hero-left">
       <!-- svelte-ignore a11y_click_events_have_key_events -->
       <!-- svelte-ignore a11y_no_static_element_interactions -->
-      <div
-        class="darkmode-btn"
-        onclick={toggleTheme}
-        style="margin-bottom: 50px;"
-      >
+      <div class="darkmode-btn toggle-bulb" onclick={toggleTheme}>
         {#if isDark}
           <MdiLightbulbOn style="color: var(--color-accent);" />
         {:else}
           <MdiLightbulbOff />
         {/if}
       </div>
-      <div
-        style="display: flex; justify-content: center; align-items: center; padding-right: 15px; background-color: var(--color-bg);"
-      >
+      <div class="profile-pic-wrapper">
         <!-- svelte-ignore a11y_click_events_have_key_events -->
         <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
         <img
@@ -130,20 +119,11 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
         />
       </div>
     </div>
-    <div style="padding-left: 1.5rem;">
-      <div
-        style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.3rem; margin-bottom: 1rem;"
-      >
-        <div
-          style="margin-bottom: 0; margin-top: 0; font-weight: bold; font-size: 1.17em;"
-        >
-          About me
-        </div>
+    <div class="hero-right">
+      <div class="about-header">
+        <div class="about-title">About me</div>
         <label class="bionic-toggle" title="Toggle Bionic Reading">
-          <span
-            class="toggle-label"
-            style="display: inline-flex; align-items: center;"
-          >
+          <span class="toggle-label">
             {#if bionify}
               {@html bionic("Bionic")}
             {:else}
@@ -154,7 +134,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
           <span class="slider"></span>
         </label>
       </div>
-      <p>
+      <p class="about-text">
         {@html aboutHtml}
       </p>
     </div>
@@ -346,6 +326,48 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     transform: scale(0.95);
   }
 
+  .toggle-bulb {
+    margin-bottom: 50px;
+    align-self: center;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    gap: 20px;
+    max-width: var(--container-width);
+    margin: 0 auto;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    padding-right: 15px;
+    background-color: var(--color-bg);
+  }
+
+  .hero-right {
+    padding-left: 1.5rem;
+  }
+
+  .about-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .about-title {
+    margin: 0;
+    font-weight: bold;
+    font-size: 1.17em;
+  }
+
+  .about-text {
+    line-height: 1.6;
+    color: var(--color-text);
+  }
+
   .skills-container {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -407,7 +429,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     opacity: 0.8;
   }
 
-  @media (max-width: 800px) {
+  @media (max-width: 768px) {
     .skills-container {
       grid-template-columns: repeat(2, 1fr);
       border-left: 1px solid var(--color-accent);
@@ -440,7 +462,17 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     color: var(--color-muted);
   }
 
+  .profile-pic-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-bg);
+  }
+
   .profilePic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
     cursor: pointer;
     transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
   }
@@ -519,6 +551,8 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   }
 
   .toggle-label {
+    display: inline-flex;
+    align-items: center;
     font-size: 0.75rem;
     font-weight: 600;
     color: var(--color-muted);
@@ -564,7 +598,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     transform: translateX(16px);
   }
 
-  @media (max-width: 963px) {
+  @media (max-width: 768px) {
     .footer-container {
       flex-direction: column;
       align-items: center;
@@ -574,6 +608,25 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     .footer-item {
       justify-content: center;
       width: 100%;
+    }
+
+    .hero-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+
+    .hero-left {
+      padding-right: 0;
+      align-items: center;
+    }
+
+    .toggle-bulb {
+      margin-bottom: 20px;
+      align-self: center;
+    }
+
+    .hero-right {
+      padding-left: 0;
     }
   }
 </style>

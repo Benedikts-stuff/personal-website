@@ -59,12 +59,17 @@
           {#if name === "Resume"}
             <a
               href={link}
+              onclick={toggleMenu}
               target="_blank"
               rel="noopener noreferrer"
               data-sveltekit-reload>{name}</a
             >
           {:else}
-            <a href={link} class:active={page.url.pathname === link}>{name}</a>
+            <a
+              href={link}
+              onclick={toggleMenu}
+              class:active={page.url.pathname === link}>{name}</a
+            >
           {/if}
         </li>
       {/each}
