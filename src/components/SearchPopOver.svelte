@@ -229,6 +229,8 @@
     border-radius: 24px;
     box-shadow: 0 20px 60px rgb(0 0 0 / 0.25);
     overflow: hidden;
+    max-height: 1000px;
+    overflow-y: auto;
   }
 
   .panel input {
@@ -285,6 +287,11 @@
     font-weight: 600;
   }
   .context {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+    line-clamp: 5;
+    overflow: hidden;
     font-size: 0.85rem;
     color: var(--color-muted);
     text-decoration: none;

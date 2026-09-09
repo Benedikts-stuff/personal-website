@@ -16,7 +16,7 @@
 
   const links: [string, string][] = [
     ["/", "Home"],
-    ["/resume", "Resume"],
+    ["/Benedikt_Engel_Resume.pdf", "Resume"],
     ["/projects", "Projects"],
     ["/publications", "Publications"],
   ];
@@ -47,11 +47,25 @@
     <span></span>
   </button>
 
-  <nav class="nav-menu" class:active={isMenuOpen} id="navMenu">
+  <nav
+    class="nav-menu"
+    style="max-width: 780px;"
+    class:active={isMenuOpen}
+    id="navMenu"
+  >
     <ul>
       {#each links as [link, name]}
         <li>
-          <a href={link} class:active={page.url.pathname === link}>{name}</a>
+          {#if name === "Resume"}
+            <a
+              href={link}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-sveltekit-reload>{name}</a
+            >
+          {:else}
+            <a href={link} class:active={page.url.pathname === link}>{name}</a>
+          {/if}
         </li>
       {/each}
       <li>
