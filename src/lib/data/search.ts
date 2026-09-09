@@ -1,3 +1,6 @@
+import { publications } from "./publications.ts";
+import { projects } from "./projects.ts";
+
 export interface SearchEntry {
   title: string;
   context: string;
@@ -13,32 +16,31 @@ export const searchIndex: SearchEntry[] = [
     route: "/",
     section: "About",
   },
+
   {
     title: "Robotics HiWi",
     context: "Working student job at the KIT Robotics Institute building automation pipelines.",
     route: "/resume",
     section: "Resume",
   },
-
   {
-    title: "Bachelor Arbeit: Budgeted Contextual Multi-Armed Bandits",
-    context:
-      "Analysis of existing bandit algorithms, creating of new algorithms using ML, and empirical evaluation.",
-    route: "/publications",
-    section: "Publications",
-  },
-
-  {
-    title: "Fullstack devloper",
-    context: "Fullstack Developer using at Lexaru GmbH",
+    title: "Fullstack Developer",
+    context: "Working student job as Fullstack Developer at Lexaru GmbH.",
     route: "/resume",
     section: "Resume",
   },
 
-  {
-    title: "Person detection - TinYolo V2",
-    context: "Offline person detection using TinyYolo V2 running on a Jetson Nano",
+  ...publications.map((p) => ({
+    title: p.title,
+    context: p.topics.join(", ") + ". " + p.summary,
+    route: "/publications",
+    section: "Publications",
+  })),
+
+  ...projects.map((p) => ({
+    title: p.title,
+    context: p.description + " " + p.techStack.join(", "),
     route: "/projects",
     section: "Projects",
-  },
+  })),
 ];
