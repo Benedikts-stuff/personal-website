@@ -25,6 +25,7 @@
   import GravityUiLogoMacos from "~icons/gravity-ui/logo-macos";
   import SelfhstWindowsRetro from "~icons/selfhst/windows-retro";
   import LogosDockerIcon from "~icons/logos/docker-icon";
+  import MaterialSymbolsKeyboardDoubleArrowUp from "~icons/material-symbols/keyboard-double-arrow-up";
 
   const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm currently pursuing my Master's degree in Computer Science at the <span class="tooltip">Karlsruhe Institute of Technology <span class="tooltiptext">Top-tier technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a strong focus on Machine Learning, Data Science, and Robotics. 
 
@@ -275,12 +276,44 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
 
 <footer
   class="container"
-  style="text-align: center; padding: 10px; border: solid; max-width: var(--container-width); margin: 20px auto 0 auto;"
+  style="display: flex; justify-content: space-between; text-align: center; padding: 10px; max-width: var(--container-width); margin: 20px auto 0 auto;"
 >
-  Test footer
+  <span>© 2026 Benedikt Engel</span>
+  <button
+    class="back-to-top"
+    onclick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+  >
+    <MaterialSymbolsKeyboardDoubleArrowUp /> Back to Top <MaterialSymbolsKeyboardDoubleArrowUp
+    />
+  </button>
+  <a href="/imprint" style="text-decoration: none; color: inherit;">Imprint</a>
 </footer>
 
 <style>
+  .back-to-top {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-right: 45px;
+    background: transparent;
+    border: none;
+    color: #111;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border-radius: 0px;
+    transition: all 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    align-items: center;
+  }
+
+  .back-to-top:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 24px;
+  }
+
+  .back-to-top:active {
+    transform: scale(0.95);
+  }
+
   .skills-container {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
