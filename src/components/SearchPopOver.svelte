@@ -234,7 +234,7 @@
     border-radius: 24px;
     box-shadow: var(--shadow-panel);
     overflow: hidden;
-    max-height: 1000px;
+    max-height: 100vw;
     overflow-y: auto;
   }
 
