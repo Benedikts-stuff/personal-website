@@ -7,6 +7,8 @@
   import MdiMagnify from "~icons/mdi/magnify";
   import type { ColorBucket } from "./types.ts";
 
+  const resumeLink = "/Benedikt_Engel_Resume.pdf";
+
   let { onClose }: { onClose: () => void } = $props();
   let query: string = $state("");
 
@@ -234,7 +236,7 @@
     border-radius: 24px;
     box-shadow: var(--shadow-panel);
     overflow: hidden;
-    max-height: 100vw;
+    max-height: 70vh;
     overflow-y: auto;
   }
 

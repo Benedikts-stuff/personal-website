@@ -14,11 +14,11 @@ export const projects: Project[] = [
       "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet.",
     techStack: ["Svelte 5", "TypeScript", "CSS"],
     bullets: [
-      "100/100 Lighthouse score (Performance & Accessibility).",
-      "Custom CSS-Grid animations for butter-smooth accordion rendering without heavy JS libraries.",
       "Custom Search function using 3-gram Jaccard coefficient.",
-      "CSS variables for darkmode and bionic reading",
+      "Custom CSS-Grid animations for butter-smooth accordion rendering without heavy JS libraries.",
+      "Minimalist 2 layer design: First layer for sharp edges and precision, second layer soft with rounded corners (on hover).",
     ],
+    externaLink: "https://github.com/Benedikts-stuff/personal-website",
   },
   {
     title: "ML Hackathon: Sensor Data Classification",

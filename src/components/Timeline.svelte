@@ -1,3 +1,7 @@
+<script lang="ts">
+  const resumeLink = "/Benedikt_Engel_Resume.pdf";
+</script>
+
 <div
   class="container"
   style="max-width: var(--container-width); margin: 60px auto 0 auto;"
@@ -6,7 +10,13 @@
 </div>
 
 <div class="timeline-container" style="margin-top: 20px;">
-  <a href="/resume" class="timeline-entry first">
+  <a
+    href={resumeLink}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-sveltekit-reload
+    class="timeline-entry first"
+  >
     <div class="timeline-header">
       <h3 class="timeline-date">April 2026 - Present</h3>
       <span class="timeline-role">Full Stack Developer @ Lexaru</span>
@@ -20,7 +30,7 @@
     </div>
   </a>
 
-  <a href="/projetcs" class="timeline-entry">
+  <a href="/projects" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">June 2026 - June 2026</h3>
       <span class="timeline-role"
@@ -123,7 +133,13 @@
     </div>
   </a>
 
-  <a href="/resume" class="timeline-entry">
+  <a
+    href={resumeLink}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-sveltekit-reload
+    class="timeline-entry"
+  >
     <div class="timeline-header">
       <h3 class="timeline-date">October 2025 - Present</h3>
       <span class="timeline-role">M.Sc. Computer Science @ KIT</span>
@@ -156,46 +172,13 @@
     </div>
   </a>
 
-  <a href="/projects" class="timeline-entry">
-    <div class="timeline-header">
-      <h3 class="timeline-date">April 2025 - April 2026</h3>
-      <span class="timeline-role">Knowledge Management Tool</span>
-    </div>
-    <div class="timeline-body">
-      <p>
-        Web application using Groq API to quickly create, summarize and save
-        snapshots of websites during intensive research.
-      </p>
-    </div>
-  </a>
-
-  <a href="/projects" class="timeline-entry">
-    <div class="timeline-header">
-      <h3 class="timeline-date">April 2025 - April 2026</h3>
-      <span class="timeline-role">Company sentiment Analysis</span>
-    </div>
-    <div class="timeline-body">
-      <p>
-        Scrape reviews of companies from Trustpilot or Kununu and generate a
-        Sentiment analysis using Llama-3.3-70b, BERT and word matching.
-      </p>
-    </div>
-  </a>
-
-  <a href="/projects" class="timeline-entry">
-    <div class="timeline-header">
-      <h3 class="timeline-date">April 2025 - April 2026</h3>
-      <span class="timeline-role">Ollama RAG Chat</span>
-    </div>
-    <div class="timeline-body">
-      <p>
-        Locally running RAG chat using local AI models (Ollama) to provide
-        answers based on ingested PDF documents for efficient research.
-      </p>
-    </div>
-  </a>
-
-  <a href="/resume" class="timeline-entry">
+  <a
+    href={resumeLink}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-sveltekit-reload
+    class="timeline-entry"
+  >
     <div class="timeline-header">
       <h3 class="timeline-date">April 2025 - April 2026</h3>
       <span class="timeline-role">Research Analyst @ Horváth</span>
@@ -250,7 +233,13 @@
     </div>
   </a>
 
-  <a href="/resume" class="timeline-entry">
+  <a
+    href={resumeLink}
+    target="_blank"
+    rel="noopener noreferrer"
+    data-sveltekit-reload
+    class="timeline-entry"
+  >
     <div class="timeline-header">
       <h3 class="timeline-date">October 2021 - September 2025</h3>
       <span class="timeline-role">B.Sc. Computer Science @ KIT</span>
