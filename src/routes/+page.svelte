@@ -25,7 +25,6 @@
   import GravityUiLogoMacos from "~icons/gravity-ui/logo-macos";
   import SelfhstWindowsRetro from "~icons/selfhst/windows-retro";
   import LogosDockerIcon from "~icons/logos/docker-icon";
-  import TimelineItem from "../components/TimelineItem.svelte";
 
   const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm currently pursuing my Master's degree in Computer Science at the <span class="tooltip">Karlsruhe Institute of Technology <span class="tooltiptext">Top-tier technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a strong focus on Machine Learning, Data Science, and Robotics. 
 
@@ -100,9 +99,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
         class="profilePic"
       />
     </div>
-    <div
-      style="border-left: 2px solid var(--color-accent); padding-left: 1.5rem;"
-    >
+    <div style="padding-left: 1.5rem;">
       <div
         style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.3rem; margin-bottom: 1rem;"
       >
@@ -289,8 +286,6 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     grid-template-columns: repeat(5, 1fr);
     max-width: var(--container-width);
     margin: 20px auto 0 auto;
-    border-top: 1px solid var(--color-accent);
-    border-bottom: 1px solid var(--color-accent);
     margin-top: 3rem;
   }
 
