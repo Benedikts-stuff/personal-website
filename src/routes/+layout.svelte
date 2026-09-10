@@ -11,7 +11,7 @@
 
 <svelte:head>
   <link rel="icon" href={penguin} />
-  <title>Benedikt Engel | Software Engineer</title>
+  <title>Benedikt Engel | Machine Learning & Software Engineer</title>
   <meta
     name="description"
     content="Portfolio of Benedikt Engel, a Full Stack Developer and M.Sc. Computer Science student specializing in Machine Learning, Data Science, and Statistics."
