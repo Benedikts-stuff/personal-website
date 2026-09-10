@@ -135,6 +135,25 @@
     background: none;
     border: none;
     cursor: pointer;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    height: 100%;
+    transition: background-color 0.2s ease;
+  }
+
+  .search-button:hover {
+    background-color: var(--color-hover);
+  }
+
+  .search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
   }
 
   .search-container {
@@ -255,6 +274,7 @@
       right: 0;
       background: var(--color-bg);
       border-top: none;
+      border-bottom: 1px solid var(--color-muted);
       height: auto;
       z-index: 10;
     }
