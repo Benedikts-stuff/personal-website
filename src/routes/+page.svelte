@@ -473,8 +473,6 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   @media (max-width: 768px) {
     .skills-container {
       grid-template-columns: repeat(2, 1fr);
-      border-left: 1px solid var(--color-accent);
-      border-right: 1px solid var(--color-accent);
     }
     .skill-column {
       border-bottom: 1px solid var(--color-border);
