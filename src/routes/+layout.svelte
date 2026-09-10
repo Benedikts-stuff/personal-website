@@ -16,6 +16,30 @@
     name="description"
     content="Portfolio of Benedikt Engel, a Full Stack Developer and M.Sc. Computer Science student specializing in Machine Learning, Data Science, and Statistics."
   />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://benedikt-engel.me/" />
+  <meta
+    property="og:title"
+    content="Benedikt Engel | Machine Learning & Software Engineer"
+  />
+  <meta
+    property="og:description"
+    content="Portfolio of Benedikt Engel, a Full Stack Developer and M.Sc. Computer Science student specializing in Machine Learning, Data Science, and Statistics."
+  />
+  <meta property="og:image" content="https://benedikt-engel.me/og-image.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://benedikt-engel.me/" />
+  <meta
+    name="twitter:title"
+    content="Benedikt Engel | Machine Learning & Software Engineer"
+  />
+  <meta
+    name="twitter:description"
+    content="Portfolio of Benedikt Engel, a Full Stack Developer and M.Sc. Computer Science student specializing in Machine Learning, Data Science, and Statistics."
+  />
+  <meta name="twitter:image" content="https://benedikt-engel.me/og-image.png" />
 </svelte:head>
 
 <Header onSearchOpen={() => (searchOpen = true)} />
