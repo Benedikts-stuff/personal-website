@@ -192,6 +192,7 @@
     height: 50px;
     position: relative;
     gap: 5rem;
+    width: 100%;
   }
 
   .logo {
