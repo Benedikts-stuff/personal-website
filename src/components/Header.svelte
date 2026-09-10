@@ -140,14 +140,15 @@
   }
 
   a {
-    color: #666;
+    color: inherit;
     text-decoration: none;
     padding: 0.5rem 1rem;
     transition: color 0.2s;
   }
 
   a:hover {
-    color: #000;
+    color: var(--color-text);
+    background-color: var(--color-hover);
   }
 
   a.active {
@@ -203,6 +204,7 @@
     gap: 0.5rem;
     height: 100%;
     align-items: stretch;
+    background-color: var(--color-bg);
   }
 
   .nav-menu li {
@@ -230,8 +232,8 @@
   }
 
   .nav-menu a:hover {
-    color: #000;
-    background-color: #f5f5f5;
+    color: var(--color-text);
+    background-color: var(--color-hover);
   }
 
   @media screen and (max-width: 963px) {
@@ -246,7 +248,7 @@
       left: -1px;
       right: -1px;
       background: #fff;
-      border: solid;
+      border: 1px solid var(--color-muted);
       border-top: none;
       height: auto;
       z-index: 10;
@@ -264,7 +266,7 @@
 
     .nav-menu li + li {
       border-left: none;
-      border-top: 1px solid #000;
+      border-top: 1px solid var(--color-muted);
     }
 
     .nav-menu.active {
