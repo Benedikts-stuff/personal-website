@@ -83,12 +83,14 @@
           <button
             class="search-button"
             aria-label="Search"
-            onclick={onSearchOpen}
+            onclick={() => {
+              onSearchOpen();
+              toggleMenu();
+            }}
             in:fade={{ duration: 150, delay: 200 }}
             ><MdiMagnify
               class="icon"
               style="color: var(--magnify-color);"
-              onclick={toggleMenu}
             /></button
           >
         </div>
