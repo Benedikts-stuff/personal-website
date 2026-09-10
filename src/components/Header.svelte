@@ -251,10 +251,9 @@
       display: none;
       position: absolute;
       top: 70px;
-      left: -1px;
-      right: -1px;
-      background: #fff;
-      border: 1px solid var(--color-muted);
+      left: 0;
+      right: 0;
+      background: var(--color-bg);
       border-top: none;
       height: auto;
       z-index: 10;
