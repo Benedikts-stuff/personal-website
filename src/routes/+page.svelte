@@ -480,12 +480,19 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
       border-bottom: 1px solid var(--color-border);
     }
   }
+
   @media (max-width: 500px) {
     .skills-container {
       grid-template-columns: 1fr;
     }
     .skill-column {
       border-right: none;
+    }
+    .skill-header {
+      text-align: center;
+    }
+    .skill-list {
+      align-items: center;
     }
   }
 
