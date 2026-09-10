@@ -4,10 +4,6 @@
   box-sizing: border-box;
 }
 
-/*
-  Design tokens — named by ROLE, not by value, so the dark theme
-  only has to redefine the same roles below.
-*/
 :root {
   --color-bg: #ffffff;
   --color-surface: #fafafa;
