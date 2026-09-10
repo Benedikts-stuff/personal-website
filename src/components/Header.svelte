@@ -49,7 +49,7 @@
 
   <nav
     class="nav-menu"
-    style="max-width: 780px;"
+    style="max-width: 100vw;"
     class:active={isMenuOpen}
     id="navMenu"
   >
@@ -83,6 +83,7 @@
             ><MdiMagnify
               class="icon"
               style="color: var(--magnify-color);"
+              onclick={toggleMenu}
             /></button
           >
         </div>
