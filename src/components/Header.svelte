@@ -33,9 +33,14 @@
 </script>
 
 <header class="site-header container">
-  <span class="logo logo-typing" style="text-align: left;" aria-label={name}>
+  <a
+    href="/"
+    class="logo logo-typing"
+    style="text-align: left; background: none;"
+    aria-label={name}
+  >
     {shown}<span class="cursor" aria-hidden="true"></span>
-  </span>
+  </a>
 
   <button
     class="menu-toggle"
@@ -103,7 +108,7 @@
     display: inline-flex;
     align-items: center;
     white-space: nowrap;
-    min-width: 200px;
+    min-width: 220px;
   }
 
   .cursor {
