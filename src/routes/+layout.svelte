@@ -4,6 +4,7 @@
   import "@fontsource-variable/space-grotesk";
   import Header from "../components/Header.svelte";
   import SearchPopOver from "../components/SearchPopOver.svelte";
+  import Footer from "../components/Footer.svelte";
 
   let { children } = $props();
   let searchOpen: boolean = $state(false);
@@ -42,19 +43,40 @@
   <meta name="twitter:image" content="https://benedikt-engel.me/og-image.png" />
 </svelte:head>
 
-<Header onSearchOpen={() => (searchOpen = true)} />
+<div class="app-layout">
+  <Header onSearchOpen={() => (searchOpen = true)} />
 
-{#if searchOpen}
-  <SearchPopOver
-    onClose={() => {
-      searchOpen = false;
-    }}
+  {#if searchOpen}
+    <SearchPopOver
+      onClose={() => {
+        searchOpen = false;
+      }}
+    />
+  {/if}
+
+  <hr
+    class="separator"
+    style="border: none; border-top: 1px solid var(--color-border); margin: 30px auto; width: 100%; max-width: var(--container-width);"
   />
-{/if}
 
-<hr
-  class="separator"
-  style="border: none; border-top: 1px solid var(--color-border); margin: 30px auto; width: 100%; max-width: var(--container-width);"
-/>
+  <div class="main-content">
+    {@render children()}
+  </div>
 
-{@render children()}
+  <hr
+    class="separator"
+    style="border: none; border-top: 1px solid var(--color-border); margin: 0px auto; width: 100%; max-width: var(--container-width);"
+  />
+  <Footer />
+</div>
+
+<style>
+  .app-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  .main-content {
+    flex: 1;
+  }
+</style>
