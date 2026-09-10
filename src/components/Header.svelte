@@ -226,7 +226,7 @@
     list-style: none;
     margin: 0;
     padding: 0;
-    gap: 0.5rem;
+    gap: 1rem;
     height: 100%;
     align-items: stretch;
     background-color: var(--color-bg);
