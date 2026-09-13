@@ -285,6 +285,7 @@
     .nav-menu ul {
       flex-direction: column;
       height: auto;
+      gap: 0;
     }
 
     .nav-menu li {
