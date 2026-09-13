@@ -24,7 +24,16 @@ export const publications: Publication[] = [
     info: ["Bachelor Thesis | Graded: 1.0"],
     summary:
       "This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations.",
-    topics: ["MAB", "Neural Networks", "Gaussian Processes", "Exp4", "Empirical Analysis"],
+    topics: [
+      "MAB",
+      "Neural Networks",
+      "Gaussian Processes",
+      "Exp4",
+      "PyTorch",
+      "Empirical Analysis",
+      "Benchmark",
+      "Facebook",
+    ],
     externaLink: "/BachelorArbeit.pdf",
   },
   {
