@@ -63,7 +63,7 @@ export const projects: Project[] = [
     bullets: [
       "Fine-tuned the pre-trained VOC backbone to person-only using differential learning rates (backbone 1e-6 to prevent catastrophic forgetting, detection head 1e-4) – outperforming head-only training in an ablation study.",
       "Built a custom augmentation pipeline (bbox-safe crops, horizontal flips, photometric jitter, Gaussian noise) to counteract the small dataset and emulate low-cost Jetson camera sensors.",
-      "Applied iterative L1-structured pruning from 10–80 % sparsity; identified the “accuracy cliff” at 40 % and selected it as the optimal trade-off (60 MB &#8594; 22 MB).",
+      "Applied iterative L1-structured pruning from 10–80 % sparsity; identified the “accuracy cliff” at 40 % and selected it as the optimal trade-off (60 MB to 22 MB).",
       "Final model: 0.37 AP at 83 FPS (12 ms latency) – a 4.5x speedup over the native PyTorch GPU baseline, exceeding the real-time target of 20 FPS by over 4x .",
     ],
   },
