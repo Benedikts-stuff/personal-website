@@ -42,7 +42,7 @@
 
         <div class="accordion-content {indexOpen === i ? 'open' : ''}">
           <div class="content-inner">
-            <p>{project.description}</p>
+            <p>{@html project.description}</p>
             {#each project.bullets as bullet}
               <ul class="bullet-list">
                 <li>{bullet}</li>
@@ -50,7 +50,7 @@
             {/each}
             <div class="tech-pills">
               {#each project.techStack as ts}
-                <span class="pill">{ts}</span>
+                <span class="pill">{@html ts}</span>
               {/each}
             </div>
             {#if project.externaLink}

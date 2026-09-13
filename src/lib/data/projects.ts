@@ -14,9 +14,9 @@ export const projects: Project[] = [
       "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet.",
     techStack: ["Svelte 5", "TypeScript", "CSS"],
     bullets: [
-      "Custom Search function using 3-gram Jaccard coefficient.",
-      "Custom CSS-Grid animations for butter-smooth accordion rendering without heavy JS libraries.",
-      "Minimalist 2 layer design: First layer for sharp edges and precision, second layer soft with rounded corners (on hover).",
+      "Custom search function using 3-gram Jaccard coefficient.",
+      "Custom CSS Grid animations for butter-smooth accordion rendering without heavy JS libraries.",
+      "Minimalist two layer design: first layer for sharp edges and precision, second layer soft with rounded corners (on hover).",
     ],
     externaLink: "https://github.com/Benedikts-stuff/personal-website",
   },
@@ -24,11 +24,11 @@ export const projects: Project[] = [
     title: "ML Hackathon: Sensor Data Classification",
     year: "2026",
     description:
-      "Participated in a competitive university hackathon focused on classifying complex, heavily distorted sensor data using ResNet18 (preTrained then finetuned). Engineered features and trained a robust model under strict time constraints without using guided templates.",
+      "Participated in a competitive university hackathon focused on classifying complex, heavily distorted sensor data using ResNet18 (pre-trained then fine-tuned). Engineered features and trained a robust model under strict time constraints without using guided templates.",
     techStack: ["Python", "PyTorch", "Pandas", "Sensor Data", "ResNet18"],
     bullets: [
       "Achieved >88% overall accuracy on the hidden test set, clearly outperforming the baseline.",
-      "Techniques: Ensemlbe, TTA, Image Preprocessing, Data Augmentation",
+      "Techniques: Ensemble, TTA, image preprocessing, data augmentation",
       "Secured bonus placement based on model performance metrics.",
     ],
   },
@@ -36,13 +36,13 @@ export const projects: Project[] = [
     title: "Offline Video Person Detection",
     year: "2026",
     description:
-      "Pretraining, finetuning and deploying a Tiny YoloV2 on a Nvidia Jetson Nano for Hardware efficient offline Person detection in videostreams.",
-    techStack: ["PyTorch", "Jetson Nano", "onnx", "Quantization", "ImageNet", "finetuning"],
+      "Pre-training, fine-tuning, and deploying Tiny YOLOv2 on an NVIDIA Jetson Nano for hardware-efficient offline person detection in video streams.",
+    techStack: ["PyTorch", "Jetson Nano", "ONNX", "Quantization", "ImageNet", "Fine-Tuning"],
     externaLink: "https://github.com/Benedikts-stuff/Embedded-Machine-Learning-Lab",
     bullets: [
-      "Pretraining on ImageNet",
-      "Finetuning using progressive unfreezing and ablation study i.e.comparing different combinations of frozen layers.",
-      "Quantized to int8 and float16 for maximum FPS",
+      "Pre-training on ImageNet",
+      "Fine-tuning using progressive unfreezing and an ablation study, i.e., comparing different combinations of frozen layers.",
+      "Quantized to INT8 and FP16 for maximum FPS",
       "Achieved 42FPS during offline inference",
     ],
   },
@@ -51,12 +51,12 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks.",
-    techStack: ["Vue.js", "Python", "PaddleOCR", "MistralOCR", "PostgreSQL"],
+    techStack: ["Vue.js", "Python", "PaddleOCR", "Mistral OCR", "PostgreSQL"],
     externaLink: "https://tablexai.de",
     bullets: [
-      "Light weight Table extraction from PDF and Image using PaddleOCR",
+      "Lightweight Table extraction from PDFs and images using PaddleOCR",
       "Runs on CPU - no dedicated server needed",
-      "Mistral OCR for complex etxractions",
+      "Mistral OCR for complex extractions",
     ],
   },
 
@@ -64,7 +64,7 @@ export const projects: Project[] = [
     title: "Sourcerer - Knowledge Management",
     year: "2025",
     description:
-      "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre configured Keybind. The snapshot is aved into a local DB and can be management in a webinterface. A LLM summarizes the content of the web-page as well as metadata (upload date, url, time of saving). The database lets the user create tags to manage the snapshots.",
+      "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots.",
     techStack: ["Python", "Groq API", "Research"],
     externaLink: "https://github.com/Benedikts-stuff/sourcerer",
     bullets: [
@@ -77,13 +77,13 @@ export const projects: Project[] = [
     title: "Ollama Mini RAG Chat",
     year: "2025",
     description:
-      "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingestes pdfs into it. A locally running LLM deployed via Ollama can be asked question based on the pdfs by simple top-k retrieval. It displays the source Page of retrieved information in the Chat interface.",
+      "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface.",
     techStack: ["Python", "Ollama", "RAG", "ChromaDB"],
     externaLink: "https://github.com/Benedikts-stuff/ollama-mini-rag-system-with-sources",
     bullets: [
       "Retrieval Augmented Generation",
-      "Interactie Chat with source information",
-      "PDF Document ingest",
+      "Interactive Chat with source information",
+      "PDF document ingestion",
     ],
   },
   {
@@ -95,20 +95,20 @@ export const projects: Project[] = [
     externaLink: "https://github.com/Benedikts-stuff/Company_Sentiment",
   },
   {
-    title: "Budgeted Contextual Multi Armed Bandits",
+    title: "Budgeted Contextual Multi-Armed Bandits",
     year: "2025",
     description:
-      "Developed several new Contextual Bandit Algorithms with budget constraints using Neural Networks, Gaussian Processes, Linear Models and Ensembles and Benchmarked in different environments using a facebook CTR dataset.",
+      "Developed several new Contextual Bandit Algorithms with budget constraints using Neural Networks, Gaussian Processes, Linear Models and Ensembles and Benchmarked in different environments using a Facebook CTR dataset.",
     techStack: ["PyTorch", "Facebook", "Neural Networks", "Gaussian Processes", "Benchmark"],
     externaLink: "https://github.com/Benedikts-stuff/BCMAB",
   },
 
   {
-    title: "Fluxio - A web-based state chart implementation based on the ArmarX skills framework.",
+    title: "Fluxio - A web-based statechart implementation based on the ArmarX skills framework.",
     year: "2024",
     description:
-      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H2T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. Moreover, you should be able to simulate and execute the created programs on real robots.",
-    techStack: ["Python", "Robotics", "ArmarX", "Statechart", "H2T"],
+      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. Moreover, you should be able to simulate and execute the created programs on real robots.",
+    techStack: ["Python", "Robotics", "ArmarX", "Statechart", "H<sup>2</sup>T"],
     externaLink: "https://git.h2t.iar.kit.edu/sw/armarx/core/fluxio",
   },
 ];
