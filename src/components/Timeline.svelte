@@ -32,7 +32,7 @@
 
   <a href="/projects" class="timeline-entry">
     <div class="timeline-header">
-      <h3 class="timeline-date">June 2026 - June 2026</h3>
+      <h3 class="timeline-date">June 2026 - July 2026</h3>
       <span class="timeline-role"
         >ML Hackathon: Sensor Data Classification @ AIMAT (KIT)</span
       >
@@ -41,7 +41,7 @@
       <p>
         Participated in a competitive university hackathon focused on
         classifying complex, heavily distorted sensor data using ResNet18
-        (preTrained then finetuned). Engineered features and trained a robust
+        (pre-trained then fine-tuned). Engineered features and trained a robust
         model under strict time constraints without using guided templates.
       </p>
 
@@ -51,7 +51,7 @@
           outperforming the baseline.
         </li>
         <li>
-          Techniques: Ensemlbe, TTA, Image Preprocessing, Data Augmentation
+          Techniques: Ensemble, TTA, image preprocessing, data augmentation
         </li>
         <li>Secured bonus placement based on model performance metrics.</li>
       </ul>
@@ -62,22 +62,22 @@
     <div class="timeline-header">
       <h3 class="timeline-date">April 2026 - August 2026</h3>
       <span class="timeline-role"
-        >Seminar Paper on Regret Proofs of Multi Armed Bandit Algorithms @ IPD
+        >Seminar Paper on Regret Proofs of Multi-Armed Bandit Algorithms @ IPD
         (KIT)</span
       >
     </div>
     <div class="timeline-body">
       <p>
-        Rederived wort-case regret bounds for the Upper Confidence Bound and
+        Re-derived worst-case regret bounds for the Upper Confidence Bound and
         Linear Upper Confidence Bound algorithms.
       </p>
       <ul class="timeline-list">
         <li>
-          Regret Proof for the (Linear) Upper Confidence Bound Algorithm,
-          showing sub-linear Regret.
+          Regret proof for the (Linear) Upper Confidence Bound algorithm,
+          showing sub-linear regret.
         </li>
         <li>
-          Empirical evaluation on the Movielens 1M dataset using rejection
+          Empirical evaluation on the MovieLens 1M dataset using rejection
           sampling.
         </li>
         <li>Graded 1.0.</li>
@@ -87,26 +87,26 @@
 
   <a href="/publications" class="timeline-entry">
     <div class="timeline-header">
-      <h3 class="timeline-date">Oct 2025 - March 2026</h3>
+      <h3 class="timeline-date">October 2025 - March 2026</h3>
       <span class="timeline-role"
-        >Hardware efficient Offline Person Detection w/ Tiny YoloV2 on Jetson
+        >Hardware-efficient offline person detection w. Tiny YOLOv2 on Jetson
         Nano @ CES (KIT)</span
       >
     </div>
     <div class="timeline-body">
       <p>
-        Trained, Fine-tuned and deployed Tiny YoloV2 for offline Person
-        Detection on a Jetson Nano.
+        Trained, fine-tuned, and deployed Tiny YOLOv2 for offline person
+        detection on a Jetson Nano.
       </p>
       <ul class="timeline-list">
-        <li>Pretrained on ImageNet.</li>
+        <li>Pre-trained on ImageNet.</li>
         <li>
-          Finetuned using ablation method with progressive unfreezing of layers,
-          to preserve low level feature.
+          Fine-tuned using an ablation method with progressive unfreezing of
+          layers to preserve low-level features.
         </li>
         <li>
-          Optimization using int8 and float16 Quantization with per Tensor
-          Quantization.
+          Optimization using int8 and float16 wuantization with per-tensor
+          quantization.
         </li>
         <li>Graded 1.0.</li>
       </ul>
@@ -115,9 +115,9 @@
 
   <a href="/projects" class="timeline-entry">
     <div class="timeline-header">
-      <h3 class="timeline-date">Oct 2025 - Jan 2026</h3>
+      <h3 class="timeline-date">October 2025 - Janunary 2026</h3>
       <span class="timeline-role"
-        >Founded TableXAI - Table extraction Web application</span
+        >Founded TableXAI - Table extraction web application</span
       >
     </div>
     <div class="timeline-body">
@@ -125,8 +125,8 @@
         Extract tables from images and PDFs using PaddleOCR and Mistral OCR.
       </p>
       <ul class="timeline-list">
-        <li>Complete user management and account management.</li>
-        <li>Local extraction pipeline able to run on Server CPU.</li>
+        <li>Complete user and account management.</li>
+        <li>A local extraction pipeline that can run on server CPU.</li>
         <li>Mistral OCR for more complex tasks.</li>
         <li>https://tablexai.de</li>
       </ul>
@@ -146,8 +146,8 @@
     </div>
     <div class="timeline-body">
       <p>
-        Master's degree in Computer Science with focus on ML, Data Science and
-        statistics.
+        Master's degree in Computer Science with a focus on ML, data science,
+        and statistics.
       </p>
     </div>
   </a>
@@ -155,7 +155,7 @@
   <a href="/publications" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">Oct 2024 - April 2025</h3>
-      <span class="timeline-role">Bachelor Thesis @ IPD (KIT)</span>
+      <span class="timeline-role">Bachelor's Thesis @ IPD (KIT)</span>
     </div>
     <div class="timeline-body">
       <p>
@@ -164,7 +164,7 @@
       </p>
       <ul class="timeline-list">
         <li>
-          Integrated Neural Networks, Gaussian Processes, and Ridge Regression
+          Integrated neural networks, Gaussian processes, and ridge regression
           into the decision-making loop.
         </li>
         <li>Graded 1.0.</li>
@@ -188,7 +188,7 @@
       <ul class="timeline-list">
         <li>Developed automated web scraping pipelines.</li>
         <li>Built interactive dashboards for sentiment analysis.</li>
-        <li>Active market analysis and research</li>
+        <li>Active market analysis and research.</li>
         <li>
           First 7 month internship followed by 5 months as a working student.
         </li>
@@ -205,14 +205,14 @@
     </div>
     <div class="timeline-body">
       <p>
-        Review-Paper about impacts on software on the environment focusing on
-        making software developmenent more environmentally friendly.
+        Review paper about impacts of software on the environment focusing on
+        making software development more environmentally friendly.
       </p>
       <ul class="timeline-list">
         <li>Overview of negative impacts of software on the environment.</li>
         <li>
-          Summary of Frameworks for efficient software devlopment, efficient
-          cloud design, Cyber-foraging, Sustainable Reference Architectures and
+          Summary of frameworks for efficient software development, efficient
+          cloud design, cyber-foraging, sustainable reference architectures and
           Green IT.
         </li>
         <li>Graded 1.7.</li>
@@ -222,7 +222,7 @@
 
   <a href="/projects" class="timeline-entry">
     <div class="timeline-header">
-      <h3 class="timeline-date">March 2023 - Oct 2024</h3>
+      <h3 class="timeline-date">March 2023 - October 2024</h3>
       <span class="timeline-role">Assistant Researcher @ H²T Lab (KIT)</span>
     </div>
     <div class="timeline-body">
@@ -246,7 +246,8 @@
     </div>
     <div class="timeline-body">
       <p>
-        Bachelor's degree in Computer Science with focus on theory, ML and math.
+        Bachelor's degree in Computer Science with a focus on theory, ML, and
+        math.
       </p>
     </div>
   </a>
