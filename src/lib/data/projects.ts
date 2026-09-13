@@ -24,26 +24,47 @@ export const projects: Project[] = [
     title: "ML Hackathon: Sensor Data Classification",
     year: "2026",
     description:
-      "Participated in a competitive university hackathon focused on classifying complex, heavily distorted sensor data using ResNet18 (pre-trained then fine-tuned). Engineered features and trained a robust model under strict time constraints without using guided templates.",
-    techStack: ["Python", "PyTorch", "Pandas", "Sensor Data", "ResNet18"],
+      "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices.",
+    techStack: [
+      "Python",
+      "PyTorch",
+      "Computer Vision",
+      "Pandas",
+      "Sensor Data",
+      "ResNet18",
+      "Ensemble",
+      "EfficientNet-B1",
+      "Test-Time Augmentation",
+    ],
     bullets: [
+      "Built a custom preprocessing pipeline: centroid-based centering via affine transforms, linear background gradient removal via least-squares plane fitting, and inpainting of dead pixel columns using neighbor interpolation.",
+      "Augmented training with artifact-like corruptions (vertical stripe dropout, brightness gradients, blur, geometric transforms) to approximate the unseen basement distortions.",
+      "Ensembled ResNet18 and EfficientNet-B1 backbones; applied 8-fold test-time augmentation (4 rotations × horizontal flip) with prediction clipping to valid (A, P) ranges.",
       "Achieved >88% overall accuracy on the hidden test set, clearly outperforming the baseline.",
-      "Techniques: Ensemble, TTA, image preprocessing, data augmentation",
       "Secured bonus placement based on model performance metrics.",
     ],
   },
   {
-    title: "Offline Video Person Detection",
+    title: "Hardware-Efficient Person Detection on Jetson Nano",
     year: "2026",
     description:
-      "Pre-training, fine-tuning, and deploying Tiny YOLOv2 on an NVIDIA Jetson Nano for hardware-efficient offline person detection in video streams.",
-    techStack: ["PyTorch", "Jetson Nano", "ONNX", "Quantization", "ImageNet", "Fine-Tuning"],
+      "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage.",
+    techStack: [
+      "PyTorch",
+      "Tiny YOLOv2",
+      "TensorRT",
+      "Pruning",
+      "Transfer Learning",
+      "Jetson Nano",
+      "ONNX",
+      "Quantization",
+    ],
     externaLink: "https://github.com/Benedikts-stuff/Embedded-Machine-Learning-Lab",
     bullets: [
-      "Pre-training on ImageNet",
-      "Fine-tuning using progressive unfreezing and an ablation study, i.e., comparing different combinations of frozen layers.",
-      "Quantized to INT8 and FP16 for maximum FPS",
-      "Achieved 42FPS during offline inference",
+      "Fine-tuned the pre-trained VOC backbone to person-only using differential learning rates (backbone 1e-6 to prevent catastrophic forgetting, detection head 1e-4) – outperforming head-only training in an ablation study.",
+      "Built a custom augmentation pipeline (bbox-safe crops, horizontal flips, photometric jitter, Gaussian noise) to counteract the small dataset and emulate low-cost Jetson camera sensors.",
+      "Applied iterative L1-structured pruning from 10–80 % sparsity; identified the “accuracy cliff” at 40 % and selected it as the optimal trade-off (60 MB &#8594; 22 MB).",
+      "Final model: 0.37 AP at 83 FPS (12 ms latency) – a 4.5x speedup over the native PyTorch GPU baseline, exceeding the real-time target of 20 FPS by over 4x .",
     ],
   },
   {
@@ -55,17 +76,20 @@ export const projects: Project[] = [
     externaLink: "https://tablexai.de",
     bullets: [
       "Lightweight Table extraction from PDFs and images using PaddleOCR",
+      "Consists of three pipeline steps: 1. Table recognition 2. Table structure recognition 3. OCR",
+
       "Runs on CPU - no dedicated server needed",
       "Mistral OCR for complex extractions",
     ],
   },
 
   {
-    title: "Fluxio - A web-based statechart implementation based on the ArmarX skills framework.",
+    title:
+      "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
     year: "2024",
     description:
-      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. Moreover, you should be able to simulate and execute the created programs on real robots.",
-    techStack: ["Python", "Robotics", "ArmarX", "Statechart", "H<sup>2</sup>T"],
+      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Flxuio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there.",
+    techStack: ["Python", "C++", "Robotics", "ArmarX", "Statechart", "H<sup>2</sup>T"],
     externaLink: "https://git.h2t.iar.kit.edu/sw/armarx/core/fluxio",
   },
 ];

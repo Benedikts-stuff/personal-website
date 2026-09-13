@@ -3,6 +3,10 @@
   import MdiChevronUp from "~icons/mdi/chevron-up";
   import MaterialSymbolsArrowOutward from "~icons/material-symbols/arrow-outward";
   import { projects, archive } from "$lib/data/projects";
+  import hackathonPic from "$lib/assets/hackathon.png";
+  import pruning from "$lib/assets/pruning.png";
+  import emllab from "$lib/assets/EML_lab.pdf";
+  import demo from "$lib/assets/demo.gif";
 
   let indexOpen = $state<string | null>(null);
 
@@ -50,6 +54,72 @@
         >
           <div class="content-inner">
             <p>{@html project.description}</p>
+            {#if project.title === "ML Hackathon: Sensor Data Classification"}
+              <a
+                href={hackathonPic}
+                style="text-decoration: none; color: var(--text-color);"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <figure class="project-figure">
+                  <img
+                    src={hackathonPic}
+                    alt="Clean vs. distorted diffractogram comparison"
+                    loading="lazy"
+                    style="max-width: 500; max-height: 600;"
+                  />
+                  <figcaption>
+                    Left: clean training samples. Right: basement samples with
+                    unknown distortions.
+                  </figcaption>
+                </figure>
+              </a>
+            {/if}
+
+            {#if project.title === "Hardware-Efficient Person Detection on Jetson Nano"}
+              <a
+                href={pruning}
+                style="text-decoration: none; color: var(--text-color);"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <figure class="project-figure">
+                  <img
+                    src={pruning}
+                    alt="Person AP and test loss vs. inference time for pruning rates from 0 to 80 percent. Sweet spot marked at 40 percent."
+                    loading="lazy"
+                  />
+                  <figcaption>
+                    Pruning trade-off: AP (blue) and test loss (pink) versus
+                    inference time. Points are annotated with the pruning rate.
+                    Accuracy stays stable up to 40 % sparsity, marked as the
+                    sweet spot.
+                  </figcaption>
+                </figure>
+              </a>
+            {/if}
+
+            {#if project.title === "TableXAI - Structured Table Extraction"}
+              <a
+                href={demo}
+                style="text-decoration: none; color: var(--text-color);"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <figure class="project-figure">
+                  <img
+                    src={demo}
+                    alt="Demo of the TableXAI pipeline."
+                    loading="lazy"
+                  />
+                  <figcaption>
+                    The complete Upload → Extraction → Output flow, directly in
+                    the browser.
+                  </figcaption>
+                </figure>
+              </a>
+            {/if}
+
             {#each project.bullets as bullet}
               <ul class="bullet-list">
                 <li>{bullet}</li>
@@ -68,6 +138,17 @@
                 class="project-link"
               >
                 View Project <MaterialSymbolsArrowOutward /></a
+              >
+            {/if}
+            {#if project.title === "Hardware-Efficient Person Detection on Jetson Nano"}
+              <a
+                href={emllab}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                style="margin-left: 30px;"
+              >
+                View full results <MaterialSymbolsArrowOutward /></a
               >
             {/if}
           </div>
@@ -139,6 +220,34 @@
 </main>
 
 <style>
+  .project-figure {
+    margin: 0 auto 20px auto;
+    overflow: hidden;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .project-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    background-color: var(--color-surface);
+  }
+
+  .project-figure figcaption {
+    width: 0;
+    min-width: 100%;
+    box-sizing: border-box;
+    font-size: 0.8rem;
+    color: var(--color-muted);
+    padding: 8px 12px;
+    border-top: 1px solid var(--color-border);
+    font-family: monospace;
+  }
   .archive-divider {
     margin: 64px -24px 24px;
     padding: 32px 48px 0;
@@ -244,6 +353,7 @@
 
   .tech-pills {
     display: flex;
+    text-align: center;
     flex-wrap: wrap;
     gap: 8px;
     margin-bottom: 20px;
