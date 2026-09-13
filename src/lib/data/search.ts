@@ -1,5 +1,5 @@
 import { publications } from "./publications.ts";
-import { projects } from "./projects.ts";
+import { projects, archive } from "./projects.ts";
 
 export interface SearchEntry {
   title: string;
@@ -46,6 +46,13 @@ export const searchIndex: SearchEntry[] = [
   })),
 
   ...projects.map((p) => ({
+    title: p.title,
+    context: p.description + " " + p.techStack.join(", "),
+    route: "/projects",
+    section: "Projects",
+  })),
+
+  ...archive.map((p) => ({
     title: p.title,
     context: p.description + " " + p.techStack.join(", "),
     route: "/projects",

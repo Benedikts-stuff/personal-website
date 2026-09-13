@@ -2,11 +2,11 @@
   import MdiChevronDown from "~icons/mdi/chevron-down";
   import MdiChevronUp from "~icons/mdi/chevron-up";
   import MaterialSymbolsArrowOutward from "~icons/material-symbols/arrow-outward";
-  import { projects } from "$lib/data/projects";
+  import { projects, archive } from "$lib/data/projects";
 
-  let indexOpen = $state<number | null>(null);
+  let indexOpen = $state<string | null>(null);
 
-  function toggleProject(index: number) {
+  function toggleProject(index: string) {
     if (indexOpen === index) {
       indexOpen = null;
     } else {
@@ -16,14 +16,19 @@
 </script>
 
 <main class="container">
+  <div class="main-headline">
+    <h3>Selected Projects</h3>
+  </div>
   <div class="accordion-container">
-    {#each projects as project, i}
+    {#each projects as project}
       <div class="accordion-item">
         <!-- svelte-ignore a11y_click_events_have_key_events -->
         <!-- svelte-ignore a11y_no_static_element_interactions -->
         <div
-          class="accordion-header {indexOpen === i ? 'is-open' : ''}"
-          onclick={() => toggleProject(i)}
+          class="accordion-header {indexOpen === project.title
+            ? 'is-open'
+            : ''}"
+          onclick={() => toggleProject(project.title)}
         >
           <div class="header-left">
             <span class="project-year">{project.year}</span>
@@ -31,7 +36,7 @@
           </div>
           <div class="header-right">
             <span class="indicator">
-              {#if indexOpen === i}
+              {#if indexOpen === project.title}
                 <MdiChevronUp />
               {:else}
                 <MdiChevronDown />
@@ -40,7 +45,70 @@
           </div>
         </div>
 
-        <div class="accordion-content {indexOpen === i ? 'open' : ''}">
+        <div
+          class="accordion-content {indexOpen === project.title ? 'open' : ''}"
+        >
+          <div class="content-inner">
+            <p>{@html project.description}</p>
+            {#each project.bullets as bullet}
+              <ul class="bullet-list">
+                <li>{bullet}</li>
+              </ul>
+            {/each}
+            <div class="tech-pills">
+              {#each project.techStack as ts}
+                <span class="pill">{@html ts}</span>
+              {/each}
+            </div>
+            {#if project.externaLink}
+              <a
+                href={project.externaLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View Project <MaterialSymbolsArrowOutward /></a
+              >
+            {/if}
+          </div>
+        </div>
+      </div>
+    {/each}
+  </div>
+
+  <div class="archive-divider">
+    <h3>More Projects</h3>
+  </div>
+
+  <div class="accordion-container">
+    {#each archive as project}
+      <div class="accordion-item">
+        <!-- svelte-ignore a11y_click_events_have_key_events -->
+        <!-- svelte-ignore a11y_no_static_element_interactions -->
+        <div
+          class="accordion-header {indexOpen === project.title
+            ? 'is-open'
+            : ''}"
+          onclick={() => toggleProject(project.title)}
+        >
+          <div class="header-left">
+            <span class="project-year">{project.year}</span>
+            <span class="project-title">{project.title}</span>
+          </div>
+          <div class="header-right">
+            <span class="indicator">
+              {#if indexOpen === project.title}
+                <MdiChevronUp />
+              {:else}
+                <MdiChevronDown />
+              {/if}
+            </span>
+          </div>
+        </div>
+
+        <div
+          class="accordion-content {indexOpen === project.title ? 'open' : ''}"
+        >
           <div class="content-inner">
             <p>{@html project.description}</p>
             {#each project.bullets as bullet}
@@ -71,6 +139,32 @@
 </main>
 
 <style>
+  .archive-divider {
+    margin: 64px -24px 24px;
+    padding: 32px 48px 0;
+    border-top: 1px solid var(--color-border);
+    margin-top: 70px;
+  }
+
+  .archive-divider h3 {
+    font-weight: 500;
+    color: var(--color-text);
+    font-size: 20px;
+    margin: 0;
+  }
+
+  .main-headline {
+    margin: 0px -24px 24px;
+    padding: 0px 48px 0;
+  }
+
+  .main-headline h3 {
+    font-weight: 500;
+    color: var(--color-text);
+    font-size: 20px;
+    margin: 0;
+  }
+
   .accordion-container {
     display: flex;
     flex-direction: column;

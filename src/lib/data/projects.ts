@@ -61,6 +61,17 @@ export const projects: Project[] = [
   },
 
   {
+    title: "Fluxio - A web-based statechart implementation based on the ArmarX skills framework.",
+    year: "2024",
+    description:
+      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. Moreover, you should be able to simulate and execute the created programs on real robots.",
+    techStack: ["Python", "Robotics", "ArmarX", "Statechart", "H<sup>2</sup>T"],
+    externaLink: "https://git.h2t.iar.kit.edu/sw/armarx/core/fluxio",
+  },
+];
+
+export const archive: Project[] = [
+  {
     title: "Sourcerer - Knowledge Management",
     year: "2025",
     description:
@@ -93,22 +104,5 @@ export const projects: Project[] = [
       "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching.",
     techStack: ["Python", "Llama-3.3-70b", "BERT", "Web Scraping"],
     externaLink: "https://github.com/Benedikts-stuff/Company_Sentiment",
-  },
-  {
-    title: "Budgeted Contextual Multi-Armed Bandits",
-    year: "2025",
-    description:
-      "Developed several new Contextual Bandit Algorithms with budget constraints using Neural Networks, Gaussian Processes, Linear Models and Ensembles and Benchmarked in different environments using a Facebook CTR dataset.",
-    techStack: ["PyTorch", "Facebook", "Neural Networks", "Gaussian Processes", "Benchmark"],
-    externaLink: "https://github.com/Benedikts-stuff/BCMAB",
-  },
-
-  {
-    title: "Fluxio - A web-based statechart implementation based on the ArmarX skills framework.",
-    year: "2024",
-    description:
-      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. Moreover, you should be able to simulate and execute the created programs on real robots.",
-    techStack: ["Python", "Robotics", "ArmarX", "Statechart", "H<sup>2</sup>T"],
-    externaLink: "https://git.h2t.iar.kit.edu/sw/armarx/core/fluxio",
   },
 ];
