@@ -223,7 +223,6 @@
   .project-figure {
     margin: 0 auto 20px auto;
     overflow: hidden;
-    background-color: var(--color-surface);
     border: 1px solid var(--color-border);
     width: fit-content;
     max-width: 100%;
@@ -245,8 +244,6 @@
     font-size: 0.8rem;
     color: var(--color-muted);
     padding: 8px 12px;
-    border-top: 1px solid var(--color-border);
-    font-family: monospace;
   }
   .archive-divider {
     margin: 64px -24px 24px;
