@@ -10,11 +10,22 @@
   <h1 style="margin-bottom: 30px;">imprint / Impressum</h1>
 
   <section style="margin-bottom: 30px;">
-    <h3 style="margin-bottom: 10px;">Information pursuant to § 5 TMG</h3>
+    <h3 style="margin-bottom: 10px;">Information pursuant to § 5 DDG</h3>
     <p style="color: var(--color-muted); line-height: 1.6;">
       Benedikt Engel<br />
+      c/o Online-Impressum #11797<br>
+      Europaring 90<br>
+      53757 Sankt Augustin<br>
+      Germany<br>
       Email: benedikt.engel31415@gmail.com <br />
-      Address: Hohe Eich 1a, 76297 Stutensee
+      Second contact method: <a 
+        href="https://mein.online-impressum.de/benedikt-personal-website/#zweiterkontaktweg" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="inline-block mt-2 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition-colors"
+      >
+        Open Contact Form
+      </a>
     </p>
   </section>
 
