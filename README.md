@@ -3,7 +3,7 @@ Markdown
 
 # benedikt-engel.me
 
-Personal portfolio and website — **[benedikt-engel.me](https://benedikt-engel.me/)**
+Personal portfolio and website – **[benedikt-engel.me](https://benedikt-engel.me/)**
 
 ![Svelte](https://img.shields.io/badge/Svelte-18181B?style=flat-square&logo=svelte&logoColor=FF3E00)
 ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6)
