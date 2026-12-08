@@ -13,7 +13,7 @@ Personal portfolio and website — **[benedikt-engel.me](https://benedikt-engel.
 <br />
 
 <a href="https://benedikt-engel.me/">
-  <img src="./static/preview.png" alt="Website Preview" width="800" />
+  <img src="./static/og-image.png" alt="Website Preview" width="800" />
 </a>
 
 </div>
