@@ -32,6 +32,31 @@
 
   <a href="/projects" class="timeline-entry">
     <div class="timeline-header">
+      <h3 class="timeline-date">December 2026</h3>
+      <span class="timeline-role"
+        >Built Méliès - Live ASCII cinema from a told story</span
+      >
+    </div>
+    <div class="timeline-body">
+      <p>
+        A story is filmed while it is told: a language model directs each shot,
+        a streaming video model films it, and a self-trained decoder turns the
+        video latents straight into a picture drawn with text characters.
+      </p>
+
+      <ul class="timeline-list">
+        <li>
+          Trained picasscii, a causal 3D decoder with 36M parameters that
+          replaces the video VAE.
+        </li>
+        <li>Runs in real time at 16 FPS on a single RTX 3090.</li>
+        <li>Techniques: PyTorch, WebGL2 shaders, Wan 2.1, Whisper</li>
+      </ul>
+    </div>
+  </a>
+
+  <a href="/projects" class="timeline-entry">
+    <div class="timeline-header">
       <h3 class="timeline-date">June 2026 - July 2026</h3>
       <span class="timeline-role"
         >ML Hackathon: Sensor Data Classification @ AIMAT (KIT)</span
