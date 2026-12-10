@@ -30,7 +30,7 @@
     </div>
   </a>
 
-  <a href="/projects" class="timeline-entry">
+  <a href="/projects#melies" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">December 2026</h3>
       <span class="timeline-role"
@@ -55,18 +55,18 @@
     </div>
   </a>
 
-  <a href="/projects" class="timeline-entry">
+  <a href="/projects#hackathon" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">June 2026 - July 2026</h3>
       <span class="timeline-role"
-        >ML Hackathon: Sensor Data Classification @ AIMAT (KIT)</span
+        >ML Hackathon: Sensor Data Regression @ AIMAT (KIT)</span
       >
     </div>
     <div class="timeline-body">
       <p>
         Participated in a competitive university hackathon focused on
-        classifying complex, heavily distorted sensor data using ResNet18
-        (pre-trained then fine-tuned). Engineered features and trained a robust
+        predicting material properties from complex, heavily distorted sensor
+        data using ResNet18 (pre-trained then fine-tuned). Engineered features and trained a robust
         model under strict time constraints without using guided templates.
       </p>
 
@@ -83,7 +83,7 @@
     </div>
   </a>
 
-  <a href="/publications" class="timeline-entry">
+  <a href="/publications#ucb" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">April 2026 - August 2026</h3>
       <span class="timeline-role"
@@ -110,7 +110,7 @@
     </div>
   </a>
 
-  <a href="/publications" class="timeline-entry">
+  <a href="/projects#jetson-nano" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">October 2025 - March 2026</h3>
       <span class="timeline-role"
@@ -130,7 +130,7 @@
           layers to preserve low-level features.
         </li>
         <li>
-          Optimization using int8 and float16 wuantization with per-tensor
+          Optimization using int8 and float16 quantization with per-tensor
           quantization.
         </li>
         <li>Graded 1.0.</li>
@@ -138,9 +138,9 @@
     </div>
   </a>
 
-  <a href="/projects" class="timeline-entry">
+  <a href="/projects#tablexai" class="timeline-entry">
     <div class="timeline-header">
-      <h3 class="timeline-date">October 2025 - Janunary 2026</h3>
+      <h3 class="timeline-date">October 2025 - January 2026</h3>
       <span class="timeline-role"
         >Founded TableXAI - Table extraction web application</span
       >
@@ -177,26 +177,6 @@
     </div>
   </a>
 
-  <a href="/publications" class="timeline-entry">
-    <div class="timeline-header">
-      <h3 class="timeline-date">Oct 2024 - April 2025</h3>
-      <span class="timeline-role">Bachelor's Thesis @ IPD (KIT)</span>
-    </div>
-    <div class="timeline-body">
-      <p>
-        Developed novel contextual multi-armed bandit algorithms under fixed
-        budget constraints.
-      </p>
-      <ul class="timeline-list">
-        <li>
-          Integrated neural networks, Gaussian processes, and ridge regression
-          into the decision-making loop.
-        </li>
-        <li>Graded 1.0.</li>
-      </ul>
-    </div>
-  </a>
-
   <a
     href={resumeLink}
     target="_blank"
@@ -221,7 +201,27 @@
     </div>
   </a>
 
-  <a href="/publications" class="timeline-entry">
+  <a href="/publications#bachelor-thesis" class="timeline-entry">
+    <div class="timeline-header">
+      <h3 class="timeline-date">October 2024 - April 2025</h3>
+      <span class="timeline-role">Bachelor's Thesis @ IPD (KIT)</span>
+    </div>
+    <div class="timeline-body">
+      <p>
+        Developed novel contextual multi-armed bandit algorithms under fixed
+        budget constraints.
+      </p>
+      <ul class="timeline-list">
+        <li>
+          Integrated neural networks, Gaussian processes, and ridge regression
+          into the decision-making loop.
+        </li>
+        <li>Graded 1.0.</li>
+      </ul>
+    </div>
+  </a>
+
+  <a href="/publications#sustainability" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">April 2024 - August 2024</h3>
       <span class="timeline-role"
@@ -245,7 +245,7 @@
     </div>
   </a>
 
-  <a href="/projects" class="timeline-entry">
+  <a href="/projects#fluxio" class="timeline-entry">
     <div class="timeline-header">
       <h3 class="timeline-date">March 2023 - October 2024</h3>
       <span class="timeline-role">Assistant Researcher @ H²T Lab (KIT)</span>

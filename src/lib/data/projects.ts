@@ -1,4 +1,5 @@
 export interface Project {
+  id: string; // URL hash, e.g. /projects#melies
   title: string;
   year: string;
   description: string;
@@ -8,6 +9,7 @@ export interface Project {
 }
 export const projects: Project[] = [
   {
+    id: "melies",
     title: "Méliès: Live ASCII Cinema from a Told Story",
     year: "2026",
     description:
@@ -22,6 +24,7 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "portfolio",
     title: "Personal Portfolio: Minimalist Data-Sheet Design",
     year: "2026",
     description:
@@ -35,7 +38,8 @@ export const projects: Project[] = [
     externaLink: "https://github.com/Benedikts-stuff/personal-website",
   },
   {
-    title: "ML Hackathon: Sensor Data Classification",
+    id: "hackathon",
+    title: "ML Hackathon: Sensor Data Regression",
     year: "2026",
     description:
       "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices.",
@@ -59,6 +63,7 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "jetson-nano",
     title: "Hardware-Efficient Person Detection on Jetson Nano",
     year: "2026",
     description:
@@ -82,6 +87,7 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "tablexai",
     title: "TableXAI - Structured Table Extraction",
     year: "2025",
     description:
@@ -98,11 +104,12 @@ export const projects: Project[] = [
   },
 
   {
+    id: "fluxio",
     title:
       "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
     year: "2024",
     description:
-      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Flxuio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there.",
+      "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there.",
     techStack: ["Python", "C++", "Robotics", "ArmarX", "Statechart", "H<sup>2</sup>T"],
     externaLink: "https://git.h2t.iar.kit.edu/sw/armarx/core/fluxio",
   },
@@ -110,6 +117,7 @@ export const projects: Project[] = [
 
 export const archive: Project[] = [
   {
+    id: "sourcerer",
     title: "Sourcerer - Knowledge Management",
     year: "2025",
     description:
@@ -123,6 +131,7 @@ export const archive: Project[] = [
     ],
   },
   {
+    id: "rag-chat",
     title: "Ollama Mini RAG Chat",
     year: "2025",
     description:
@@ -136,6 +145,7 @@ export const archive: Project[] = [
     ],
   },
   {
+    id: "sentiment-analysis",
     title: "Company Sentiment Analysis",
     year: "2025",
     description:

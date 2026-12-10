@@ -41,21 +41,21 @@ export const searchIndex: SearchEntry[] = [
   ...publications.map((p) => ({
     title: p.title,
     context: p.topics.join(", ") + ". " + p.summary,
-    route: "/publications",
+    route: "/publications#" + p.id,
     section: "Publications",
   })),
 
   ...projects.map((p) => ({
     title: p.title,
     context: p.description + " " + p.techStack.join(", "),
-    route: "/projects",
+    route: "/projects#" + p.id,
     section: "Projects",
   })),
 
   ...archive.map((p) => ({
     title: p.title,
     context: p.description + " " + p.techStack.join(", "),
-    route: "/projects",
+    route: "/projects#" + p.id,
     section: "Projects",
   })),
 ];

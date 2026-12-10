@@ -7,7 +7,7 @@
   class="container"
   style="max-width: 800px; margin: 50px auto; padding: 0 20px;"
 >
-  <h1 style="margin-bottom: 30px;">imprint / Impressum</h1>
+  <h1 style="margin-bottom: 30px;">Imprint / Impressum</h1>
 
   <section style="margin-bottom: 30px;">
     <h3 style="margin-bottom: 10px;">Information pursuant to § 5 DDG</h3>
@@ -22,7 +22,7 @@
         href="https://mein.online-impressum.de/benedikt-personal-website/#zweiterkontaktweg" 
         target="_blank" 
         rel="noopener noreferrer"
-        class="inline-block mt-2 px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition-colors"
+        style="color: inherit;"
       >
         Open Contact Form
       </a>
@@ -33,7 +33,7 @@
     <h3 style="margin-bottom: 10px;">Responsibility for Content</h3>
     <p style="color: var(--color-muted); line-height: 1.6;">
       As a service provider, I am responsible for my own content on these pages
-      in accordance with general legislation pursuant to § 7 (1) TMG. The
+      in accordance with general legislation pursuant to § 7 (1) DDG. The
       content of this website has been created with the utmost care. However, I
       cannot guarantee the accuracy, completeness, or timeliness of the content.
     </p>
