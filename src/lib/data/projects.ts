@@ -8,6 +8,20 @@ export interface Project {
 }
 export const projects: Project[] = [
   {
+    title: "Méliès: Live ASCII Cinema from a Told Story",
+    year: "2026",
+    description:
+      "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090.",
+    techStack: ["PyTorch", "WebGL2", "TypeScript", "Wan 2.1", "LongLive", "Whisper", "Claude API"],
+    externaLink: "https://melies-orcin.vercel.app",
+    bullets: [
+      "Trained picasscii, a causal 3D convolutional decoder with 36M parameters that replaces the video VAE and predicts tone, contours, depth, color, figure matte and glow instead of pixels.",
+      "Built a teacher pipeline from Depth Anything V2, UperNet and BiRefNet to label 2,865 generated scenes; figure matte IoU of 0.84 on held-out scenes.",
+      "Wrote the stage from scratch as a WebGL2 shader: 208 × 120 character cells with depth, drawn at 16 FPS.",
+      "The showcase plays Franz Kafka's “Heimkehr”, recorded passage by passage.",
+    ],
+  },
+  {
     title: "Personal Portfolio: Minimalist Data-Sheet Design",
     year: "2026",
     description:
