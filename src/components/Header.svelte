@@ -1,6 +1,8 @@
 <script lang="ts">
   import { page } from "$app/state";
   import MdiMagnify from "~icons/mdi/magnify";
+  import MdiLightbulbOff from "~icons/mdi/lightbulb-off";
+  import MdiLightbulbOn from "~icons/mdi/lightbulb-on";
   import { fade } from "svelte/transition";
 
   let isMenuOpen: boolean = $state(false);
@@ -12,6 +14,17 @@
 
   function toggleMenu() {
     isMenuOpen = !isMenuOpen;
+  }
+
+  let isDark = $state(
+    typeof document !== "undefined" &&
+      document.documentElement.dataset.theme === "dark",
+  );
+
+  function toggleTheme() {
+    isDark = !isDark;
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    localStorage.setItem("theme", isDark ? "dark" : "light");
   }
 
   const links: [string, string][] = [
@@ -46,6 +59,8 @@
     class="menu-toggle"
     onclick={toggleMenu}
     aria-label="Toggle navigation"
+    aria-expanded={isMenuOpen}
+    aria-controls="navMenu"
   >
     <span></span>
     <span></span>
@@ -93,6 +108,17 @@
               style="color: var(--magnify-color);"
             /></button
           >
+          <button
+            class="search-button"
+            aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
+            onclick={toggleTheme}
+          >
+            {#if isDark}
+              <MdiLightbulbOff class="icon" />
+            {:else}
+              <MdiLightbulbOn class="icon" />
+            {/if}
+          </button>
         </div>
       </li>
     </ul>
@@ -143,6 +169,7 @@
     justify-content: center;
     padding: 0.5rem 1rem;
     height: 100%;
+    color: var(--color-text);
     transition: background-color 0.2s ease;
   }
 

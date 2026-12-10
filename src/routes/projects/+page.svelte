@@ -2,13 +2,21 @@
   import MdiChevronDown from "~icons/mdi/chevron-down";
   import MdiChevronUp from "~icons/mdi/chevron-up";
   import MaterialSymbolsArrowOutward from "~icons/material-symbols/arrow-outward";
+  import { page } from "$app/state";
   import { projects, archive } from "$lib/data/projects";
   import hackathonPic from "$lib/assets/hackathon.png";
   import pruning from "$lib/assets/pruning.png";
   import emllab from "$lib/assets/EML_lab.pdf";
   import demo from "$lib/assets/demo.gif";
+  import meliesStage from "$lib/assets/melies_stage.jpg";
 
   let indexOpen = $state<string | null>(null);
+
+  // Open the entry named in the URL hash (links from the timeline and the search).
+  $effect(() => {
+    const id = page.url.hash.slice(1);
+    if (id) indexOpen = id;
+  });
 
   function toggleProject(index: string) {
     if (indexOpen === index) {
@@ -25,36 +33,61 @@
   </div>
   <div class="accordion-container">
     {#each projects as project}
-      <div class="accordion-item">
-        <!-- svelte-ignore a11y_click_events_have_key_events -->
-        <!-- svelte-ignore a11y_no_static_element_interactions -->
-        <div
-          class="accordion-header {indexOpen === project.title
+      <div class="accordion-item" id={project.id}>
+        <button
+          type="button"
+          class="accordion-header {indexOpen === project.id
             ? 'is-open'
             : ''}"
-          onclick={() => toggleProject(project.title)}
+          aria-expanded={indexOpen === project.id}
+          onclick={() => toggleProject(project.id)}
         >
-          <div class="header-left">
+          <span class="header-left">
             <span class="project-year">{project.year}</span>
             <span class="project-title">{project.title}</span>
-          </div>
-          <div class="header-right">
+          </span>
+          <span class="header-right">
             <span class="indicator">
-              {#if indexOpen === project.title}
+              {#if indexOpen === project.id}
                 <MdiChevronUp />
               {:else}
                 <MdiChevronDown />
               {/if}
             </span>
-          </div>
-        </div>
+          </span>
+        </button>
 
         <div
-          class="accordion-content {indexOpen === project.title ? 'open' : ''}"
+          class="accordion-content {indexOpen === project.id ? 'open' : ''}"
+          inert={indexOpen !== project.id}
         >
           <div class="content-inner">
             <p>{@html project.description}</p>
-            {#if project.title === "ML Hackathon: Sensor Data Classification"}
+            {#if project.id === "melies"}
+              <a
+                href={project.externaLink}
+                style="text-decoration: none; color: var(--text-color);"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <figure class="project-figure">
+                  <img
+                    src={meliesStage}
+                    alt="A cat lurks on a railing, drawn with text characters, with the narrated line below it"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                  />
+                  <figcaption>
+                    A passage of Kafka's “Heimkehr” on the stage: every frame is
+                    drawn with text characters while the story is read. Click to
+                    watch it play.
+                  </figcaption>
+                </figure>
+              </a>
+            {/if}
+
+            {#if project.id === "hackathon"}
               <a
                 href={hackathonPic}
                 style="text-decoration: none; color: var(--text-color);"
@@ -76,7 +109,7 @@
               </a>
             {/if}
 
-            {#if project.title === "Hardware-Efficient Person Detection on Jetson Nano"}
+            {#if project.id === "jetson-nano"}
               <a
                 href={pruning}
                 style="text-decoration: none; color: var(--text-color);"
@@ -99,7 +132,7 @@
               </a>
             {/if}
 
-            {#if project.title === "TableXAI - Structured Table Extraction"}
+            {#if project.id === "tablexai"}
               <a
                 href={demo}
                 style="text-decoration: none; color: var(--text-color);"
@@ -140,7 +173,7 @@
                 View Project <MaterialSymbolsArrowOutward /></a
               >
             {/if}
-            {#if project.title === "Hardware-Efficient Person Detection on Jetson Nano"}
+            {#if project.id === "jetson-nano"}
               <a
                 href={emllab}
                 target="_blank"
@@ -163,32 +196,33 @@
 
   <div class="accordion-container">
     {#each archive as project}
-      <div class="accordion-item">
-        <!-- svelte-ignore a11y_click_events_have_key_events -->
-        <!-- svelte-ignore a11y_no_static_element_interactions -->
-        <div
-          class="accordion-header {indexOpen === project.title
+      <div class="accordion-item" id={project.id}>
+        <button
+          type="button"
+          class="accordion-header {indexOpen === project.id
             ? 'is-open'
             : ''}"
-          onclick={() => toggleProject(project.title)}
+          aria-expanded={indexOpen === project.id}
+          onclick={() => toggleProject(project.id)}
         >
-          <div class="header-left">
+          <span class="header-left">
             <span class="project-year">{project.year}</span>
             <span class="project-title">{project.title}</span>
-          </div>
-          <div class="header-right">
+          </span>
+          <span class="header-right">
             <span class="indicator">
-              {#if indexOpen === project.title}
+              {#if indexOpen === project.id}
                 <MdiChevronUp />
               {:else}
                 <MdiChevronDown />
               {/if}
             </span>
-          </div>
-        </div>
+          </span>
+        </button>
 
         <div
-          class="accordion-content {indexOpen === project.title ? 'open' : ''}"
+          class="accordion-content {indexOpen === project.id ? 'open' : ''}"
+          inert={indexOpen !== project.id}
         >
           <div class="content-inner">
             <p>{@html project.description}</p>
@@ -279,9 +313,15 @@
 
   .accordion-item {
     border-bottom: 1px solid var(--color-border);
+    scroll-margin-top: 16px;
   }
 
   .accordion-header {
+    width: 100%;
+    border: none;
+    font: inherit;
+    color: inherit;
+    text-align: left;
     display: flex;
     justify-content: space-between;
     align-items: center;

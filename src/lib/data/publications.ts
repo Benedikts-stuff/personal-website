@@ -1,4 +1,5 @@
 export interface Publication {
+  id: string; // URL hash, e.g. /publications#ucb
   title: string;
   year: string;
   info: string[];
@@ -9,6 +10,7 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    id: "ucb",
     title: "UCB Algorithms: Regret Analysis and Application",
     year: "2026",
     info: ["Seminar Paper | Graded: 1.0"],
@@ -19,6 +21,7 @@ export const publications: Publication[] = [
     externaLink: "/MAB_Seminar.pdf",
   },
   {
+    id: "bachelor-thesis",
     title: "Leveraging Context Information in Budgeted Multi-Armed Bandits",
     year: "2025",
     info: ["Bachelor Thesis | Graded: 1.0"],
@@ -37,9 +40,10 @@ export const publications: Publication[] = [
     externaLink: "/BachelorArbeit.pdf",
   },
   {
+    id: "sustainability",
     title:
       "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
-    year: "2023",
+    year: "2024",
     info: ["Seminar Paper | Graded: 1.7"],
     summary:
       "This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal.",

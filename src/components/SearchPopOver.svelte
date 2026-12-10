@@ -231,7 +231,7 @@
   .panel {
     width: min(580px, 90vw);
     background: var(--glass-bg);
-    backdrop-filter: blur(6px);
+    backdrop-filter: blur(12px);
     border: 1px solid var(--glass-border);
     border-radius: 24px;
     box-shadow: var(--shadow-panel);

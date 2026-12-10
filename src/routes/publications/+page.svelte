@@ -2,11 +2,18 @@
   import MdiChevronDown from "~icons/mdi/chevron-down";
   import MdiChevronUp from "~icons/mdi/chevron-up";
   import MaterialSymbolsArrowOutward from "~icons/material-symbols/arrow-outward";
+  import { page } from "$app/state";
   import { publications } from "$lib/data/publications";
 
-  let indexOpen = $state<number | null>(null);
+  let indexOpen = $state<string | null>(null);
 
-  function toggleProject(index: number) {
+  // Open the entry named in the URL hash (links from the timeline and the search).
+  $effect(() => {
+    const id = page.url.hash.slice(1);
+    if (id) indexOpen = id;
+  });
+
+  function toggleProject(index: string) {
     if (indexOpen === index) {
       indexOpen = null;
     } else {
@@ -16,31 +23,38 @@
 </script>
 
 <main class="container">
+  <div class="main-headline">
+    <h3>Theses & Seminar Papers</h3>
+    <p>Grades use the German scale, where 1.0 is the best grade.</p>
+  </div>
   <div class="accordion-container">
-    {#each publications as publication, i}
-      <div class="accordion-item">
-        <!-- svelte-ignore a11y_click_events_have_key_events -->
-        <!-- svelte-ignore a11y_no_static_element_interactions -->
-        <div
-          class="accordion-header {indexOpen === i ? 'is-open' : ''}"
-          onclick={() => toggleProject(i)}
+    {#each publications as publication}
+      <div class="accordion-item" id={publication.id}>
+        <button
+          type="button"
+          class="accordion-header {indexOpen === publication.id ? 'is-open' : ''}"
+          aria-expanded={indexOpen === publication.id}
+          onclick={() => toggleProject(publication.id)}
         >
-          <div class="header-left">
+          <span class="header-left">
             <span class="project-year">{publication.year}</span>
             <span class="project-title">{publication.title}</span>
-          </div>
-          <div class="header-right">
+          </span>
+          <span class="header-right">
             <span class="indicator">
-              {#if indexOpen === i}
+              {#if indexOpen === publication.id}
                 <MdiChevronUp />
               {:else}
                 <MdiChevronDown />
               {/if}
             </span>
-          </div>
-        </div>
+          </span>
+        </button>
 
-        <div class="accordion-content {indexOpen === i ? 'open' : ''}">
+        <div
+          class="accordion-content {indexOpen === publication.id ? 'open' : ''}"
+          inert={indexOpen !== publication.id}
+        >
           <div class="content-inner">
             <p>{@html publication.summary}</p>
             {#each publication.info as bullet}
@@ -71,6 +85,24 @@
 </main>
 
 <style>
+  .main-headline {
+    margin: 0px -24px 24px;
+    padding: 0px 48px 0;
+  }
+
+  .main-headline h3 {
+    font-weight: 500;
+    color: var(--color-text);
+    font-size: 20px;
+    margin: 0;
+  }
+
+  .main-headline p {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+
   .accordion-container {
     display: flex;
     flex-direction: column;
@@ -79,9 +111,15 @@
 
   .accordion-item {
     border-bottom: 1px solid var(--color-border);
+    scroll-margin-top: 16px;
   }
 
   .accordion-header {
+    width: 100%;
+    border: none;
+    font: inherit;
+    color: inherit;
+    text-align: left;
     display: flex;
     justify-content: space-between;
     align-items: center;

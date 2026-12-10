@@ -6,6 +6,10 @@
   import MdiFileDownload from "~icons/mdi/file-download";
   import MdiLinkedin from "~icons/mdi/linkedin";
   import MdiGithubBox from "~icons/mdi/github-box";
+  import DeviconHuggingface from "~icons/devicon/huggingface";
+  import SimpleIconsOnnx from "~icons/simple-icons/onnx";
+  import SimpleIconsWebgl from "~icons/simple-icons/webgl";
+  import MdiRobotOutline from "~icons/mdi/robot-outline";
   import MdiLanguagePython from "~icons/mdi/language-python";
   import MdiLanguageJava from "~icons/mdi/language-java";
   import MdiLanguageTypescript from "~icons/mdi/language-typescript";
@@ -14,43 +18,29 @@
   import MdiVuejs from "~icons/mdi/vuejs";
   import VscodeIconsFileTypeSvelte from "~icons/vscode-icons/file-type-svelte";
   import DeviconPostgresql from "~icons/devicon/postgresql";
-  import DeviconMongodb from "~icons/devicon/mongodb";
+  import SimpleIconsNeo4j from "~icons/simple-icons/neo4j";
+  import SimpleIconsNvidia from "~icons/simple-icons/nvidia";
+  import SimpleIconsVercel from "~icons/simple-icons/vercel";
+  import MdiVectorPolyline from "~icons/mdi/vector-polyline";
   import LogosChroma from "~icons/logos/chroma";
-  import VscodeIconsFileTypeLightDrizzleOrm from "~icons/vscode-icons/file-type-light-drizzle-orm";
+  import SimpleIconsDrizzle from "~icons/simple-icons/drizzle";
   import MaterialIconThemePytorch from "~icons/material-icon-theme/pytorch";
   import LineiconsPaddle from "~icons/lineicons/paddle";
   import IconParkOutlineSafeRetrieval from "~icons/icon-park-outline/safe-retrieval";
-  import DeviconTensorflow from "~icons/devicon/tensorflow";
   import GriddyIconsLinux from "~icons/griddy-icons/linux";
-  import GravityUiLogoMacos from "~icons/gravity-ui/logo-macos";
-  import SelfhstWindowsRetro from "~icons/selfhst/windows-retro";
   import LogosDockerIcon from "~icons/logos/docker-icon";
-  import MdiLightbulbOff from "~icons/mdi/lightbulb-off";
-  import MdiLightbulbOn from "~icons/mdi/lightbulb-on";
 
-  const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm currently pursuing my Master's degree in Computer Science at the <span class="tooltip">Karlsruhe Institute of Technology <span class="tooltiptext">Top-tier technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a strong focus on machine learning, data science, and robotics. 
+  const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm pursuing my Master's degree in Computer Science at the <span class="tooltip" tabindex="0">Karlsruhe Institute of Technology<span class="tooltiptext">Technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a focus on machine learning, data science, and robotics.
 
-I thrive at the intersection of applied AI and software engineering. Working alongside my studies as a <span class="tooltip">working student<span class="tooltiptext">A working student is a student who, in addition to their full-time studies at a university, is employed by a company on a more-than-marginal basis.</span></span>, my journey has taken me from developing robotics software at <span class="tooltip">H<sup>2</sup>T <span class="tooltiptext"><a href="https://h2t.iar.kit.edu/" style="text-decoration: underline; color: inherit;">High Performance Humanoid Technologies Lab (H²T)</a></span></span>, to building automated data pipelines as a Research Analyst at <span class="tooltip">Horváth<span class="tooltiptext">International independent management consultancy: <a href="https://www.horvath-partners.com/de/" style="text-decoration: underline; color: inherit;">Horváth</a></span></span>, to my current role engineering scalable, AI-driven applications as a full-stack Developer at <span class="tooltip">Lexaru<span class="tooltiptext">Successful legal-tech startup: <a href="https://www.lexaru.de/" style="text-decoration: underline; color: inherit;">Lexaru</a></span></span>. 
+Alongside my studies I work as a <span class="tooltip" tabindex="0">working student<span class="tooltiptext">A working student is a student who, in addition to their full-time studies at a university, is employed by a company on a more-than-marginal basis.</span></span>. I started out developing robotics software at <span class="tooltip" tabindex="0">H<sup>2</sup>T<span class="tooltiptext"><a href="https://h2t.iar.kit.edu/" style="text-decoration: underline; color: inherit;">High Performance Humanoid Technologies Lab (H²T)</a></span></span>, then built automated data pipelines as a Research Analyst at <span class="tooltip" tabindex="0">Horváth<span class="tooltiptext">International independent management consultancy: <a href="https://www.horvath-partners.com/de/" style="text-decoration: underline; color: inherit;">Horváth</a></span></span>, and now develop AI applications that automate workflows for authorities as a full-stack developer at <span class="tooltip" tabindex="0">Lexaru<span class="tooltiptext">Legal-tech startup: <a href="https://www.lexaru.de/" style="text-decoration: underline; color: inherit;">Lexaru</a></span></span>.
 
-
-Whether I'm researching contextual multi-armed bandits, launching entrepreneurial side-projects like TableXAI, or designing fluid web architectures, I love building things. <br><br> 
+In my own time I research contextual multi-armed bandits and build things like <a href="/projects#melies" style="text-decoration: underline; color: inherit;">Méliès</a>, a live ASCII cinema, and <a href="/projects#tablexai" style="text-decoration: underline; color: inherit;">TableXAI</a>, a table extraction service. <br><br>
 I am always open to exchanging ideas. If you would like to discuss something, please don't hesitate to reach out!`;
 
   const email = "benedikt.engel31415@gmail.com";
   let linkText = $state("benedikt.engel31415@gmail.com");
 
   let currentPic = $state(profilePic);
-
-  let isDark = $state(
-    typeof document !== "undefined" &&
-      document.documentElement.dataset.theme === "dark",
-  );
-
-  function toggleTheme() {
-    isDark = !isDark;
-    document.documentElement.dataset.theme = isDark ? "dark" : "light";
-    localStorage.setItem("theme", isDark ? "dark" : "light");
-  }
 
   function alterPic() {
     if (currentPic === profilePic) {
@@ -98,26 +88,9 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
 <main style="margin-top: 20px;">
   <div class="container hero-grid">
     <div class="hero-left">
-      <!-- svelte-ignore a11y_click_events_have_key_events -->
-      <!-- svelte-ignore a11y_no_static_element_interactions -->
-      <div class="darkmode-btn toggle-bulb" onclick={toggleTheme}>
-        {#if isDark}
-          <MdiLightbulbOn style="color: var(--color-accent);" />
-        {:else}
-          <MdiLightbulbOff />
-        {/if}
-      </div>
-      <div class="profile-pic-wrapper">
-        <!-- svelte-ignore a11y_click_events_have_key_events -->
-        <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
-        <img
-          src={currentPic}
-          onclick={alterPic}
-          alt="Benedikt Engel"
-          style="width: 180px; height: 180px; border-radius: 50%;"
-          class="profilePic"
-        />
-      </div>
+      <button type="button" class="profile-pic-wrapper" onclick={alterPic}>
+        <img src={currentPic} alt="Benedikt Engel" class="profilePic" />
+      </button>
     </div>
     <div class="hero-right">
       <div class="about-header">
@@ -143,15 +116,14 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     class="container footer-container"
     style=" margin-top: 10px; padding-bottom: 5px; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);"
   >
-    <!-- svelte-ignore a11y_click_events_have_key_events -->
-    <!-- svelte-ignore a11y_no_static_element_interactions -->
-    <div
+    <button
+      type="button"
       onclick={copyButton}
       class="footer-item email-btn action-btn"
       title="Click to copy"
     >
       <MdiEmailArrowRight style="margin-right: 8px;" /><span>{linkText}</span>
-    </div>
+    </button>
 
     <div class="footer-item resume-btn">
       <a href="/Benedikt_Engel_Resume.pdf" download class="action-btn">
@@ -173,6 +145,18 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
       </a>
     </div>
 
+    <div class="footer-item github-btn">
+      <a
+        href="https://huggingface.co/BNENGL"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-sveltekit-reload
+        class="action-btn"
+      >
+        <DeviconHuggingface style="margin-right: 8px;" />Hugging Face
+      </a>
+    </div>
+
     <div class="footer-item linkedin-btn">
       <a
         href="https://www.linkedin.com/in/benedikt-engel-kit/"
@@ -190,38 +174,35 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Languages</h4>
       <ul class="skill-list">
-        <li
-          class="list-item tooltip"
-          style="cursor: help; border-bottom: none;"
-        >
-          <span class="skill-icon" style="color: #306998;"
-            ><MdiLanguagePython /></span
-          >Python
-          <span class="tooltiptext"
-            >Used in: TableXAI, Sourcerer, RAG Chat, Sentiment Analysis, Fluxio,
-            Tiny YoloV2</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon" style="color: #306998;"><MdiLanguagePython /></span>Python
+            <span class="tooltiptext">Used in: TableXAI, Sourcerer, RAG Chat, Sentiment Analysis, Fluxio, Tiny YoloV2</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon" style="color: #3178C6;"
-            ><MdiLanguageTypescript /></span
-          >Typescript
-          <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon" style="color: #3178C6;"><MdiLanguageTypescript /></span>TypeScript
+            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon" style="color: #004482;"
-            ><MdiCplusplus /></span
-          >C++
-          <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon" style="color: #004482;"><MdiCplusplus /></span>C++
+            <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><MdiLanguageJava /></span>Java
-          <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><MdiLanguageJava /></span>Java
+            <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><MdiLanguageHaskell /></span>Haskell
-          <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><MdiLanguageHaskell /></span>Haskell
+            <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
+          </button>
         </li>
       </ul>
     </div>
@@ -229,15 +210,23 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Frontend</h4>
       <ul class="skill-list">
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><VscodeIconsFileTypeSvelte /></span>Svelte
-          <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><VscodeIconsFileTypeSvelte /></span>Svelte
+            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon" style="color: #41B883;"><MdiVuejs /></span
-          >Vue.js
-          <span class="tooltiptext">Used in: TableXAI MVP Web Service</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon" style="color: #41B883;"><MdiVuejs /></span>Vue.js
+            <span class="tooltiptext">Used in: TableXAI MVP Web Service</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><SimpleIconsWebgl /></span>WebGL2
+            <span class="tooltiptext">Used in: Méliès stage shader</span>
+          </button>
         </li>
       </ul>
     </div>
@@ -245,25 +234,35 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Backend & DB</h4>
       <ul class="skill-list">
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><DeviconPostgresql /></span>PostgreSQL
-          <span class="tooltiptext">Used in: TableXAI Account Management</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><SimpleIconsDrizzle /></span>Drizzle ORM
+            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><DeviconMongodb /></span>MongoDB
-          <span class="tooltiptext">Used in: Various Web Projects</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><DeviconPostgresql /></span>PostgreSQL
+            <span class="tooltiptext">Used in: TableXAI Account Management</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><VscodeIconsFileTypeLightDrizzleOrm /></span
-          >Drizzle ORM
-          <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><MdiVectorPolyline /></span>pgvector
+            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><LogosChroma /></span>Chroma DB
-          <span class="tooltiptext"
-            >Used in: Ollama Mini RAG Chat Vector Storage</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><SimpleIconsNeo4j /></span>Neo4j
+            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><LogosChroma /></span>Chroma DB
+            <span class="tooltiptext">Used in: Ollama Mini RAG Chat Vector Storage</span>
+          </button>
         </li>
       </ul>
     </div>
@@ -271,25 +270,41 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">ML & Data</h4>
       <ul class="skill-list">
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><MaterialIconThemePytorch /></span>PyTorch
-          <span class="tooltiptext"
-            >Used in: Tiny YoloV2 on Jetson Nano, Budgeted Contextual MAB</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><MaterialIconThemePytorch /></span>PyTorch
+            <span class="tooltiptext">Used in: Tiny YoloV2 on Jetson Nano, Budgeted Contextual MAB</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><DeviconTensorflow /></span>TensorFlow
-          <span class="tooltiptext">Used in: Deep Learning Coursework</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><SimpleIconsOnnx /></span>ONNX / TensorRT
+            <span class="tooltiptext">Used in: Tiny YOLOv2 deployment on Jetson Nano</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><LineiconsPaddle /></span>PaddleOCR
-          <span class="tooltiptext"
-            >Used in: TableXAI Local Extraction Pipeline</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><DeviconHuggingface /></span>Hugging Face
+            <span class="tooltiptext">Used in: picasscii model release for Méliès</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><IconParkOutlineSafeRetrieval /></span>RAG
-          <span class="tooltiptext">Used in: Ollama Mini Chat System</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><MdiRobotOutline /></span>LLM APIs
+            <span class="tooltiptext">Used in: Méliès, TableXAI, Sourcerer, Sentiment Analysis</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><LineiconsPaddle /></span>PaddleOCR
+            <span class="tooltiptext">Used in: TableXAI Local Extraction Pipeline</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><IconParkOutlineSafeRetrieval /></span>RAG
+            <span class="tooltiptext">Used in: Ollama Mini Chat System</span>
+          </button>
         </li>
       </ul>
     </div>
@@ -297,27 +312,29 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     <div class="skill-column">
       <h4 class="skill-header">Systems</h4>
       <ul class="skill-list">
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><GriddyIconsLinux /></span>Linux
-          <span class="tooltiptext"
-            >Used in: H²T Lab Robotics, Jetson Nano Deployment</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><GriddyIconsLinux /></span>Linux
+            <span class="tooltiptext">Used in: H²T Lab Robotics, Jetson Nano Deployment</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><GravityUiLogoMacos /></span>MacOS
-          <span class="tooltiptext"
-            >Used as: Primary Development Environment</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><LogosDockerIcon /></span>Docker
+            <span class="tooltiptext">Used in: Containerized Deployments & Local Dev</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><SelfhstWindowsRetro /></span>Windows
-          <span class="tooltiptext">Used for: Everyday Tasks</span>
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><SimpleIconsNvidia /></span>Jetson Nano
+            <span class="tooltiptext">Used in: Tiny YOLOv2 person detection deployment</span>
+          </button>
         </li>
-        <li class="list-item tooltip" style="cursor: help;border-bottom: none;">
-          <span class="skill-icon"><LogosDockerIcon /></span>Docker
-          <span class="tooltiptext"
-            >Used in: Containerized Deployments & Local Dev</span
-          >
+        <li>
+          <button type="button" class="list-item tooltip">
+            <span class="skill-icon"><SimpleIconsVercel /></span>Vercel
+            <span class="tooltiptext">Used in: This website, Méliès showcase</span>
+          </button>
         </li>
       </ul>
     </div>
@@ -327,10 +344,6 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
 </main>
 
 <style>
-  .toggle-bulb {
-    margin-bottom: 50px;
-    align-self: center;
-  }
   .hero-grid {
     display: grid;
     grid-template-columns: 1fr 5fr;
@@ -342,6 +355,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   .hero-left {
     display: flex;
     flex-direction: column;
+    justify-content: center;
     padding-right: 15px;
     background-color: var(--color-bg);
   }
@@ -412,8 +426,12 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     font-weight: 500;
     color: var(--color-text);
     background-color: transparent;
+    width: 100%;
+    border: none;
+    font-family: inherit;
+    text-align: left;
     border-radius: 0px;
-    cursor: default;
+    cursor: help;
     transition:
       background-color 0.2s ease,
       border-radius 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -439,21 +457,6 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     }
   }
 
-  @media (max-width: 500px) {
-    .skills-container {
-      grid-template-columns: 1fr;
-    }
-    .skill-column {
-      border-right: none;
-    }
-    .skill-header {
-      text-align: center;
-    }
-    .skill-list {
-      align-items: center;
-    }
-  }
-
   .footer-container {
     display: flex;
     padding-top: 5px;
@@ -472,6 +475,10 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     display: flex;
     justify-content: center;
     align-items: center;
+    align-self: center;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
     background-color: var(--color-bg);
   }
 
@@ -505,6 +512,9 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
   .email-btn {
     cursor: pointer;
     white-space: nowrap;
+    border: none;
+    background: none;
+    font: inherit;
   }
 
   .action-btn {
@@ -520,28 +530,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
       transform 0.1s ease;
   }
 
-  .darkmode-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    cursor: pointer;
-    flex-direction: column;
-    color: var(--color-text);
-    text-decoration: none;
-    padding: 4px 8px;
-    transition:
-      background-color 0.2s ease,
-      transform 0.1s ease;
-  }
-
   .action-btn:hover {
-    background-color: var(--color-hover);
-  }
-
-  .darkmode-btn:hover {
     background-color: var(--color-hover);
   }
 
@@ -604,6 +593,11 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     transform: translateX(16px);
   }
 
+  input:focus-visible + .slider {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
   @media (max-width: 768px) {
     .footer-container {
       flex-direction: column;
@@ -624,11 +618,6 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     .hero-left {
       padding-right: 0;
       align-items: center;
-    }
-
-    .toggle-bulb {
-      margin-bottom: 20px;
-      align-self: center;
     }
 
     .hero-right {
