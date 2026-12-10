@@ -35,7 +35,7 @@ export const projects: Project[] = [
       "Custom CSS Grid animations for butter-smooth accordion rendering without heavy JS libraries.",
       "Minimalist two layer design: first layer for sharp edges and precision, second layer soft with rounded corners (on hover).",
     ],
-    externaLink: "https://github.com/Benedikts-stuff/personal-website",
+    externaLink: "https://github.com/Benedikts-stuff/benedikt-engel-me",
   },
   {
     id: "hackathon",
