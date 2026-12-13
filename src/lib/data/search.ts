@@ -1,14 +1,39 @@
-import { publications } from "./publications.ts";
-import { projects, archive } from "./projects.ts";
+import { publications, type Publication } from "./publications.ts";
+import { projects, archive, type Project } from "./projects.ts";
 import { RESUME_PATH } from "../config/site.ts";
 
+/** Section of the site an entry belongs to; selects the result icon. */
+export type SearchSection = "About" | "Resume" | "Publications" | "Projects";
+
+/** One searchable item. `route` is where the result links to (often a deep link). */
 export interface SearchEntry {
   title: string;
+  /** Free text that is searched in addition to the title (may contain inline HTML). */
   context: string;
   route: string;
-  section: string;
+  section: SearchSection;
 }
 
+/** Index entry for a project; projects open via their id in the URL hash. */
+const projectEntry = (p: Project): SearchEntry => ({
+  title: p.title,
+  context: p.description + " " + p.techStack.join(", "),
+  route: "/projects#" + p.id,
+  section: "Projects",
+});
+
+/** Index entry for a publication; publications open via their id in the URL hash. */
+const publicationEntry = (p: Publication): SearchEntry => ({
+  title: p.title,
+  context: p.topics.join(", ") + ". " + p.summary,
+  route: "/publications#" + p.id,
+  section: "Publications",
+});
+
+/**
+ * Everything the search popover can find: a few hand-written entries for the About page
+ * and the resume, followed by all publications and projects.
+ */
 export const searchIndex: SearchEntry[] = [
   {
     title: "Bionic Reading",
@@ -39,24 +64,7 @@ export const searchIndex: SearchEntry[] = [
     section: "Resume",
   },
 
-  ...publications.map((p) => ({
-    title: p.title,
-    context: p.topics.join(", ") + ". " + p.summary,
-    route: "/publications#" + p.id,
-    section: "Publications",
-  })),
-
-  ...projects.map((p) => ({
-    title: p.title,
-    context: p.description + " " + p.techStack.join(", "),
-    route: "/projects#" + p.id,
-    section: "Projects",
-  })),
-
-  ...archive.map((p) => ({
-    title: p.title,
-    context: p.description + " " + p.techStack.join(", "),
-    route: "/projects#" + p.id,
-    section: "Projects",
-  })),
+  ...publications.map(publicationEntry),
+  ...projects.map(projectEntry),
+  ...archive.map(projectEntry),
 ];

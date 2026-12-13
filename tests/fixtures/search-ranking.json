@@ -1,0 +1,1351 @@
+{
+  "index": [
+    {
+      "title": "Bionic Reading",
+      "context": "About page experiment that bolds the first letters of words to guide the eye while reading.",
+      "route": "/",
+      "section": "About"
+    },
+    {
+      "title": "Robotics HiWi",
+      "context": "Working student job at the KIT Robotics Institute building automation pipelines.",
+      "route": "/Benedikt_Engel_Resume.pdf",
+      "section": "Resume"
+    },
+    {
+      "title": "Fullstack Developer",
+      "context": "Working student job as Fullstack Developer at Lexaru GmbH.",
+      "route": "/Benedikt_Engel_Resume.pdf",
+      "section": "Resume"
+    },
+    {
+      "title": "Research Analyst",
+      "context": "Data-driven Analysis with focus on the automotive Sector. Developed webscraping tools.",
+      "route": "/Benedikt_Engel_Resume.pdf",
+      "section": "Resume"
+    },
+    {
+      "title": "UCB Algorithms: Regret Analysis and Application",
+      "context": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality.",
+      "route": "/publications#ucb",
+      "section": "Publications"
+    },
+    {
+      "title": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+      "context": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations.",
+      "route": "/publications#bachelor-thesis",
+      "section": "Publications"
+    },
+    {
+      "title": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+      "context": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal.",
+      "route": "/publications#sustainability",
+      "section": "Publications"
+    },
+    {
+      "title": "Méliès: Live ASCII Cinema from a Told Story",
+      "context": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API",
+      "route": "/projects#melies",
+      "section": "Projects"
+    },
+    {
+      "title": "Personal Portfolio: Minimalist Data-Sheet Design",
+      "context": "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet. Svelte 5, TypeScript, CSS",
+      "route": "/projects#portfolio",
+      "section": "Projects"
+    },
+    {
+      "title": "ML Hackathon: Sensor Data Regression",
+      "context": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation",
+      "route": "/projects#hackathon",
+      "section": "Projects"
+    },
+    {
+      "title": "Hardware-Efficient Person Detection on Jetson Nano",
+      "context": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization",
+      "route": "/projects#jetson-nano",
+      "section": "Projects"
+    },
+    {
+      "title": "TableXAI - Structured Table Extraction",
+      "context": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL",
+      "route": "/projects#tablexai",
+      "section": "Projects"
+    },
+    {
+      "title": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+      "context": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T",
+      "route": "/projects#fluxio",
+      "section": "Projects"
+    },
+    {
+      "title": "Sourcerer - Knowledge Management",
+      "context": "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots. Python, Groq API, Research",
+      "route": "/projects#sourcerer",
+      "section": "Projects"
+    },
+    {
+      "title": "Ollama Mini RAG Chat",
+      "context": "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface. Python, Ollama, RAG, ChromaDB",
+      "route": "/projects#rag-chat",
+      "section": "Projects"
+    },
+    {
+      "title": "Company Sentiment Analysis",
+      "context": "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching. Python, Llama-3.3-70b, BERT, Web Scraping",
+      "route": "/projects#sentiment-analysis",
+      "section": "Projects"
+    }
+  ],
+  "queries": {
+    "bandit": [
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bandit</mark>s",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bandit</mark> (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">bandit</mark> algorithms or budgeted <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">bandit</mark> frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bandit</mark>s. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.08690621384119837,
+        "percent": 9,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.07359769769946505,
+        "percent": 7,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">bandit</mark> framework formalizes this dilemma, while contextual <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">bandit</mark>s extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.045692957792795016,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.04373898262402418,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.030219660722053072,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      }
+    ],
+    "bandits budget": [
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Leveraging Context Information in <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Budget</mark>ed Multi-Armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bandits</mark>",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Budget</mark>ed Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">budget</mark>, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">budget</mark>ed bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Budget</mark>ed Multi-Armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bandits</mark>. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.13733496908010642,
+        "percent": 14,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.041595361994900985,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">bandits</mark> extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.029074309149497116,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.018264630106735368,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.012720010252904987,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      }
+    ],
+    "pytorch": [
+      {
+        "route": "/projects#melies",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">PyTorch</mark>, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.19233160621761655,
+        "percent": 19,
+        "bucket": "Low Similarity",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">PyTorch</mark>, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.13233826115891048,
+        "percent": 13,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">PyTorch</mark>, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/projects#sentiment-analysis",
+        "score": 0.09746534098865704,
+        "percent": 10,
+        "bucket": "Weak Match",
+        "titleHtml": "Company Sentiment Analysis",
+        "contextHtml": "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching. Python, Llama-3.3-70b, BERT, Web Scraping"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.09366799004104705,
+        "percent": 9,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/projects#rag-chat",
+        "score": 0.08013816925734023,
+        "percent": 8,
+        "bucket": "Weak Match",
+        "titleHtml": "Ollama Mini RAG Chat",
+        "contextHtml": "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface. Python, Ollama, RAG, ChromaDB"
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.07925753003473211,
+        "percent": 8,
+        "bucket": "Weak Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.07266937262630349,
+        "percent": 7,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">PyTorch</mark>, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/projects#sourcerer",
+        "score": 0.06740593675851049,
+        "percent": 7,
+        "bucket": "Weak Match",
+        "titleHtml": "Sourcerer - Knowledge Management",
+        "contextHtml": "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots. Python, Groq API, Research"
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.024615819908398028,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      }
+    ],
+    "yolo jetson": [
+      {
+        "route": "/projects#jetson-nano",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Hardware-Efficient Person Detection on <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Jetson</mark> Nano",
+        "contextHtml": "Optimized and deployed Tiny <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">YOLO</mark>v2 for real-time person detection on an NVIDIA <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Jetson</mark> Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">YOLO</mark>v2, TensorRT, Pruning, Transfer Learning, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Jetson</mark> Nano, ONNX, Quantization"
+      }
+    ],
+    "rag": [],
+    "kit": [],
+    "a": [],
+    "ab": [],
+    "abc": [],
+    "svelte": [
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Fullstack Developer",
+        "contextHtml": "Working student job as Fullstack Developer at Lexaru GmbH."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.24607896160086534,
+        "percent": 25,
+        "bucket": "Low Similarity",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/projects#portfolio",
+        "score": 0.1813953488372093,
+        "percent": 18,
+        "bucket": "Low Similarity",
+        "titleHtml": "Personal Portfolio: Minimalist Data-Sheet Design",
+        "contextHtml": "Engineered a highly performant, custom portfolio website from scratch using the latest <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Svelte</mark> 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Svelte</mark> 5, TypeScript, CSS"
+      },
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 0.1476473769605192,
+        "percent": 15,
+        "bucket": "Low Similarity",
+        "titleHtml": "Research Analyst",
+        "contextHtml": "Data-driven Analysis with focus on the automotive Sector. Developed webscraping tools."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.02174259318254221,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      }
+    ],
+    "méliès": [
+      {
+        "route": "/projects#melies",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Méliès</mark>: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      }
+    ],
+    "melies": [
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Robotics HiWi",
+        "contextHtml": "Working student job at the KIT Robotics Institute building automation pipelines."
+      },
+      {
+        "route": "/projects#sentiment-analysis",
+        "score": 0.5342465753424657,
+        "percent": 53,
+        "bucket": "Good Match",
+        "titleHtml": "Company Sentiment Analysis",
+        "contextHtml": "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching. Python, Llama-3.3-70b, BERT, Web Scraping"
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.4333333333333333,
+        "percent": 43,
+        "bucket": "Partial Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.2565789473684211,
+        "percent": 26,
+        "bucket": "Low Similarity",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      }
+    ],
+    "regret proofs": [
+      {
+        "route": "/projects#hackathon",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.7996362884098204,
+        "percent": 80,
+        "bucket": "Top Match",
+        "titleHtml": "UCB Algorithms: <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Regret</mark> Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Regret</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Proofs</mark>. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">regret</mark> guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/projects#portfolio",
+        "score": 0.06841859741875293,
+        "percent": 7,
+        "bucket": "Weak Match",
+        "titleHtml": "Personal Portfolio: Minimalist Data-Sheet Design",
+        "contextHtml": "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet. Svelte 5, TypeScript, CSS"
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.040094769455075646,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.03817897842309251,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.03738158956713819,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">regret</mark> and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.030816640986132515,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.024056861673045382,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.023750404836446082,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      }
+    ],
+    "xyzxyz": [],
+    "Bionic": [
+      {
+        "route": "/",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bionic</mark> Reading",
+        "contextHtml": "About page experiment that bolds the first letters of words to guide the eye while reading."
+      },
+      {
+        "route": "/projects#rag-chat",
+        "score": 0.015730337078651686,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Ollama Mini RAG Chat",
+        "contextHtml": "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface. Python, Ollama, RAG, ChromaDB"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.009090909090909092,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.006363636363636365,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.005128205128205129,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.004794520547945206,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.003508771929824562,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      }
+    ],
+    "c++": [],
+    "sentiment analysis kununu": [
+      {
+        "route": "/projects#sentiment-analysis",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Company <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Sentiment</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Analysis</mark>",
+        "contextHtml": "Automated scraping pipeline for <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Kununu</mark> and Trustpilot reviews, generating <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">sentiment</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">analysis</mark> using Llama-3.3-70b, BERT, and advanced word matching. Python, Llama-3.3-70b, BERT, Web Scraping"
+      },
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 0.3708781716144039,
+        "percent": 37,
+        "bucket": "Partial Match",
+        "titleHtml": "Research Analyst",
+        "contextHtml": "Data-driven <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Analysis</mark> with focus on the automotive Sector. Developed webscraping tools."
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.23796754813929547,
+        "percent": 24,
+        "bucket": "Low Similarity",
+        "titleHtml": "UCB Algorithms: Regret <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Analysis</mark> and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/projects#sourcerer",
+        "score": 0.1026306614014141,
+        "percent": 10,
+        "bucket": "Weak Match",
+        "titleHtml": "Sourcerer - Knowledge Management",
+        "contextHtml": "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots. Python, Groq API, Research"
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.060129405255253565,
+        "percent": 6,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/",
+        "score": 0.04012537872643262,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Bionic Reading",
+        "contextHtml": "About page experiment that bolds the first letters of words to guide the eye while reading."
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.016451405277837377,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.01632893824102965,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Analysis</mark>, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.015327396221587616,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.013755355583476065,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.012852660373310447,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.010031344681608155,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      }
+    ],
+    "table extraction": [
+      {
+        "route": "/projects#tablexai",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Table</mark>XAI - Structured <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Table</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Extraction</mark>",
+        "contextHtml": "A full-stack MVP web service to extract <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">table</mark>s from images and PDFs. Built with a local <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">extraction</mark> pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.1388799166493797,
+        "percent": 14,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.0806790564173572,
+        "percent": 8,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.060285849463707304,
+        "percent": 6,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.0563385731802375,
+        "percent": 6,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.03594214861820495,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.027575287792327735,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.025256644974954834,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 0.024919889708622103,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Robotics HiWi",
+        "contextHtml": "Working student job at the KIT Robotics Institute building automation pipelines."
+      },
+      {
+        "route": "/projects#rag-chat",
+        "score": 0.023859468869957334,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Ollama Mini RAG Chat",
+        "contextHtml": "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface. Python, Ollama, RAG, ChromaDB"
+      },
+      {
+        "route": "/projects#sourcerer",
+        "score": 0.01001245568649995,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Sourcerer - Knowledge Management",
+        "contextHtml": "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots. Python, Groq API, Research"
+      }
+    ],
+    "  Robotics  ": [
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Robotics</mark> HiWi",
+        "contextHtml": "Working student job at the KIT <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Robotics</mark> Institute building automation pipelines."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.021584132745657247,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Robotics</mark>, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 0.01458128078817734,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Research Analyst",
+        "contextHtml": "Data-driven Analysis with focus on the automotive Sector. Developed webscraping tools."
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.004933516056150228,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.004789471791737082,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.0022318286920679597,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      }
+    ],
+    "H2T": [],
+    "fullstack developer": [
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Fullstack</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Developer</mark>",
+        "contextHtml": "Working student job as <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Fullstack</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Developer</mark> at Lexaru GmbH."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.11988838049120792,
+        "percent": 12,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 0.058919803600654665,
+        "percent": 6,
+        "bucket": "Weak Match",
+        "titleHtml": "Research Analyst",
+        "contextHtml": "Data-driven Analysis with focus on the automotive Sector. Developed webscraping tools."
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.034739454094292806,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.022393319003488496,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.01899041029475812,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.010256410256410256,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/projects#rag-chat",
+        "score": 0.009516256938937352,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Ollama Mini RAG Chat",
+        "contextHtml": "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface. Python, Ollama, RAG, ChromaDB"
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.008708272859216255,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#portfolio",
+        "score": 0.003978779840848806,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "Personal Portfolio: Minimalist Data-Sheet Design",
+        "contextHtml": "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet. Svelte 5, TypeScript, CSS"
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.0036341611144760752,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.0032849712565015056,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      }
+    ],
+    "MAB": [],
+    "sustainability green": [
+      {
+        "route": "/publications#sustainability",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Blueprints for <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Sustainability</mark>: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Sustainability</mark>, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Green</mark> IT, Technical Debt, Software Architecture. This paper explores software <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">sustainability</mark> from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">sustainability</mark> and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">sustainability</mark> in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Green</mark> IT, explaining its focus areas and presenting approaches to increasing <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">sustainability</mark> in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 0.2362662942271881,
+        "percent": 24,
+        "bucket": "Low Similarity",
+        "titleHtml": "Fullstack Developer",
+        "contextHtml": "Working student job as Fullstack Developer at Lexaru GmbH."
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.1824871409937735,
+        "percent": 18,
+        "bucket": "Low Similarity",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.16812480236112576,
+        "percent": 17,
+        "bucket": "Low Similarity",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.1592736572012117,
+        "percent": 16,
+        "bucket": "Low Similarity",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.11885435069792613,
+        "percent": 12,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.04909429490435078,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/projects#portfolio",
+        "score": 0.04189944134078212,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Personal Portfolio: Minimalist Data-Sheet Design",
+        "contextHtml": "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet. Svelte 5, TypeScript, CSS"
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.038270355870320676,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/projects#sentiment-analysis",
+        "score": 0.02927912768392004,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "Company Sentiment Analysis",
+        "contextHtml": "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching. Python, Llama-3.3-70b, BERT, Web Scraping"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.023942537909018357,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      }
+    ],
+    "picasscii decoder": [
+      {
+        "route": "/projects#melies",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">picasscii</mark>, a <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">decoder</mark> I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.38820056857739615,
+        "percent": 39,
+        "bucket": "Partial Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.05463888095917785,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/projects#sourcerer",
+        "score": 0.05463888095917785,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "Sourcerer - Knowledge Management",
+        "contextHtml": "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots. Python, Groq API, Research"
+      },
+      {
+        "route": "/projects#portfolio",
+        "score": 0.05415959252971138,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "Personal Portfolio: Minimalist Data-Sheet Design",
+        "contextHtml": "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet. Svelte 5, TypeScript, CSS"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.04584797189396359,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.04143754059320199,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.038349028250851534,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      }
+    ],
+    "the": [],
+    "": [],
+    "   ": [],
+    "sup": [],
+    "strong": [
+      {
+        "route": "/projects#tablexai",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.0936663693131133,
+        "percent": 9,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.08352114543285166,
+        "percent": 8,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">strong</mark>>N</<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">strong</mark>>  arms in each round <<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">strong</mark>>t</<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">strong</mark>>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">strong</mark>>x<sub>t</sub></<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">strong</mark>>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.0759631036353771,
+        "percent": 8,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.07271468144044323,
+        "percent": 7,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.07177033492822968,
+        "percent": 7,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.05023923444976077,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      }
+    ],
+    "Méliès: Live": [
+      {
+        "route": "/projects#melies",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Méliès</mark>: <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Live</mark> ASCII Cinema from a Told Story",
+        "contextHtml": "Built a <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">live</mark> cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (Long<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Live</mark> on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, Long<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Live</mark>, Whisper, Claude API"
+      }
+    ],
+    "ASCII cinema": [
+      {
+        "route": "/projects#melies",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Méliès: Live <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">ASCII</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Cinema</mark> from a Told Story",
+        "contextHtml": "Built a live <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">cinema</mark> that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 0.03612225995677678,
+        "percent": 4,
+        "bucket": "Weak Match",
+        "titleHtml": "Robotics HiWi",
+        "contextHtml": "Working student job at the KIT Robotics Institute building automation pipelines."
+      },
+      {
+        "route": "/projects#portfolio",
+        "score": 0.013587272093833468,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Personal Portfolio: Minimalist Data-Sheet Design",
+        "contextHtml": "Engineered a highly performant, custom portfolio website from scratch using the latest Svelte 5 framework. Designed with a zero-clutter and progressive disclosure philosophy, mimicking a technical data sheet. Svelte 5, TypeScript, CSS"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.010810311373925897,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.009616965313167844,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.003693298399570693,
+        "percent": 0,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      }
+    ],
+    "budgeted contextual multi-armed bandits": [
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Leveraging Context Information in <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Budgeted</mark> Multi-Armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bandits</mark>",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Budgeted</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Contextual</mark> Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">contextual</mark> information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">contextual</mark> bandit algorithms or <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">budgeted</mark> bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Contextual</mark> and <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Budgeted</mark> Multi-Armed <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Bandits</mark>. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.09545906870799813,
+        "percent": 10,
+        "bucket": "Weak Match",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.069741711064037,
+        "percent": 7,
+        "bucket": "Weak Match",
+        "titleHtml": "UCB Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, UCB, LinUCB, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">contextual</mark> <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">bandits</mark> extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.05524451451579167,
+        "percent": 6,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.053192015055936376,
+        "percent": 5,
+        "bucket": "Weak Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/projects#rag-chat",
+        "score": 0.02998241784061404,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "Ollama Mini RAG Chat",
+        "contextHtml": "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface. Python, Ollama, RAG, ChromaDB"
+      },
+      {
+        "route": "/projects#sourcerer",
+        "score": 0.025871925072142758,
+        "percent": 3,
+        "bucket": "Weak Match",
+        "titleHtml": "Sourcerer - Knowledge Management",
+        "contextHtml": "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots. Python, Groq API, Research"
+      },
+      {
+        "route": "/publications#sustainability",
+        "score": 0.0208997961494834,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Blueprints for Sustainability: A Software Architecture Viewpoint on Building Sustainable Systems",
+        "contextHtml": "Sustainability, Green IT, Technical Debt, Software Architecture. This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal."
+      },
+      {
+        "route": "/projects#hackathon",
+        "score": 0.013479490373721438,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. Python, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.007749079007115223,
+        "percent": 1,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      }
+    ],
+    "UCB LinUCB": [
+      {
+        "route": "/Benedikt_Engel_Resume.pdf",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "Robotics HiWi",
+        "contextHtml": "Working student job at the KIT Robotics Institute building automation pipelines."
+      },
+      {
+        "route": "/projects#sentiment-analysis",
+        "score": 0.5342465753424657,
+        "percent": 53,
+        "bucket": "Good Match",
+        "titleHtml": "Company Sentiment Analysis",
+        "contextHtml": "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching. Python, Llama-3.3-70b, BERT, Web Scraping"
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.4333333333333333,
+        "percent": 43,
+        "bucket": "Partial Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, Python, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/publications#ucb",
+        "score": 0.4317343173431734,
+        "percent": 43,
+        "bucket": "Partial Match",
+        "titleHtml": "<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">UCB</mark> Algorithms: Regret Analysis and Application",
+        "contextHtml": "MAB, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">UCB</mark>, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">LinUCB</mark>, Regret Proofs. Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">UCB</mark>) and linear <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">UCB</mark> (<mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">LinUCB</mark>) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality."
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.2565789473684211,
+        "percent": 26,
+        "bucket": "Low Similarity",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.2532467532467533,
+        "percent": 25,
+        "bucket": "Low Similarity",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. Python, C++, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.09774436090225563,
+        "percent": 10,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      }
+    ],
+    "##!!": [],
+    "über": [],
+    "C++ Python": [
+      {
+        "route": "/projects#hackathon",
+        "score": 1,
+        "percent": 100,
+        "bucket": "Top Match",
+        "titleHtml": "ML Hackathon: Sensor Data Regression",
+        "contextHtml": "Competed in the ML4NAT university hackathon on a regression task: predicting two coupled material properties (amplitude A &#8712; [0,10], phase P &#8712; [-3,3]) from 512×512 colored diffractogram images. The signal is implicitly encoded in the position, thickness, and color of concentric rings, and the core challenge was a severe distribution shift – clean training data versus basement images corrupted by unknown, stacked distortions from older measurement devices. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Python</mark>, PyTorch, Computer Vision, Pandas, Sensor Data, ResNet18, Ensemble, EfficientNet-B1, Test-Time Augmentation"
+      },
+      {
+        "route": "/projects#sentiment-analysis",
+        "score": 0.4163697490254772,
+        "percent": 42,
+        "bucket": "Partial Match",
+        "titleHtml": "Company Sentiment Analysis",
+        "contextHtml": "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Python</mark>, Llama-3.3-70b, BERT, Web Scraping"
+      },
+      {
+        "route": "/projects#rag-chat",
+        "score": 0.339796002078263,
+        "percent": 34,
+        "bucket": "Partial Match",
+        "titleHtml": "Ollama Mini RAG Chat",
+        "contextHtml": "My first contact with RAG and vector databases. It runs a local ChromaDB. The user ingests PDFs into it. A locally running LLM deployed via Ollama can be asked questions based on the pdfs by simple top-k retrieval. It displays the source page of retrieved information in the chat interface. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Python</mark>, Ollama, RAG, ChromaDB"
+      },
+      {
+        "route": "/projects#tablexai",
+        "score": 0.3359346838728282,
+        "percent": 34,
+        "bucket": "Partial Match",
+        "titleHtml": "TableXAI - Structured Table Extraction",
+        "contextHtml": "A full-stack MVP web service to extract tables from images and PDFs. Built with a local extraction pipeline capable of running on server CPUs, complete with user and account management. Leverages Mistral OCR for complex tasks. Vue.js, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Python</mark>, PaddleOCR, Mistral OCR, PostgreSQL"
+      },
+      {
+        "route": "/projects#sourcerer",
+        "score": 0.28425242481547003,
+        "percent": 28,
+        "bucket": "Low Similarity",
+        "titleHtml": "Sourcerer - Knowledge Management",
+        "contextHtml": "A locally running tool with a web interface making web research fast and easy. During web research it lets the user save a snapshot of a selected part of a website by pressing a pre-configured keybind. The snapshot is saved into a local DB and can be managed in a web interface. An LLM summarizes the content of the web page as well as metadata (upload date, URL, time of saving). The database lets the user create tags to manage the snapshots. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Python</mark>, Groq API, Research"
+      },
+      {
+        "route": "/projects#fluxio",
+        "score": 0.19448850118953212,
+        "percent": 19,
+        "bucket": "Low Similarity",
+        "titleHtml": "Co-founded and developed Fluxio - A web-based statechart editor for the ArmarX skill framework.",
+        "contextHtml": "Fluxio serves as an easily comprehensible and user-friendly interface for visually programming H<sup>2</sup>T robots, built upon ArmarX. With Fluxio, you can create complex robot capabilities without the need for a deeper understanding of ArmarX or coding skills. A skill is an action the robot can execute. These actions can then be orchestrated to create new actions, using Fluxio. This enables the execution of complex robots behaviors without writing code. Continued by the lab after my time there. <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">Python</mark>, <mark style=\"background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;\">C++</mark>, Robotics, ArmarX, Statechart, H<sup>2</sup>T"
+      },
+      {
+        "route": "/projects#melies",
+        "score": 0.08350918695143753,
+        "percent": 8,
+        "bucket": "Weak Match",
+        "titleHtml": "Méliès: Live ASCII Cinema from a Told Story",
+        "contextHtml": "Built a live cinema that films a story while it is told. Speech is transcribed by Whisper, a language model directs each shot, a streaming video model (LongLive on Wan 2.1) films it, and picasscii, a decoder I trained for this project, turns the video latents straight into the layers a WebGL2 stage draws with text characters. The whole picture runs in real time on a single RTX 3090. PyTorch, WebGL2, TypeScript, Wan 2.1, LongLive, Whisper, Claude API"
+      },
+      {
+        "route": "/projects#jetson-nano",
+        "score": 0.06482950039651071,
+        "percent": 6,
+        "bucket": "Weak Match",
+        "titleHtml": "Hardware-Efficient Person Detection on Jetson Nano",
+        "contextHtml": "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage. PyTorch, Tiny YOLOv2, TensorRT, Pruning, Transfer Learning, Jetson Nano, ONNX, Quantization"
+      },
+      {
+        "route": "/publications#bachelor-thesis",
+        "score": 0.024696952532004077,
+        "percent": 2,
+        "bucket": "Weak Match",
+        "titleHtml": "Leveraging Context Information in Budgeted Multi-Armed Bandits",
+        "contextHtml": "MAB, Neural Networks, Gaussian Processes, Exp4, PyTorch, Empirical Analysis, Benchmark, Facebook. This thesis investigates the Budgeted Contextual Multi-Armed Bandit (BCMAB) problem, where a decision-maker selects one of <strong>N</strong>  arms in each round <strong>t</strong>, receiving both a stochastic reward and an associated cost. The reward and cost distributions depend on contextual information <strong>x<sub>t</sub></strong>, which is revealed at the beginning of each round. The objective is to maximize rewards while adhering to a predefined budget, requiring an efficient trade-off between cost and reward in the decision-making process. While existing research primarily addresses either contextual bandit algorithms or budgeted bandit frameworks in isolation, their combination remains under-explored. In this thesis, we propose novel algorithms that integrate both aspects by extending established approaches from Contextual and Budgeted Multi-Armed Bandits. These algorithms are systematically evaluated across diverse environments, focusing on cumulative regret and variance as the primary performance metrics. Furthermore, we analyze their behavior under varying conditions, provide empirical insights into and hypotheses about their performance, and outline potential strategies for mitigating their limitations."
+      }
+    ]
+  }
+}
