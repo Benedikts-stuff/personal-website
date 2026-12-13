@@ -1,5 +1,6 @@
 import { publications } from "./publications.ts";
 import { projects, archive } from "./projects.ts";
+import { RESUME_PATH } from "../config/site.ts";
 
 export interface SearchEntry {
   title: string;
@@ -20,13 +21,13 @@ export const searchIndex: SearchEntry[] = [
   {
     title: "Robotics HiWi",
     context: "Working student job at the KIT Robotics Institute building automation pipelines.",
-    route: "/Benedikt_Engel_Resume.pdf",
+    route: RESUME_PATH,
     section: "Resume",
   },
   {
     title: "Fullstack Developer",
     context: "Working student job as Fullstack Developer at Lexaru GmbH.",
-    route: "/Benedikt_Engel_Resume.pdf",
+    route: RESUME_PATH,
     section: "Resume",
   },
 
@@ -34,7 +35,7 @@ export const searchIndex: SearchEntry[] = [
     title: "Research Analyst",
     context:
       "Data-driven Analysis with focus on the automotive Sector. Developed webscraping tools.",
-    route: "/Benedikt_Engel_Resume.pdf",
+    route: RESUME_PATH,
     section: "Resume",
   },
 

@@ -4,13 +4,14 @@
   import MdiLightbulbOff from "~icons/mdi/lightbulb-off";
   import MdiLightbulbOn from "~icons/mdi/lightbulb-on";
   import { fade } from "svelte/transition";
+  import { RESUME_PATH, SITE_NAME } from "$lib/config/site";
 
   let isMenuOpen: boolean = $state(false);
   let shown: string = $state("");
 
   let { onSearchOpen }: { onSearchOpen: () => void } = $props();
 
-  const name: string = "Benedikt Engel";
+  const name: string = SITE_NAME;
 
   function toggleMenu() {
     isMenuOpen = !isMenuOpen;
@@ -29,7 +30,7 @@
 
   const links: [string, string][] = [
     ["/", "Home"],
-    ["/Benedikt_Engel_Resume.pdf", "Resume"],
+    [RESUME_PATH, "Resume"],
     ["/projects", "Projects"],
     ["/publications", "Publications"],
   ];

@@ -5,6 +5,12 @@
   import Header from "../components/Header.svelte";
   import SearchPopOver from "../components/SearchPopOver.svelte";
   import Footer from "../components/Footer.svelte";
+  import {
+    OG_IMAGE_URL,
+    SITE_DESCRIPTION,
+    SITE_TITLE,
+    SITE_URL,
+  } from "$lib/config/site";
 
   let { children } = $props();
   let searchOpen: boolean = $state(false);
@@ -51,35 +57,20 @@
 
 <svelte:head>
   <link rel="icon" href={penguin} />
-  <title>Benedikt Engel | Machine Learning & Software Engineer</title>
-  <meta
-    name="description"
-    content="Portfolio of Benedikt Engel, a Full Stack Developer and M.Sc. Computer Science student specializing in Machine Learning, Data Science, and Statistics."
-  />
+  <title>{SITE_TITLE}</title>
+  <meta name="description" content={SITE_DESCRIPTION} />
 
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://benedikt-engel.me/" />
-  <meta
-    property="og:title"
-    content="Benedikt Engel | Machine Learning & Software Engineer"
-  />
-  <meta
-    property="og:description"
-    content="Portfolio of Benedikt Engel, a Full Stack Developer and M.Sc. Computer Science student specializing in Machine Learning, Data Science, and Statistics."
-  />
-  <meta property="og:image" content="https://benedikt-engel.me/og-image.png" />
+  <meta property="og:url" content={SITE_URL} />
+  <meta property="og:title" content={SITE_TITLE} />
+  <meta property="og:description" content={SITE_DESCRIPTION} />
+  <meta property="og:image" content={OG_IMAGE_URL} />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:url" content="https://benedikt-engel.me/" />
-  <meta
-    name="twitter:title"
-    content="Benedikt Engel | Machine Learning & Software Engineer"
-  />
-  <meta
-    name="twitter:description"
-    content="Portfolio of Benedikt Engel, a Full Stack Developer and M.Sc. Computer Science student specializing in Machine Learning, Data Science, and Statistics."
-  />
-  <meta name="twitter:image" content="https://benedikt-engel.me/og-image.png" />
+  <meta name="twitter:url" content={SITE_URL} />
+  <meta name="twitter:title" content={SITE_TITLE} />
+  <meta name="twitter:description" content={SITE_DESCRIPTION} />
+  <meta name="twitter:image" content={OG_IMAGE_URL} />
 </svelte:head>
 
 <div class="app-layout">

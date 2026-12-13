@@ -7,8 +7,6 @@
   import MdiMagnify from "~icons/mdi/magnify";
   import type { ColorBucket } from "./types.ts";
 
-  const resumeLink = "/Benedikt_Engel_Resume.pdf";
-
   let { onClose }: { onClose: () => void } = $props();
   let query: string = $state("");
 

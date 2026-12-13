@@ -2,6 +2,7 @@
   import profilePic from "$lib/assets/penguin_02.png";
   import pixelArt from "$lib/assets/pixel_art_large.png";
   import Timeline from "../components/Timeline.svelte";
+  import { RESUME_PATH } from "$lib/config/site";
   import MdiEmailArrowRight from "~icons/mdi/email-arrow-right";
   import MdiFileDownload from "~icons/mdi/file-download";
   import MdiLinkedin from "~icons/mdi/linkedin";
@@ -126,7 +127,7 @@ I am always open to exchanging ideas. If you would like to discuss something, pl
     </button>
 
     <div class="footer-item resume-btn">
-      <a href="/Benedikt_Engel_Resume.pdf" download class="action-btn">
+      <a href={RESUME_PATH} download class="action-btn">
         <MdiFileDownload style="margin-right: 8px;" /> Resume
       </a>
     </div>

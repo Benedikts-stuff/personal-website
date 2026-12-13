@@ -1,5 +1,5 @@
 <script lang="ts">
-  const resumeLink = "/Benedikt_Engel_Resume.pdf";
+  import { RESUME_PATH as resumeLink } from "$lib/config/site";
 </script>
 
 <div
