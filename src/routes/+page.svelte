@@ -3,6 +3,8 @@
   import pixelArt from "$lib/assets/pixel_art_large.png";
   import Timeline from "../components/Timeline.svelte";
   import { RESUME_PATH } from "$lib/config/site";
+  import { aboutMeHtml } from "$lib/data/about";
+  import { bionic } from "$lib/text/bionic";
   import MdiEmailArrowRight from "~icons/mdi/email-arrow-right";
   import MdiFileDownload from "~icons/mdi/file-download";
   import MdiLinkedin from "~icons/mdi/linkedin";
@@ -31,57 +33,27 @@
   import GriddyIconsLinux from "~icons/griddy-icons/linux";
   import LogosDockerIcon from "~icons/logos/docker-icon";
 
-  const aboutMeText: string = `Hi, I'm Benedikt Engel. I'm pursuing my Master's degree in Computer Science at the <span class="tooltip" tabindex="0">Karlsruhe Institute of Technology<span class="tooltiptext">Technical university in Germany: <a href="https://www.kit.edu/" style="text-decoration: underline; color: inherit;">kit.edu</a></span></span>, with a focus on machine learning, data science, and robotics.
-
-Alongside my studies I work as a <span class="tooltip" tabindex="0">working student<span class="tooltiptext">A working student is a student who, in addition to their full-time studies at a university, is employed by a company on a more-than-marginal basis.</span></span>. I started out developing robotics software at <span class="tooltip" tabindex="0">H<sup>2</sup>T<span class="tooltiptext"><a href="https://h2t.iar.kit.edu/" style="text-decoration: underline; color: inherit;">High Performance Humanoid Technologies Lab (H²T)</a></span></span>, then built automated data pipelines as a Research Analyst at <span class="tooltip" tabindex="0">Horváth<span class="tooltiptext">International independent management consultancy: <a href="https://www.horvath-partners.com/de/" style="text-decoration: underline; color: inherit;">Horváth</a></span></span>, and now develop AI applications that automate workflows for authorities as a full-stack developer at <span class="tooltip" tabindex="0">Lexaru<span class="tooltiptext">Legal-tech startup: <a href="https://www.lexaru.de/" style="text-decoration: underline; color: inherit;">Lexaru</a></span></span>.
-
-In my own time I research contextual multi-armed bandits and build things like <a href="/projects#melies" style="text-decoration: underline; color: inherit;">Méliès</a>, a live ASCII cinema, and <a href="/projects#tablexai" style="text-decoration: underline; color: inherit;">TableXAI</a>, a table extraction service. <br><br>
-I am always open to exchanging ideas. If you would like to discuss something, please don't hesitate to reach out!`;
-
-  const email = "benedikt.engel31415@gmail.com";
-  let linkText = $state("benedikt.engel31415@gmail.com");
+  const EMAIL = "benedikt.engel31415@gmail.com";
+  let linkText = $state(EMAIL);
 
   let currentPic = $state(profilePic);
 
+  /** Swaps the profile picture between the penguin and the pixel-art version. */
   function alterPic() {
-    if (currentPic === profilePic) {
-      currentPic = pixelArt;
-      return;
-    }
-    currentPic = profilePic;
-  }
-
-  function bionic(text: string): string {
-    return text.replace(/(<[^>]+>)|(\p{L}+)/gu, (match, tag, word) => {
-      if (tag) return tag;
-
-      if (word) {
-        const n =
-          word.length <= 2
-            ? 0
-            : word.length <= 3
-              ? 1
-              : Math.round(word.length / 2);
-
-        if (n === 0) return word;
-
-        return `<strong>${word.slice(0, n)}</strong>${word.slice(n)}`;
-      }
-
-      return match;
-    });
+    currentPic = currentPic === profilePic ? pixelArt : profilePic;
   }
 
   let bionify: boolean = $state(false);
-  const aboutHtml = $derived(bionify ? bionic(aboutMeText) : aboutMeText);
+  const aboutHtml = $derived(bionify ? bionic(aboutMeHtml) : aboutMeHtml);
 
+  /** Copies the e-mail address and shows a short confirmation in its place. */
   function copyButton() {
-    navigator.clipboard.writeText(email);
+    navigator.clipboard.writeText(EMAIL);
 
     linkText = "E-Mail Copied!";
 
     setTimeout(() => {
-      linkText = `benedikt.engel31415@gmail.com`;
+      linkText = EMAIL;
     }, 2000);
   }
 </script>
