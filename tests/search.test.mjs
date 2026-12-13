@@ -1,7 +1,7 @@
 // Unit tests for the search ranking (src/lib/search). Run with `pnpm test`.
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import {
   charNGrams,
   highlightMatches,
@@ -13,9 +13,8 @@ import {
 } from "../src/lib/search/ranking.ts";
 import { bucketFor, SIMILARITY_PALETTE, toPercent } from "../src/lib/search/similarity.ts";
 
-const fixture = JSON.parse(
-  readFileSync(new URL("./fixtures/search-ranking.json", import.meta.url), "utf8"),
-);
+const FIXTURE_URL = new URL("./fixtures/search-ranking.json", import.meta.url);
+const fixture = JSON.parse(readFileSync(FIXTURE_URL, "utf8"));
 
 const MARK = (s) =>
   `<mark style="background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;">${s}</mark>`;
@@ -41,18 +40,19 @@ describe("tokenize", () => {
 });
 
 describe("charNGrams", () => {
-  test("skips the n-gram that ends at the last character", () => {
-    assert.deepEqual(charNGrams("bandit", 3), ["ban", "and", "ndi"]);
+  test("includes the n-gram that ends at the last character", () => {
+    assert.deepEqual(charNGrams("bandit", 3), ["ban", "and", "ndi", "dit"]);
+    assert.deepEqual(charNGrams("kits", 3), ["kit", "its"]);
   });
 
-  test("yields nothing for tokens of n characters or fewer", () => {
-    assert.deepEqual(charNGrams("rag", 3), []);
-    assert.deepEqual(charNGrams("ab", 3), []);
+  test("keeps tokens of n characters or fewer as a single n-gram", () => {
+    assert.deepEqual(charNGrams("rag", 3), ["rag"]);
+    assert.deepEqual(charNGrams("ml", 3), ["ml"]);
     assert.deepEqual(charNGrams("", 3), []);
   });
 
   test("textNGrams concatenates the n-grams of all tokens", () => {
-    assert.deepEqual(textNGrams("Bandit bandits"), ["ban", "and", "ndi", "ban", "and", "ndi", "dit"]);
+    assert.deepEqual(textNGrams("Bandit RAG"), ["ban", "and", "ndi", "dit", "rag"]);
   });
 });
 
@@ -85,7 +85,28 @@ describe("rankEntries", () => {
     { title: "Contextual bandits", context: "Regret bounds", route: "/a" },
     { title: "Robotics", context: "Statechart editor for bandits", route: "/b" },
     { title: "Unrelated", context: "Nothing in common", route: "/c" },
+    { title: "Mini RAG chat", context: "Retrieval with a local LLM", route: "/d" },
   ];
+
+  test("finds words of three characters or fewer", () => {
+    assert.deepEqual(
+      rankEntries(index, "RAG").map((r) => r.route),
+      ["/d"],
+    );
+    assert.deepEqual(
+      rankEntries(index, "llm").map((r) => r.route),
+      ["/d"],
+    );
+  });
+
+  test("matches on the last trigram of a word", () => {
+    // "credit" and "audit" share only "dit", the trigram at the very end of both words
+    const audit = [{ title: "Audit", context: "Logs", route: "/x" }];
+    assert.deepEqual(
+      rankEntries(audit, "credit").map((r) => r.route),
+      ["/x"],
+    );
+  });
 
   test("sorts by score, drops non-matches and normalizes to the best hit", () => {
     const ranked = rankEntries(index, "bandits");
@@ -152,20 +173,26 @@ describe("highlightMatches", () => {
 describe("ranking snapshot", () => {
   // Expected results for a frozen copy of the search index (fixture.index), so editing the
   // site content does not affect this test; changing the ranking algorithm does.
-  for (const [query, expected] of Object.entries(fixture.queries)) {
-    test(JSON.stringify(query), () => {
-      const actual = rankEntries(fixture.index, query).map((r) => {
-        const percent = toPercent(r.score);
-        return {
-          route: r.route,
-          score: r.score,
-          percent,
-          bucket: bucketFor(percent).label,
-          titleHtml: highlightMatches(r.title, query),
-          contextHtml: highlightMatches(r.context, query),
-        };
-      });
-      assert.deepEqual(actual, expected);
+  // After an intended change, rewrite the expectations with UPDATE_SNAPSHOT=1 pnpm test.
+  const rank = (query) =>
+    rankEntries(fixture.index, query).map((r) => {
+      const percent = toPercent(r.score);
+      return {
+        route: r.route,
+        score: r.score,
+        percent,
+        bucket: bucketFor(percent).label,
+        titleHtml: highlightMatches(r.title, query),
+        contextHtml: highlightMatches(r.context, query),
+      };
     });
+
+  if (process.env.UPDATE_SNAPSHOT) {
+    const queries = Object.fromEntries(Object.keys(fixture.queries).map((q) => [q, rank(q)]));
+    writeFileSync(FIXTURE_URL, JSON.stringify({ ...fixture, queries }, null, 2) + "\n");
+  }
+
+  for (const [query, expected] of Object.entries(fixture.queries)) {
+    test(JSON.stringify(query), () => assert.deepEqual(rank(query), expected));
   }
 });

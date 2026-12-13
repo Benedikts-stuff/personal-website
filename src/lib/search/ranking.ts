@@ -53,16 +53,16 @@ export function tokenize(text: string): string[] {
 }
 
 /**
- * Returns the character n-grams of a token.
+ * Returns the character n-grams of a token. A token of `n` characters or fewer is
+ * its own single n-gram, so short words such as "rag" or "kit" stay searchable.
  *
- * Note: the n-gram that ends at the last character is skipped, and tokens with
- * `n` characters or fewer yield no n-grams at all.
- *
- * @example charNGrams("bandit", 3) // ["ban", "and", "ndi"]
+ * @example charNGrams("bandit", 3) // ["ban", "and", "ndi", "dit"]
+ * @example charNGrams("ml", 3) // ["ml"]
  */
 export function charNGrams(token: string, n: number): string[] {
+  if (token.length <= n) return token ? [token] : [];
   const grams: string[] = [];
-  for (let i = 0; i + n < token.length; i++) {
+  for (let i = 0; i + n <= token.length; i++) {
     grams.push(token.substring(i, i + n));
   }
   return grams;
