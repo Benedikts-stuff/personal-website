@@ -56,7 +56,7 @@
           {#if entry.figure}
             <a
               href={entry.figure.href}
-              style="text-decoration: none; color: var(--text-color);"
+              style="text-decoration: none; color: var(--color-text);"
               target="_blank"
               rel="noopener noreferrer"
             >
