@@ -34,8 +34,7 @@
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     max-width: var(--container-width);
-    margin: 20px auto 0 auto;
-    margin-top: 3rem;
+    margin: 3rem auto 0 auto;
   }
 
   .skill-column {

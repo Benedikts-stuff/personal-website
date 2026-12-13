@@ -194,16 +194,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100%;
-    height: 100%;
-  }
-
-  .search-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
     padding-left: 50px;
     width: 100%;
+    height: 100%;
   }
 
   a {
@@ -220,7 +213,7 @@
 
   a.active {
     font-weight: bold;
-    background-color: rgb(252 190 3 / 70%);
+    background-color: var(--color-accent-soft);
   }
 
   .site-header {
@@ -279,10 +272,6 @@
     display: flex;
     flex: 1;
     align-items: stretch;
-  }
-
-  .nav-menu li + li {
-    border-left: none;
   }
 
   .nav-menu a {
@@ -347,9 +336,6 @@
     }
 
     :global(.icon) {
-      height: 20px;
-      width: 20px;
-      align-items: center;
       justify-content: center;
     }
   }

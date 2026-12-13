@@ -43,6 +43,8 @@
   --magnify-color: #ffffff;
 }
 
+/* No-JS fallback: without the theme script in app.html, data-theme is never set,
+   so follow the OS setting. Keep these values in sync with the block above. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --color-bg: #101214;

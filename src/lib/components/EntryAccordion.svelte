@@ -250,7 +250,6 @@
     text-decoration: none;
     padding-bottom: 2px;
     transition: opacity 0.2s ease;
-    text-decoration: none;
   }
 
   .project-link:hover {
