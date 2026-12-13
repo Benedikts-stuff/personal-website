@@ -1,13 +1,20 @@
+/** Theses and seminar papers shown on /publications. */
 export interface Publication {
-  id: string; // URL hash, e.g. /publications#ucb
+  /** Element id and URL hash, e.g. /publications#ucb. */
+  id: string;
   title: string;
   year: string;
+  /** Short facts shown as bullets, e.g. the type of paper and its grade. */
   info: string[];
+  /** Abstract; may contain inline HTML. */
   summary: string;
+  /** Shown as pills (plain text). */
   topics: string[];
-  externaLink: string;
+  /** Target of the "Read Full Paper" link, usually a PDF in static/. */
+  externalLink: string;
 }
 
+/** Publications in display order. */
 export const publications: Publication[] = [
   {
     id: "ucb",
@@ -18,7 +25,7 @@ export const publications: Publication[] = [
       "Sequential decision-making under uncertainty requires balancing exploration and exploitation. The multi-armed bandit framework formalizes this dilemma, while contextual bandits extend it to incorporate side information. In this work, we analyze the upper confidence bound (UCB) and linear UCB (LinUCB) algorithms, which navigate this trade-off using the principle of optimism in the face of uncertainty. We provide a rigorous theoretical exposition, re-deriving finite-time bounds that establish sub-linear regret guarantees for both algorithms. To complement our theoretical findings, we conduct a comparative empirical evaluation using synthetic data and the MovieLens 1M dataset. Results highlight the severe impact of model misspecification and the curse of dimensionality.",
 
     topics: ["MAB", "UCB", "LinUCB", "Regret Proofs"],
-    externaLink: "/MAB_Seminar.pdf",
+    externalLink: "/MAB_Seminar.pdf",
   },
   {
     id: "bachelor-thesis",
@@ -37,7 +44,7 @@ export const publications: Publication[] = [
       "Benchmark",
       "Facebook",
     ],
-    externaLink: "/BachelorArbeit.pdf",
+    externalLink: "/BachelorArbeit.pdf",
   },
   {
     id: "sustainability",
@@ -48,6 +55,6 @@ export const publications: Publication[] = [
     summary:
       "This paper explores software sustainability from an architectural perspective. In today’s digital era, we face the significant challenge of developing technologies that are not only effective and resource-efficient, but also sustainable and future-proof. However, we frequently encounter applications and architectures that fail to meet the demands of sustainability and the needs of future generations. This issue raises questions that go far beyond the mere technological advancement of software, touching on ecological, social, individual, and economic aspects. This seminar paper aims to explore the key factors contributing to the lack of sustainability in current technological solutions and introduces solution approaches found in the literature, from an architectural perspective. Additionally, it provides an introduction to Green IT, explaining its focus areas and presenting approaches to increasing sustainability in IT. Through this exploration, the paper seeks to highlight the importance of sustainable practices in technology development and offer practical strategies from the literature for achieving this goal.",
     topics: ["Sustainability", "Green IT", "Technical Debt", "Software Architecture"],
-    externaLink: "/software_sustainability.pdf",
+    externalLink: "/software_sustainability.pdf",
   },
 ];
