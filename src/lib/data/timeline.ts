@@ -110,7 +110,7 @@ export const timeline: TimelineEntry[] = [
       "Developed automated web scraping pipelines.",
       "Built interactive dashboards for sentiment analysis.",
       "Active market analysis and research.",
-      "First 7 month internship followed by 5 months as a working student.",
+      "A 7-month internship followed by 5 months as a working student.",
     ],
   },
   {
