@@ -15,8 +15,6 @@ export interface AccordionFigure {
   href: string;
   width?: number;
   height?: number;
-  /** Inline style of the <img>. */
-  imgStyle?: string;
 }
 
 /** A link at the bottom of an entry ("View Project", "Read Full Paper", ...). */

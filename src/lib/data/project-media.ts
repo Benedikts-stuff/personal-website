@@ -28,7 +28,6 @@ export const projectMedia: Record<string, ProjectMedia> = {
       href: hackathonPic,
       alt: "Clean vs. distorted diffractogram comparison",
       caption: "Left: clean training samples. Right: basement samples with unknown distortions.",
-      imgStyle: "max-width: 500; max-height: 600;",
     },
   },
   "jetson-nano": {

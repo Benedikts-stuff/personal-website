@@ -67,7 +67,6 @@
                   width={entry.figure.width}
                   height={entry.figure.height}
                   loading="lazy"
-                  style={entry.figure.imgStyle}
                 />
                 <figcaption>{entry.figure.caption}</figcaption>
               </figure>
