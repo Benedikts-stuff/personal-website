@@ -34,6 +34,9 @@ const PUNCTUATION = /[.,\/#!$%\^&\*;:{}=\-_`~()]/g;
 /** Characters that have a special meaning inside a regular expression. */
 const REGEX_SPECIALS = /[.*+?^${}()|[\]\\]/g;
 
+/** An HTML tag or character reference; matches inside these must not be highlighted. */
+const TAG_OR_ENTITY = /(<[^>]*>|&#?[a-z0-9]+;)/i;
+
 /** Inline style of a highlighted match (inline, because it is injected via {@html}). */
 const MARK_OPEN =
   '<mark style="background-color: #FDE047; color: #111827; padding: 0 2px; border-radius: 3px; font-weight: 500;">';
@@ -125,12 +128,17 @@ export function escapeRegex(text: string): string {
 
 /**
  * Wraps every case-insensitive occurrence of a query token in a `<mark>` element.
- * The text is treated as HTML and returned as HTML.
+ *
+ * The text is HTML: only text content is highlighted, never tag names, attributes or
+ * character references, so markup such as `<strong>` or `&#8712;` stays intact.
  */
 export function highlightMatches(text: string, query: string): string {
   const terms = tokenize(query).map(escapeRegex);
   if (terms.length === 0) return text;
 
   const pattern = new RegExp(`(${terms.join("|")})`, "gi");
-  return text.replace(pattern, `${MARK_OPEN}$1</mark>`);
+  return text
+    .split(TAG_OR_ENTITY)
+    .map((part, i) => (i % 2 === 1 ? part : part.replace(pattern, `${MARK_OPEN}$1</mark>`)))
+    .join("");
 }

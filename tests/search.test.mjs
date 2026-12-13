@@ -168,6 +168,18 @@ describe("highlightMatches", () => {
   test("returns the text unchanged for an empty query", () => {
     assert.equal(highlightMatches("text", "  "), "text");
   });
+
+  test("never highlights inside tags, attributes or character references", () => {
+    assert.equal(
+      highlightMatches("one of <strong>N</strong> strong arms", "strong"),
+      `one of <strong>N</strong> ${MARK("strong")} arms`,
+    );
+    assert.equal(
+      highlightMatches('<a href="/sup">H<sup>2</sup>T sup</a>', "sup"),
+      `<a href="/sup">H<sup>2</sup>T ${MARK("sup")}</a>`,
+    );
+    assert.equal(highlightMatches("A &#8712; [0,10], 8712", "8712"), `A &#8712; [0,10], ${MARK("8712")}`);
+  });
 });
 
 describe("ranking snapshot", () => {
