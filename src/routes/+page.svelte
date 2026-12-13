@@ -2,6 +2,7 @@
   import profilePic from "$lib/assets/penguin_02.png";
   import pixelArt from "$lib/assets/pixel_art_large.png";
   import Timeline from "../components/Timeline.svelte";
+  import SkillGrid from "$lib/components/SkillGrid.svelte";
   import { RESUME_PATH } from "$lib/config/site";
   import { aboutMeHtml } from "$lib/data/about";
   import { bionic } from "$lib/text/bionic";
@@ -10,28 +11,6 @@
   import MdiLinkedin from "~icons/mdi/linkedin";
   import MdiGithubBox from "~icons/mdi/github-box";
   import DeviconHuggingface from "~icons/devicon/huggingface";
-  import SimpleIconsOnnx from "~icons/simple-icons/onnx";
-  import SimpleIconsWebgl from "~icons/simple-icons/webgl";
-  import MdiRobotOutline from "~icons/mdi/robot-outline";
-  import MdiLanguagePython from "~icons/mdi/language-python";
-  import MdiLanguageJava from "~icons/mdi/language-java";
-  import MdiLanguageTypescript from "~icons/mdi/language-typescript";
-  import MdiLanguageHaskell from "~icons/mdi/language-haskell";
-  import MdiCplusplus from "~icons/simple-icons/cplusplus";
-  import MdiVuejs from "~icons/mdi/vuejs";
-  import VscodeIconsFileTypeSvelte from "~icons/vscode-icons/file-type-svelte";
-  import DeviconPostgresql from "~icons/devicon/postgresql";
-  import SimpleIconsNeo4j from "~icons/simple-icons/neo4j";
-  import SimpleIconsNvidia from "~icons/simple-icons/nvidia";
-  import SimpleIconsVercel from "~icons/simple-icons/vercel";
-  import MdiVectorPolyline from "~icons/mdi/vector-polyline";
-  import LogosChroma from "~icons/logos/chroma";
-  import SimpleIconsDrizzle from "~icons/simple-icons/drizzle";
-  import MaterialIconThemePytorch from "~icons/material-icon-theme/pytorch";
-  import LineiconsPaddle from "~icons/lineicons/paddle";
-  import IconParkOutlineSafeRetrieval from "~icons/icon-park-outline/safe-retrieval";
-  import GriddyIconsLinux from "~icons/griddy-icons/linux";
-  import LogosDockerIcon from "~icons/logos/docker-icon";
 
   const EMAIL = "benedikt.engel31415@gmail.com";
   let linkText = $state(EMAIL);
@@ -143,175 +122,7 @@
     </div>
   </div>
 
-  <div class="container skills-container">
-    <div class="skill-column">
-      <h4 class="skill-header">Languages</h4>
-      <ul class="skill-list">
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon" style="color: #306998;"><MdiLanguagePython /></span>Python
-            <span class="tooltiptext">Used in: TableXAI, Sourcerer, RAG Chat, Sentiment Analysis, Fluxio, Tiny YoloV2</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon" style="color: #3178C6;"><MdiLanguageTypescript /></span>TypeScript
-            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon" style="color: #004482;"><MdiCplusplus /></span>C++
-            <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><MdiLanguageJava /></span>Java
-            <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><MdiLanguageHaskell /></span>Haskell
-            <span class="tooltiptext">Used in: B.Sc. Computer Science @ KIT</span>
-          </button>
-        </li>
-      </ul>
-    </div>
-
-    <div class="skill-column">
-      <h4 class="skill-header">Frontend</h4>
-      <ul class="skill-list">
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><VscodeIconsFileTypeSvelte /></span>Svelte
-            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon" style="color: #41B883;"><MdiVuejs /></span>Vue.js
-            <span class="tooltiptext">Used in: TableXAI MVP Web Service</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><SimpleIconsWebgl /></span>WebGL2
-            <span class="tooltiptext">Used in: Méliès stage shader</span>
-          </button>
-        </li>
-      </ul>
-    </div>
-
-    <div class="skill-column">
-      <h4 class="skill-header">Backend & DB</h4>
-      <ul class="skill-list">
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><SimpleIconsDrizzle /></span>Drizzle ORM
-            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><DeviconPostgresql /></span>PostgreSQL
-            <span class="tooltiptext">Used in: TableXAI Account Management</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><MdiVectorPolyline /></span>pgvector
-            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><SimpleIconsNeo4j /></span>Neo4j
-            <span class="tooltiptext">Used in: Full Stack Developer @ Lexaru</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><LogosChroma /></span>Chroma DB
-            <span class="tooltiptext">Used in: Ollama Mini RAG Chat Vector Storage</span>
-          </button>
-        </li>
-      </ul>
-    </div>
-
-    <div class="skill-column">
-      <h4 class="skill-header">ML & Data</h4>
-      <ul class="skill-list">
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><MaterialIconThemePytorch /></span>PyTorch
-            <span class="tooltiptext">Used in: Tiny YoloV2 on Jetson Nano, Budgeted Contextual MAB</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><SimpleIconsOnnx /></span>ONNX / TensorRT
-            <span class="tooltiptext">Used in: Tiny YOLOv2 deployment on Jetson Nano</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><DeviconHuggingface /></span>Hugging Face
-            <span class="tooltiptext">Used in: picasscii model release for Méliès</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><MdiRobotOutline /></span>LLM APIs
-            <span class="tooltiptext">Used in: Méliès, TableXAI, Sourcerer, Sentiment Analysis</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><LineiconsPaddle /></span>PaddleOCR
-            <span class="tooltiptext">Used in: TableXAI Local Extraction Pipeline</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><IconParkOutlineSafeRetrieval /></span>RAG
-            <span class="tooltiptext">Used in: Ollama Mini Chat System</span>
-          </button>
-        </li>
-      </ul>
-    </div>
-
-    <div class="skill-column">
-      <h4 class="skill-header">Systems</h4>
-      <ul class="skill-list">
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><GriddyIconsLinux /></span>Linux
-            <span class="tooltiptext">Used in: H²T Lab Robotics, Jetson Nano Deployment</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><LogosDockerIcon /></span>Docker
-            <span class="tooltiptext">Used in: Containerized Deployments & Local Dev</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><SimpleIconsNvidia /></span>Jetson Nano
-            <span class="tooltiptext">Used in: Tiny YOLOv2 person detection deployment</span>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="list-item tooltip">
-            <span class="skill-icon"><SimpleIconsVercel /></span>Vercel
-            <span class="tooltiptext">Used in: This website, Méliès showcase</span>
-          </button>
-        </li>
-      </ul>
-    </div>
-  </div>
+  <SkillGrid />
 
   <Timeline />
 </main>
@@ -354,80 +165,6 @@
   .about-text {
     line-height: 1.6;
     color: var(--color-text);
-  }
-
-  .skills-container {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    max-width: var(--container-width);
-    margin: 20px auto 0 auto;
-    margin-top: 3rem;
-  }
-
-  .skill-column {
-    padding: 16px;
-    border-right: 1px solid var(--color-border);
-  }
-  .skill-column:last-child {
-    border-right: none;
-  }
-
-  .skill-header {
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--color-muted);
-    margin-top: 0;
-    margin-bottom: 12px;
-  }
-
-  .skill-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .list-item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 6px 8px;
-    font-size: 0.9rem;
-    font-weight: 500;
-    color: var(--color-text);
-    background-color: transparent;
-    width: 100%;
-    border: none;
-    font-family: inherit;
-    text-align: left;
-    border-radius: 0px;
-    cursor: help;
-    transition:
-      background-color 0.2s ease,
-      border-radius 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
-  }
-
-  .list-item:hover {
-    background-color: var(--color-hover);
-    border-radius: 24px;
-  }
-
-  .skill-icon {
-    display: flex;
-    font-size: 1.1rem;
-    opacity: 0.8;
-  }
-
-  @media (max-width: 768px) {
-    .skills-container {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .skill-column {
-      border-bottom: 1px solid var(--color-border);
-    }
   }
 
   .footer-container {
