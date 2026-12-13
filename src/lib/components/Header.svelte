@@ -1,3 +1,8 @@
+<!--
+  @component
+  Site header: the name types itself on load, then the navigation, the search button and
+  the light/dark switch (the theme itself is applied before first paint in app.html).
+-->
 <script lang="ts">
   import { page } from "$app/state";
   import MdiMagnify from "~icons/mdi/magnify";
@@ -28,11 +33,18 @@
     localStorage.setItem("theme", isDark ? "dark" : "light");
   }
 
-  const links: [string, string][] = [
-    ["/", "Home"],
-    [RESUME_PATH, "Resume"],
-    ["/projects", "Projects"],
-    ["/publications", "Publications"],
+  interface NavLink {
+    href: string;
+    label: string;
+    /** Opens in a new tab without client-side routing (the resume PDF). */
+    external?: boolean;
+  }
+
+  const links: NavLink[] = [
+    { href: "/", label: "Home" },
+    { href: RESUME_PATH, label: "Resume", external: true },
+    { href: "/projects", label: "Projects" },
+    { href: "/publications", label: "Publications" },
   ];
 
   $effect(() => {
@@ -75,21 +87,21 @@
     id="navMenu"
   >
     <ul>
-      {#each links as [link, name]}
+      {#each links as link (link.href)}
         <li>
-          {#if name === "Resume"}
+          {#if link.external}
             <a
-              href={link}
+              href={link.href}
               onclick={toggleMenu}
               target="_blank"
               rel="noopener noreferrer"
-              data-sveltekit-reload>{name}</a
+              data-sveltekit-reload>{link.label}</a
             >
           {:else}
             <a
-              href={link}
+              href={link.href}
               onclick={toggleMenu}
-              class:active={page.url.pathname === link}>{name}</a
+              class:active={page.url.pathname === link.href}>{link.label}</a
             >
           {/if}
         </li>

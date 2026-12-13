@@ -1,7 +1,7 @@
 <script lang="ts">
   import profilePic from "$lib/assets/penguin_02.png";
   import pixelArt from "$lib/assets/pixel_art_large.png";
-  import Timeline from "../components/Timeline.svelte";
+  import Timeline from "$lib/components/Timeline.svelte";
   import SkillGrid from "$lib/components/SkillGrid.svelte";
   import { RESUME_PATH } from "$lib/config/site";
   import { aboutMeHtml } from "$lib/data/about";

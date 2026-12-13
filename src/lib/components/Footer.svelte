@@ -1,3 +1,7 @@
+<!--
+  @component
+  Site footer with copyright, a back-to-top button and the imprint link.
+-->
 <script lang="ts">
   import MaterialSymbolsKeyboardDoubleArrowUp from "~icons/material-symbols/keyboard-double-arrow-up";
 </script>

@@ -1,3 +1,8 @@
+<!--
+  @component
+  Search overlay. Ranks the search index while typing (see $lib/search/ranking) and closes
+  on Escape, on a click outside the panel or when a result is chosen.
+-->
 <script lang="ts">
   import type { Component } from "svelte";
   import { searchIndex, type SearchSection } from "$lib/data/search";

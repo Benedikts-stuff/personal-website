@@ -2,9 +2,9 @@
   import penguin from "$lib/assets/penguin_02.png";
   import "../app.css";
   import "@fontsource-variable/space-grotesk";
-  import Header from "../components/Header.svelte";
-  import SearchPopOver from "../components/SearchPopOver.svelte";
-  import Footer from "../components/Footer.svelte";
+  import Header from "$lib/components/Header.svelte";
+  import SearchPopOver from "$lib/components/SearchPopOver.svelte";
+  import Footer from "$lib/components/Footer.svelte";
   import {
     OG_IMAGE_URL,
     SITE_DESCRIPTION,
