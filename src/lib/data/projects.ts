@@ -77,7 +77,7 @@ export const projects: Project[] = [
     title: "Hardware-Efficient Person Detection on Jetson Nano",
     year: "2026",
     description:
-      "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a 1-class specialist running at 83 FPS. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage.",
+      "Optimized and deployed Tiny YOLOv2 for real-time person detection on an NVIDIA Jetson Nano, starting from a 20-class generalist and ending in a pruned 1-class specialist that runs 4.5x faster on the Nano's GPU. The project was a full embedded-ML pipeline: fine-tuning, structured pruning, quantization, and ONNX/TensorRT deployment – with an explicit speed/accuracy trade-off at every stage.",
     techStack: [
       "PyTorch",
       "Tiny YOLOv2",
@@ -88,12 +88,12 @@ export const projects: Project[] = [
       "ONNX",
       "Quantization",
     ],
-    externalLink: "https://github.com/Benedikts-stuff/Embedded-Machine-Learning-Lab",
+    externalLink: "https://github.com/Benedikts-stuff/jetson-nano-person-detection",
     bullets: [
       "Fine-tuned the pre-trained VOC backbone to person-only using differential learning rates (backbone 1e-6 to prevent catastrophic forgetting, detection head 1e-4) – outperforming head-only training in an ablation study.",
       "Built a custom augmentation pipeline (bbox-safe crops, horizontal flips, photometric jitter, Gaussian noise) to counteract the small dataset and emulate low-cost Jetson camera sensors.",
       "Applied iterative L1-structured pruning from 10–80 % sparsity; identified the “accuracy cliff” at 40 % and selected it as the optimal trade-off (60 MB to 22 MB).",
-      "Final model: 0.37 AP at 83 FPS (12 ms latency) – a 4.5x speedup over the native PyTorch GPU baseline, exceeding the real-time target of 20 FPS by over 4x.",
+      "Pruning + ONNX Runtime cut GPU latency on the Jetson Nano from 94 ms to 21 ms per image (4.5x, ~48 FPS, measured in the repo); a TensorRT FP16 engine of the same model reached 12 ms (≈83 FPS) in the final presentation.",
     ],
   },
   {
