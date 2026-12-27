@@ -7,9 +7,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/SvelteKit-2-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit 2">
-  <img src="https://img.shields.io/badge/Svelte-5%20(runes)-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5 (runes)">
+  <img src="https://img.shields.io/badge/Svelte-5_(runes)-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5 (runes)">
   <img src="https://img.shields.io/badge/TypeScript-6-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 6">
-  <img src="https://img.shields.io/badge/Vercel-Node%2024-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Node 24">
+  <img src="https://img.shields.io/badge/Vercel-Node_24-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Node 24">
   <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License MIT">
 </p>
 
