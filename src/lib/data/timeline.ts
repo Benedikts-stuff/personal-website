@@ -33,6 +33,30 @@ export const timeline: TimelineEntry[] = [
   },
   {
     date: "December 2026",
+    role: "Built growlm - A language model that grew itself",
+    href: "/projects#growlm",
+    summary:
+      "Trained a small Python code model that starts as one layer with one attention head and decides on its own when and where to add neurons, heads or layers, logging a birth certificate for every unit it adds.",
+    bullets: [
+      "Grew from 1 to 22 layers over 4.8B tokens on a single RTX 3090, with 4,079 logged births.",
+      "Honest result: a fixed-shape model of the same size reached the same loss with about a sixth of the compute.",
+      "Techniques: PyTorch, function-preserving growth, TINY, Thompson sampling",
+    ],
+  },
+  {
+    date: "December 2026",
+    role: "Released NemoChonk-Nano-95B for one 24 GB GPU",
+    href: "/projects#nemochonk",
+    summary:
+      "Compressed a 95B-parameter mixture-of-experts model so the whole model, 128k context and multi-token prediction fit on a single RTX 3090.",
+    bullets: [
+      "One 20.7 GiB GGUF file at about 140 tokens per second, up to 512k context with experts in RAM.",
+      "94% of the full model's HumanEval+ score in 42% of the memory.",
+      "Techniques: expert pruning (REAP), 2-bit quantization, llama.cpp",
+    ],
+  },
+  {
+    date: "December 2026",
     role: "Built Méliès - Live ASCII cinema from a told story",
     href: "/projects#melies",
     summary:
