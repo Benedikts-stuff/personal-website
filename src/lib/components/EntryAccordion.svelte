@@ -37,6 +37,9 @@
           <span class="project-title">{entry.title}</span>
         </span>
         <span class="header-right">
+          {#if entry.thumbnail}
+            <img class="thumbnail" src={entry.thumbnail} alt="" />
+          {/if}
           <span class="indicator">
             {#if openId === entry.id}
               <MdiChevronUp />
@@ -185,6 +188,19 @@
     font-family: monospace;
     font-size: 0.9rem;
     color: var(--color-muted);
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .thumbnail {
+    width: 64px;
+    height: 40px;
+    object-fit: cover;
+    border: 1px solid var(--color-border);
   }
 
   .project-title {

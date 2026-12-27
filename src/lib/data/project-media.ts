@@ -10,9 +10,11 @@ import demo from "$lib/assets/demo.gif";
 import meliesStage from "$lib/assets/melies_stage.jpg";
 import growlmPic from "$lib/assets/growlm.png";
 import nemochonkPic from "$lib/assets/nemochonk_quality.png";
+import growlmThumb from "$lib/assets/growlm_thumb.png";
 
 export const projectMedia: Record<string, ProjectMedia> = {
   growlm: {
+    thumbnail: growlmThumb,
     figure: {
       src: growlmPic,
       href: "https://growlm.vercel.app",
@@ -23,6 +25,7 @@ export const projectMedia: Record<string, ProjectMedia> = {
     },
   },
   nemochonk: {
+    thumbnail: nemochonkPic,
     figure: {
       src: nemochonkPic,
       href: "https://huggingface.co/BNENGL/NemoChonk-Nano-95B-A7B-24GB-GGUF",
@@ -33,6 +36,7 @@ export const projectMedia: Record<string, ProjectMedia> = {
     },
   },
   melies: {
+    thumbnail: meliesStage,
     figure: {
       src: meliesStage,
       // the still links to the live showcase instead of the image itself

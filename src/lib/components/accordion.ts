@@ -28,6 +28,8 @@ export interface ProjectMedia {
   figure?: AccordionFigure;
   /** Second link next to the main one, e.g. full results as a PDF. */
   extraLink?: AccordionLink;
+  /** Small image in the header row; marks the entry as a highlight. */
+  thumbnail?: string;
 }
 
 /** One collapsible entry. */
@@ -45,6 +47,7 @@ export interface AccordionEntry {
   pillsAreHtml: boolean;
   link?: AccordionLink;
   extraLink?: AccordionLink;
+  thumbnail?: string;
 }
 
 /** Builds the accordion entry of a project, with optional figure and extra link. */
@@ -60,6 +63,7 @@ export function projectEntry(project: Project, media: ProjectMedia = {}): Accord
     pillsAreHtml: true,
     link: project.externalLink ? { href: project.externalLink, label: "View Project" } : undefined,
     extraLink: media.extraLink,
+    thumbnail: media.thumbnail,
   };
 }
 
