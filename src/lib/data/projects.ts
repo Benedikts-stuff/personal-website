@@ -19,6 +19,36 @@ export interface Project {
 /** "Selected Projects", in display order. */
 export const projects: Project[] = [
   {
+    id: "growlm",
+    title: "growlm: A Language Model That Grew Itself",
+    year: "2026",
+    description:
+      "Trained a small Python code model that designs its own architecture. It starts as one layer with one attention head and 16 neurons and decides during training when and where to add neurons, heads or whole layers, writing a birth certificate for every unit it adds. An interactive page lets you scrub through the whole run and read every decision. Then I tested it honestly against a fixed-shape model of the same size: the fixed shape won.",
+    techStack: ["PyTorch", "Transformer", "Neural Architecture Growth", "TypeScript", "Canvas"],
+    externalLink: "https://growlm.vercel.app",
+    bullets: [
+      "Grew from 1 to 22 layers and 25M to 87M parameters over 4.8B tokens on a single RTX 3090, with 4,079 logged births.",
+      "Function-preserving growth: every new unit starts with zero output weights, so adding one never changes what the model already outputs.",
+      "Growth decisions from TINY bottleneck scores against a shuffled-data noise floor and a Thompson-sampling bandit; batch size and context length also adapt during training.",
+      "Result: the fixed 18-layer baseline reached the grown model's final loss with about a sixth of the compute (RepoBench exact match 15.6% vs 13.1%).",
+    ],
+  },
+  {
+    id: "nemochonk",
+    title: "NemoChonk-Nano-95B on One 24 GB GPU",
+    year: "2026",
+    description:
+      "Compressed a 95B-parameter mixture-of-experts model so the whole model, 128k context and multi-token prediction fit on a single RTX 3090: one 20.7 GiB GGUF file running at about 140 tokens per second, and up to 512k context with experts cached from system RAM.",
+    techStack: ["llama.cpp", "GGUF", "Quantization", "Expert Pruning", "MoE", "Hugging Face"],
+    externalLink: "https://huggingface.co/BNENGL/NemoChonk-Nano-95B-A7B-24GB-GGUF",
+    bullets: [
+      "Pruned 512 to 384 routed experts per layer with a REAP variant calibrated on ~375k tokens of code and chat, then quantized the experts to 2 bits with an importance matrix.",
+      "Compared five builds of exactly the same size: only light pruning kept the model writing working code, and KL divergence did not predict which build works.",
+      "HumanEval+ 0.841 and MBPP+ 0.738, against 0.896 and 0.804 for the full model at 53 GB.",
+      "Needle-in-a-haystack retrieval passes at 512k context on one GPU.",
+    ],
+  },
+  {
     id: "melies",
     title: "Méliès: Live ASCII Cinema from a Told Story",
     year: "2026",

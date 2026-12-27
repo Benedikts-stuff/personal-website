@@ -8,8 +8,30 @@ import pruning from "$lib/assets/pruning.png";
 import emllab from "$lib/assets/EML_lab.pdf";
 import demo from "$lib/assets/demo.gif";
 import meliesStage from "$lib/assets/melies_stage.jpg";
+import growlmPic from "$lib/assets/growlm.png";
+import nemochonkPic from "$lib/assets/nemochonk_quality.png";
 
 export const projectMedia: Record<string, ProjectMedia> = {
+  growlm: {
+    figure: {
+      src: growlmPic,
+      href: "https://growlm.vercel.app",
+      alt: "The grown model's 22 layers drawn as columns of attention heads and neurons",
+      caption: "The architecture the model built for itself. Click to watch it grow and read every birth certificate.",
+      width: 1200,
+      height: 630,
+    },
+  },
+  nemochonk: {
+    figure: {
+      src: nemochonkPic,
+      href: "https://huggingface.co/BNENGL/NemoChonk-Nano-95B-A7B-24GB-GGUF",
+      alt: "Coding scores of the full model and this build on HumanEval+ and MBPP+",
+      caption: "Coding scores: the full model at 53 GB against this 22 GB build. Click for the model card.",
+      width: 1500,
+      height: 800,
+    },
+  },
   melies: {
     figure: {
       src: meliesStage,
