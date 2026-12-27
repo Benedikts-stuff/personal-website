@@ -192,6 +192,5 @@ export const archive: Project[] = [
     description:
       "Automated scraping pipeline for Kununu and Trustpilot reviews, generating sentiment analysis using Llama-3.3-70b, BERT, and advanced word matching.",
     techStack: ["Python", "Llama-3.3-70b", "BERT", "Web Scraping"],
-    externalLink: "https://github.com/Benedikts-stuff/Company_Sentiment",
   },
 ];
