@@ -48,6 +48,8 @@ export interface AccordionEntry {
   link?: AccordionLink;
   extraLink?: AccordionLink;
   thumbnail?: string;
+  /** Short key figure shown in the header row next to the thumbnail. */
+  meta?: string;
 }
 
 /** Builds the accordion entry of a project, with optional figure and extra link. */
@@ -64,6 +66,7 @@ export function projectEntry(project: Project, media: ProjectMedia = {}): Accord
     link: project.externalLink ? { href: project.externalLink, label: "View Project" } : undefined,
     extraLink: media.extraLink,
     thumbnail: media.thumbnail,
+    meta: project.keyFigure,
   };
 }
 

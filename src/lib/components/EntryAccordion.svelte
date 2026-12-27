@@ -37,6 +37,9 @@
           <span class="project-title">{entry.title}</span>
         </span>
         <span class="header-right">
+          {#if entry.meta}
+            <span class="meta">{entry.meta}</span>
+          {/if}
           {#if entry.thumbnail}
             <img class="thumbnail" src={entry.thumbnail} alt="" />
           {/if}
@@ -196,11 +199,31 @@
     gap: 16px;
   }
 
+  .meta {
+    font-family: monospace;
+    font-size: 0.8rem;
+    color: var(--color-muted);
+    white-space: nowrap;
+  }
+
+  /* quiet until the row is hovered or open, then in color with the soft second-layer corners */
   .thumbnail {
-    width: 64px;
-    height: 40px;
+    width: 72px;
+    height: 44px;
     object-fit: cover;
     border: 1px solid var(--color-border);
+    filter: grayscale(1);
+    opacity: 0.6;
+    transition:
+      filter 0.3s ease,
+      opacity 0.3s ease,
+      border-radius 0.3s ease;
+  }
+  .accordion-header:hover .thumbnail,
+  .accordion-header.is-open .thumbnail {
+    filter: none;
+    opacity: 1;
+    border-radius: 8px;
   }
 
   .project-title {
@@ -286,6 +309,9 @@
     .header-left {
       flex-direction: column;
       gap: 4px;
+    }
+    .meta {
+      display: none;
     }
   }
 </style>

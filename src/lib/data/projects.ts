@@ -14,12 +14,15 @@ export interface Project {
   /** Target of the "View Project" link. */
   externalLink?: string;
   bullets?: string[];
+  /** Short key figure in the header row, e.g. "140 tok/s on one GPU". */
+  keyFigure?: string;
 }
 
 /** "Selected Projects", in display order. */
 export const projects: Project[] = [
   {
     id: "growlm",
+    keyFigure: "1 → 22 layers · 4,079 births",
     title: "growlm: A Language Model That Grew Itself",
     year: "2026",
     description:
@@ -35,6 +38,7 @@ export const projects: Project[] = [
   },
   {
     id: "nemochonk",
+    keyFigure: "95B on one GPU · 140 tok/s",
     title: "NemoChonk-Nano-95B on One 24 GB GPU",
     year: "2026",
     description:
@@ -50,6 +54,7 @@ export const projects: Project[] = [
   },
   {
     id: "melies",
+    keyFigure: "real-time · 16 FPS",
     title: "Méliès: Live ASCII Cinema from a Told Story",
     year: "2026",
     description:
