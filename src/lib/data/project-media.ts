@@ -11,6 +11,7 @@ import meliesStage from "$lib/assets/melies_stage.jpg";
 import growlmPic from "$lib/assets/growlm.png";
 import nemochonkPic from "$lib/assets/nemochonk_quality.png";
 import growlmThumb from "$lib/assets/growlm_thumb.png";
+import apexPic from "$lib/assets/apex_oberjoch.jpg";
 
 export const projectMedia: Record<string, ProjectMedia> = {
   growlm: {
@@ -47,6 +48,19 @@ export const projectMedia: Record<string, ProjectMedia> = {
       width: 1200,
       height: 750,
     },
+  },
+  apex: {
+    thumbnail: apexPic,
+    figure: {
+      src: apexPic,
+      href: "https://apex-moto.online",
+      alt: "Two riders knee down side by side through the Kanzel hairpin on the Oberjoch mountain road",
+      caption:
+        "The Kanzel hairpin on the Oberjoch, built from open map and 1 m Bavarian elevation data. Click to play in the browser.",
+      width: 1200,
+      height: 675,
+    },
+    extraLink: { href: "https://github.com/Benedikts-stuff/Apex", label: "View Source" },
   },
   hackathon: {
     figure: {

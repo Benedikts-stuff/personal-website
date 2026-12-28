@@ -68,6 +68,18 @@ export const timeline: TimelineEntry[] = [
     ],
   },
   {
+    date: "December 2026",
+    role: "Released APEX - 3D motorcycle hotlaps in the browser",
+    href: "/projects#apex",
+    summary:
+      "Built a free browser-based 3D motorcycle racing game (300+ players) with nine bikes, server-verified ghost leaderboards, online lobbies and real Bavarian mountain roads reconstructed from DGM1 elevation data.",
+    bullets: [
+      "Real Kesselberg (4.5 km) and Oberjoch (5.2 km) passes alongside six circuits, ~33 MB initial load with no install or account.",
+      "Per-tyre grip physics, procedural Web Audio engine synthesis, 4-player lobbies and AI riders.",
+      "Techniques: Three.js, WebGL, Web Audio, multiplayer networking, GIS terrain",
+    ],
+  },
+  {
     date: "June 2026 - July 2026",
     role: "ML Hackathon: Sensor Data Regression @ AIMAT (KIT)",
     href: "/projects#hackathon",

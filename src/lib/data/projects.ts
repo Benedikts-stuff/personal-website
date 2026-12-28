@@ -69,6 +69,29 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "apex",
+    keyFigure: "300+ players · 9 bikes · 8 tracks",
+    title: "APEX: 3D Motorcycle Hotlaps in the Browser",
+    year: "2026",
+    description:
+      "Built and shipped a free 3D motorcycle racing game that runs straight in the browser with no install or account (~33 MB initial load, 300+ players). Nine bikes with per-tyre grip limits, rider weight transfer and live-synthesized engine audio, raced across eight tracks – including the real Kesselberg (4.5 km) and Oberjoch (5.2 km) mountain passes reconstructed from OpenStreetMap and 1 m Bavarian elevation data (DGM1).",
+    techStack: [
+      "Three.js",
+      "JavaScript",
+      "WebGL",
+      "Web Audio",
+      "Physics",
+      "Multiplayer",
+      "DGM1 Terrain",
+    ],
+    externalLink: "https://apex-moto.online",
+    bullets: [
+      "Lean-angle and per-tyre grip physics with trail-braking, rider hang-off, wet-weather grip and wheel spray, lowsides/highsides and configurable electronics (TC, cornering ABS, wheelie control).",
+      "Server-verified online leaderboards with downloadable ghosts, weekly challenges, 4-player online lobbies and 3–9 AI opponents running on the same physics model.",
+      "Procedural Web Audio engine synthesis per cylinder layout (inline-four, V4, two-stroke GP, twin, boxer, single) with adaptive resolution scaling down to weak laptops.",
+    ],
+  },
+  {
     id: "portfolio",
     title: "Personal Portfolio: Minimalist Data-Sheet Design",
     year: "2026",
